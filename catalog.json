@@ -116,6 +116,16 @@
           "file": "micro_lec5.json",
           "title": "Lec 5: rDNA Technology & Transduction",
           "count": 76
+        },
+        {
+          "file": "micro_lec4_immunity.json",
+          "title": "Lec 4: Immune System",
+          "count": 128
+        },
+        {
+          "file": "micro_lec5_adaptive_immunity.json",
+          "title": "Lec 5: Adaptive Immune Response",
+          "count": 148
         }
       ]
     }

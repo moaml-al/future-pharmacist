@@ -1,0 +1,1413 @@
+{
+  "title": "Lec 4: Immune System",
+  "questions": [
+    {
+      "q": "Which pairing correctly links an immune structure to its primary role?",
+      "options": [
+        "Lymph node — red cell removal from blood",
+        "Bone marrow — lymph filtration",
+        "Thymus — T-cell maturation",
+        "Spleen — maturation of T-cell precursors"
+      ],
+      "answer": 2,
+      "explanation": "تكتمل مراحل نضج الخلايا التائية في الزعترية. وتختلف هذه الوظيفة عن ترشيح اللمف في العقد أو ترشيح الدم في الطحال. (المحاضرة 4، الشريحة 2)"
+    },
+    {
+      "q": "Which set illustrates an immune organ, an immune cell and an immune protein, in that order?",
+      "options": [
+        "Spleen, antibody, neutrophil",
+        "Antibody, eosinophil, thymus",
+        "Macrophage, lymph node, complement protein",
+        "Thymus, lymphocyte, antibody"
+      ],
+      "answer": 3,
+      "explanation": "يتكوّن جهاز المناعة من أعضاء وأنسجة وخلايا ومنتجات خلوية. فالزعترية عضو، والخلية اللمفاوية خلية دفاعية، والجسم المضاد بروتين. (المحاضرة 4، الشريحة 3)"
+    },
+    {
+      "q": "A blockage prevents normal lymphatic drainage from a limb. Which change is most directly expected in that limb?",
+      "options": [
+        "Accelerated return of fluid to the bloodstream",
+        "Accumulation of fluid between tissue cells",
+        "Reduced production of lymphocyte precursors",
+        "Increased filtration of blood by the spleen"
+      ],
+      "answer": 1,
+      "explanation": "تعيد الأوعية اللمفاوية فائض السائل الخلالي إلى الدم. يسبّب تعطل التصريف تراكمه بين الخلايا، فيتورّم الطرف. (المحاضرة 4، الشريحة 4)"
+    },
+    {
+      "q": "Which immune function accompanies the return of tissue fluid to the circulation?",
+      "options": [
+        "Producing red blood cells in lymph vessels",
+        "Screening lymph for foreign cells",
+        "Maturing T cells in lymphatic ducts",
+        "Concentrating bile in lymph nodes"
+      ],
+      "answer": 1,
+      "explanation": "يمرّ اللمف عبر العقد اللمفاوية أثناء عودته إلى الدم، ما يتيح رصد الخلايا والمواد الغريبة الآتية من الأنسجة. (المحاضرة 4، الشريحة 4)"
+    },
+    {
+      "q": "Which observation illustrates immune surveillance of the body's own tissues?",
+      "options": [
+        "Immune cells eliminate damaged host cells",
+        "Capillaries exchange fluid with tissues",
+        "Lymphatic vessels return fluid to the blood",
+        "The stomach secretes acid after a meal"
+      ],
+      "answer": 0,
+      "explanation": "يراقب جهاز المناعة خلايا الجسم أيضًا. فإذا ظهرت على خلية علامات تلف أو مرض، يمكن أن يتعرّف عليها ويتخلّص منها. (المحاضرة 4، الشريحة 5)"
+    },
+    {
+      "q": "Which two interacting arms coordinate defense against foreign antigens?",
+      "options": [
+        "Active and passive immunity",
+        "Innate and adaptive immunity",
+        "Natural and artificial acquisition",
+        "Humoral and antibody-mediated immunity"
+      ],
+      "answer": 1,
+      "explanation": "تتعاون المناعة الفطرية والتكيّفية في الدفاع عن الجسم. أما الفعّالة والمنفعلة فتصفان طريقتين لاكتساب الحماية. (المحاضرة 4، الشريحة 5)"
+    },
+    {
+      "q": "A transplant recipient responds to a protein on donor cells even though no infection is present. What is the protein acting as?",
+      "options": [
+        "An antigen",
+        "A pathogen",
+        "A cytokine",
+        "An antibody"
+      ],
+      "answer": 0,
+      "explanation": "قد يميّز الجهاز المناعي بروتينًا على خلايا المتبرع بوصفه مستضدًا غريبًا. أما العامل الممرِض فهو عامل يسبّب المرض، ولا يشترط وجود عدوى لحدوث هذا التعرّف. (المحاضرة 4، الشريحة 6)"
+    },
+    {
+      "q": "Which term specifically describes an agent capable of causing disease?",
+      "options": [
+        "Pathogen",
+        "Complement receptor",
+        "Lymphocyte",
+        "Immunoglobulin"
+      ],
+      "answer": 0,
+      "explanation": "يُسمّى العامل القادر على إحداث المرض عاملًا ممرِضًا (Pathogen). أما الغلوبولين المناعي فهو جسم مضاد يشارك في الدفاع عن الجسم. (المحاضرة 4، الشريحة 6)"
+    },
+    {
+      "q": "In the three-line model, which defenses act at the first line before microbes invade tissues?",
+      "options": [
+        "T cells, B cells and antibodies",
+        "Mucous membranes, protective enzymes and normal flora",
+        "Neutrophils, macrophages and NK cells",
+        "Memory cells, plasma cells and antibodies"
+      ],
+      "answer": 1,
+      "explanation": "تقع الأغشية المخاطية والإنزيمات الدفاعية والفلورا الطبيعية عند منافذ الدخول، فتحدّ من عبور الميكروبات. (المحاضرة 4، الشريحة 7)"
+    },
+    {
+      "q": "Which event represents the second line in the three-line defense diagram?",
+      "options": [
+        "Memory T cells expand after re-exposure",
+        "A plasma cell secretes specific antibodies",
+        "Skin prevents entry of a microbe",
+        "A macrophage engulfs a microbe that crossed the skin"
+      ],
+      "answer": 3,
+      "explanation": "تعمل الدفاعات الفطرية الداخلية، ومنها البلعميات، بعد تجاوز الحواجز السطحية وقبل اكتمال الدفاع النوعي. (المحاضرة 4، الشريحة 7)"
+    },
+    {
+      "q": "Which components occupy the third level of the three-line defense pyramid?",
+      "options": [
+        "Macrophages, neutrophils and NK cells",
+        "Enzymes, skin and mucus",
+        "Skin, mucosa and normal flora",
+        "T cells, B cells and antibodies"
+      ],
+      "answer": 3,
+      "explanation": "يضع نموذج الخطوط الثلاثة الاستجابة النوعية المكتسبة في القمّة، وتشمل الخلايا التائية والبائية والأجسام المضادة. (المحاضرة 4، الشريحة 7)"
+    },
+    {
+      "q": "In the infection timeline, which phase begins as the microbial load crosses the antigen threshold?",
+      "options": [
+        "Complete pathogen clearance",
+        "Induction of the adaptive response",
+        "Entry of the microorganism",
+        "Maintenance of immune memory"
+      ],
+      "answer": 1,
+      "explanation": "يبين المنحنى أن تجاوز عتبة المستضد يبدأ مرحلة تحفيز الاستجابة التكيّفية بينما لا يزال عدد الميكروبات يرتفع. (المحاضرة 4، الشريحة 8)"
+    },
+    {
+      "q": "In the timeline, what happens to the microbial load during the effective adaptive response after its peak?",
+      "options": [
+        "It rises until memory cells disappear",
+        "It remains below detection throughout infection",
+        "It falls toward clearance",
+        "It stays at its peak"
+      ],
+      "answer": 2,
+      "explanation": "يهبط المنحنى بعد الذروة مع تقدّم الاستجابة النوعية إلى أن يُزال الميكروب. (المحاضرة 4، الشريحة 8)"
+    },
+    {
+      "q": "What persists after the pathogen has been cleared in the immune response diagram?",
+      "options": [
+        "Continuous antigen entry",
+        "The initial induction phase",
+        "Peak microbial load",
+        "Immunological memory"
+      ],
+      "answer": 3,
+      "explanation": "تبقى الذاكرة المناعية بعد زوال العامل الممرِض، ما يتيح استجابة أسرع عند لقائه لاحقًا. (المحاضرة 4، الشريحة 8)"
+    },
+    {
+      "q": "Which pair consists entirely of primary lymphoid organs?",
+      "options": [
+        "Bone marrow and lymph nodes",
+        "Spleen and tonsils",
+        "Bone marrow and thymus",
+        "Spleen and thymus"
+      ],
+      "answer": 2,
+      "explanation": "نخاع العظم والغدة الزعترية هما العضوان اللمفاويان الأوليان. تنشأ الخلايا اللمفاوية وتستكمل نضجها في هذين العضوين. (المحاضرة 4، الشريحة 9)"
+    },
+    {
+      "q": "Which lymphocytes are concentrated in splenic follicles?",
+      "options": [
+        "Cytotoxic T cells",
+        "Helper T cells",
+        "NK cells",
+        "B cells"
+      ],
+      "answer": 3,
+      "explanation": "تتجمّع الخلايا البائية داخل الجريبات اللمفاوية في الطحال، بينما تتجمع الخلايا التائية في مناطق أخرى منه. (المحاضرة 4، الشريحة 9)"
+    },
+    {
+      "q": "What approximate CD4+ to CD8+ ratio is given for splenic T lymphocytes in the lecture?",
+      "options": [
+        "1 to 1",
+        "4 to 1",
+        "2 to 1",
+        "1 to 2"
+      ],
+      "answer": 2,
+      "explanation": "تذكر الشريحة أن نحو ثلثي الخلايا التائية المعنيّة من نوع CD4+ والثلث من نوع CD8+، أي قرابة اثنين إلى واحد. (المحاضرة 4، الشريحة 9)"
+    },
+    {
+      "q": "A collection of lymphoid tissue lies just under a mucosal surface. Which abbreviation describes this tissue?",
+      "options": [
+        "MHC",
+        "TCR",
+        "MALT",
+        "IgM"
+      ],
+      "answer": 2,
+      "explanation": "يرمز MALT إلى النسيج اللمفاوي المرتبط بالأغشية المخاطية، وهو من الأنسجة اللمفاوية الثانوية التي تراقب المستضدات عند هذه الأسطح. (المحاضرة 4، الشريحة 10)"
+    },
+    {
+      "q": "A lymph node follicle contains mostly mature B cells that have not recently encountered their antigen. Which region is this?",
+      "options": [
+        "Secondary follicle",
+        "Parafollicular area",
+        "Medulla",
+        "Primary follicle"
+      ],
+      "answer": 3,
+      "explanation": "يضم الجريب الأولي خلايا بائية ناضجة لم تتنشّط حديثًا بمستضد. أما الجريب الثانوي فيتكوّن بعد التنبيه بالمستضد. (المحاضرة 4، الشريحة 10)"
+    },
+    {
+      "q": "Which cells are most abundant in the parafollicular region of a lymph node?",
+      "options": [
+        "T lymphocytes, mainly CD4+ cells",
+        "Granulocytes, mainly eosinophils",
+        "B lymphocytes, mainly resting cells",
+        "Plasma cells, mainly antibody secretors"
+      ],
+      "answer": 0,
+      "explanation": "تتركّز الخلايا التائية في المنطقة المجاورة للجريبات، وتغلب فيها خلايا CD4+. أما الجريبات نفسها فتغلب فيها الخلايا البائية. (المحاضرة 4، الشريحة 10)"
+    },
+    {
+      "q": "Which immune compartment belongs to peripheral lymphoid tissues along with MALT and lymph nodes?",
+      "options": [
+        "Cutaneous immune system",
+        "Thymic medulla",
+        "Thymic cortex",
+        "Bone marrow stem cell compartment"
+      ],
+      "answer": 0,
+      "explanation": "تشمل الأنسجة المناعية المحيطية الجهاز المناعي الجلدي إلى جانب العقد والطحال والنسيج اللمفاوي المخاطي. (المحاضرة 4، الشريحة 10)"
+    },
+    {
+      "q": "Outside well-defined lymphoid organs, where can scattered aggregates of lymphocytes occur?",
+      "options": [
+        "In connective tissues",
+        "In the collecting ducts of the kidney",
+        "Within the keratinized surface layer of skin",
+        "In the lumen of a large artery"
+      ],
+      "answer": 0,
+      "explanation": "قد تتجمّع الخلايا اللمفاوية في النسيج الضام من دون أن تكوّن عضوًا لمفاويًا محدد الحدود. (المحاضرة 4، الشريحة 10)"
+    },
+    {
+      "q": "A lymph node develops follicles containing antigen-stimulated B cells. How are these follicles classified?",
+      "options": [
+        "Primary follicles",
+        "Secondary follicles",
+        "Parafollicular zones",
+        "Medullary sinuses"
+      ],
+      "answer": 1,
+      "explanation": "يشير وجود خلايا بائية نشّطها المستضد إلى جريب ثانوي، على خلاف الجريب الأولي الغني بالخلايا البائية الساكنة. (المحاضرة 4، الشريحة 10)"
+    },
+    {
+      "q": "Which part of a lymph node is described as rich in plasma cells, macrophages, dendritic cells and lymphocytes?",
+      "options": [
+        "Parafollicular zone",
+        "Primary follicle",
+        "Fibrous capsule",
+        "Medulla"
+      ],
+      "answer": 3,
+      "explanation": "يحتوي لبّ العقدة على خليط من الخلايا اللمفاوية والبلازمية والمتغصنة والبلعميات، بينما يهيمن نمط خلوي معين في الجريبات. (المحاضرة 4، الشريحة 10)"
+    },
+    {
+      "q": "Production of immune cells is part of which broader process?",
+      "options": [
+        "Hemolysis",
+        "Hematopoiesis",
+        "Hemostasis",
+        "Chemotaxis"
+      ],
+      "answer": 1,
+      "explanation": "تكوّن الدم هو عملية توليد خلايا الدم من الخلايا الجذعية، وتشمل إنتاج خلايا الجهاز المناعي. (المحاضرة 4، الشريحة 11)"
+    },
+    {
+      "q": "Which description accounts for the normal distribution of immune cells?",
+      "options": [
+        "Restricted to organized lymphoid follicles",
+        "Circulating in blood and lymph, clustered in organs or scattered in tissues",
+        "Confined to marrow and thymus after maturation",
+        "Circulating in blood but absent from lymph"
+      ],
+      "answer": 1,
+      "explanation": "تدور بعض الخلايا المناعية في الدم واللمف، وتتجمع أخرى في أعضاء لمفاوية أو تتوزع فرادى في الأنسجة. (المحاضرة 4، الشريحة 11)"
+    },
+    {
+      "q": "Which innate effector shares a lymphoid progenitor with B and T cells in the lineage diagram?",
+      "options": [
+        "Natural killer cell",
+        "Neutrophil",
+        "Basophil",
+        "Monocyte"
+      ],
+      "answer": 0,
+      "explanation": "تنتمي الخلايا القاتلة الطبيعية إلى السلالة اللمفاوية رغم أنها تنفّذ وظائف مناعية فطرية. (المحاضرة 4، الشريحة 11)"
+    },
+    {
+      "q": "Which pair shares a myeloid progenitor in the diagram?",
+      "options": [
+        "Neutrophil and monocyte",
+        "Plasma cell and NK cell",
+        "Helper T cell and NK cell",
+        "T lymphocyte and B lymphocyte"
+      ],
+      "answer": 0,
+      "explanation": "تتفرّع الوحيدات والعدلات من السلالة النقوية، في حين تنتمي الخلايا التائية والبائية والقاتلة الطبيعية إلى السلالة اللمفاوية. (المحاضرة 4، الشريحة 11)"
+    },
+    {
+      "q": "Which circulating cell can enter tissue and give rise to a macrophage or a monocyte-derived dendritic cell?",
+      "options": [
+        "B lymphocyte",
+        "Monocyte",
+        "Basophil",
+        "NK cell"
+      ],
+      "answer": 1,
+      "explanation": "تستطيع الوحيدة عند انتقالها إلى النسيج التمايز إلى بلعمية كبيرة أو إلى خلية متغصنة مشتقة من الوحيدات. (المحاضرة 4، الشريحة 11)"
+    },
+    {
+      "q": "Which branch of the lineage chart gives rise to both helper and cytotoxic lymphocytes?",
+      "options": [
+        "B-cell progenitor",
+        "Monocyte",
+        "T-cell progenitor",
+        "Mast cell"
+      ],
+      "answer": 2,
+      "explanation": "ينشأ كل من النمط المساعد والنمط السام للخلايا من طلائع الخلايا التائية، رغم اختلاف الوظيفة النهائية. (المحاضرة 4، الشريحة 11)"
+    },
+    {
+      "q": "Which route describes normal T-lymphocyte development?",
+      "options": [
+        "Precursors arise in bone marrow and mature in the thymus",
+        "Precursors arise in the spleen and mature in lymph nodes",
+        "Precursors arise in lymph nodes and mature in the spleen",
+        "Precursors arise in the thymus and mature in bone marrow"
+      ],
+      "answer": 0,
+      "explanation": "تنشأ طلائع الخلايا التائية في نخاع العظم، ثم تهاجر إلى الغدة الزعترية لتكمل نضجها. لذلك يختلف موقع المنشأ عن موقع النضج. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "A large granular lymphocyte lacks the usual T- and B-cell markers and can lyse tumor cells. Which cell fits this description?",
+      "options": [
+        "Natural killer cell",
+        "Cytotoxic T cell",
+        "Plasma cell",
+        "Dendritic cell"
+      ],
+      "answer": 0,
+      "explanation": "الخلايا القاتلة الطبيعية (NK) خلايا لمفاوية كبيرة حبيبية تفتقر إلى الواسمات المعتادة للخلايا التائية والبائية، وتستطيع قتل خلايا ورمية أو مصابة بفيروس. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "What change enables a maturing lymphocyte to respond to a particular antigen?",
+      "options": [
+        "Expression of a specific antigen receptor",
+        "Loss of its plasma membrane",
+        "Release of stored histamine",
+        "Acquisition of hemoglobin"
+      ],
+      "answer": 0,
+      "explanation": "تُظهر الخلية اللمفاوية خلال النضج مستقبلات تتيح لها التعرّف على مستضد معيّن والاستجابة له. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "Why can two similar-looking lymphocytes carry out very different functions?",
+      "options": [
+        "All lymphocytes secrete identical antibodies",
+        "Both lack specific antigen receptors",
+        "Their receptors and protein products can differ",
+        "Their functions depend only on cell size"
+      ],
+      "answer": 2,
+      "explanation": "قد تتشابه الخلايا اللمفاوية شكليًا بينما تختلف في المستقبلات والبروتينات التي تصنعها، فتتباين وظائفها. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "Which T-cell population is also called suppressor T cells in the lecture?",
+      "options": [
+        "Th1 cells",
+        "Regulatory T cells",
+        "Th2 cells",
+        "Cytotoxic T cells"
+      ],
+      "answer": 1,
+      "explanation": "تُعرف الخلايا التائية المنظّمة أيضًا بالخلايا الكابحة، إذ تضبط نشاط خلايا مناعية أخرى. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "Which task requires a B-lineage cell rather than a T lymphocyte?",
+      "options": [
+        "Regulating lymphocyte responses",
+        "Killing a virus-infected cell",
+        "Releasing cytokines",
+        "Secreting antigen-specific immunoglobulins"
+      ],
+      "answer": 3,
+      "explanation": "يختصّ نسل الخلايا البائية بإنتاج الأجسام المضادة. تستطيع الخلايا التائية دعم هذا الإنتاج لكنها لا تفرز الغلوبولينات المناعية. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "What form of antigen is recognized by conventional CD4+ and CD8+ T cells?",
+      "options": [
+        "A free intact antibody in plasma",
+        "A soluble polysaccharide with no presenting cell",
+        "A peptide bound to an MHC molecule on a cell",
+        "An unprocessed lipid suspended in lymph"
+      ],
+      "answer": 2,
+      "explanation": "يتعرّف مستقبل الخلية التائية التقليدية على ببتيد معروض ضمن جزيء من معقّد التوافق النسيجي الرئيسي على سطح خلية. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "Which pair of dendritic cell types is named in the lecture?",
+      "options": [
+        "Interdigitating and follicular",
+        "Primary and secondary",
+        "Helper and cytotoxic",
+        "Basophilic and eosinophilic"
+      ],
+      "answer": 0,
+      "explanation": "تذكر الشريحة الخلايا المتغصنة المتداخلة والجريبية. لكلٍّ منهما دور مختلف في دعم الاستجابة المناعية. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "Which function is emphasized as the primary role of mononuclear phagocytes?",
+      "options": [
+        "Releasing immunoglobulins",
+        "Producing thymosin",
+        "Engulfing particles",
+        "Forming membrane pores with perforin"
+      ],
+      "answer": 2,
+      "explanation": "تبتلع الوحيدات والبلعميات الكبيرة الجسيمات الغريبة، ويمكن لبعضها أداء دور إضافي في عرض المستضد. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "Besides promoting lymphocyte proliferation, what can helper T-cell cytokines do at a site of inflammation?",
+      "options": [
+        "Block all movement of phagocytes",
+        "Recruit and activate leukocytes",
+        "Convert plasma cells into neutrophils",
+        "Replace surface antigen receptors"
+      ],
+      "answer": 1,
+      "explanation": "تستدعي إشارات الخلايا التائية المساعدة كريات بيضاء إلى موضع الالتهاب وتساعد على تنشيطها هناك. (المحاضرة 4، الشريحة 12)"
+    },
+    {
+      "q": "Which two adaptive cell populations can both form long-lived memory cells?",
+      "options": [
+        "B and T lymphocytes",
+        "Monocytes and eosinophils",
+        "Plasma cells and basophils",
+        "Neutrophils and mast cells"
+      ],
+      "answer": 0,
+      "explanation": "تتكوّن خلايا ذاكرة من السلالتين التائية والبائية، فتحتفظ كل منهما بقدرة نوعية على الاستجابة اللاحقة. (المحاضرة 4، الشريحة 13)"
+    },
+    {
+      "q": "Why does severe depletion of helper T lymphocytes in advanced HIV infection increase susceptibility to infections?",
+      "options": [
+        "Plasma loses its ability to carry oxygen",
+        "Skin becomes the only site of antibody production",
+        "Lymphatic vessels reverse their flow",
+        "Coordination of several immune responses is impaired"
+      ],
+      "answer": 3,
+      "explanation": "يضعف فقدان عدد كبير من الخلايا التائية المساعدة في الإيدز تنشيط خلايا دفاعية متعددة، فتزداد القابلية للعدوى. (المحاضرة 4، الشريحة 13)"
+    },
+    {
+      "q": "After B-cell activation, which cells release large quantities of antigen-specific antibodies?",
+      "options": [
+        "Helper T cells",
+        "Natural killer cells",
+        "Memory B cells",
+        "Plasma cells"
+      ],
+      "answer": 3,
+      "explanation": "تتحوّل بعض الخلايا البائية المنشّطة إلى خلايا بلازمية متخصّصة بإفراز كميات كبيرة من الأجسام المضادة النوعية للمستضد. (المحاضرة 4، الشريحة 14)"
+    },
+    {
+      "q": "A B cell responds to antigen X in a lymph node. What determines which targets its secreted antibodies bind in blood?",
+      "options": [
+        "Distance from the original lymph node",
+        "The size of the target cell alone",
+        "Presence of the matching antigenic site",
+        "The number of red cells in the blood"
+      ],
+      "answer": 2,
+      "explanation": "تحتفظ الأجسام المضادة بنوعية الخلية البائية التي أنتجتها، فترتبط بالهدف الحامل للمحدّد المستضدي الموافق. (المحاضرة 4، الشريحة 14)"
+    },
+    {
+      "q": "During infection, T cells recognizing a particular antigen multiply preferentially. What is this called?",
+      "options": [
+        "Degranulation",
+        "Opsonization",
+        "Agglutination",
+        "Clonal expansion"
+      ],
+      "answer": 3,
+      "explanation": "التوسّع النسيلي هو ازدياد عدد الخلايا المنحدرة من خلية تعرفت على المستضد، فتزداد الخلايا الموافقة له تحديدًا. (المحاضرة 4، الشريحة 14)"
+    },
+    {
+      "q": "Which group consists entirely of circulating granulocytes?",
+      "options": [
+        "Eosinophils, B cells and macrophages",
+        "Neutrophils, eosinophils and basophils",
+        "Basophils, dendritic cells and T cells",
+        "Monocytes, neutrophils and basophils"
+      ],
+      "answer": 1,
+      "explanation": "تُصنّف الخلايا المحبّبة بحسب خصائص صبغ حبيباتها إلى عدلات وحمضات وقعدات. أما الوحيدات فتندرج ضمن الخلايا أحادية النواة. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Which abundant circulating granulocyte responds rapidly to chemical signals and phagocytoses bacteria?",
+      "options": [
+        "Eosinophil",
+        "Basophil",
+        "Neutrophil",
+        "Monocyte"
+      ],
+      "answer": 2,
+      "explanation": "العدلات أكثر خلايا الدم البيضاء عددًا في الدم عادةً. تتجه سريعًا نحو الإشارات الكيميائية في موضع الالتهاب وتبتلع البكتيريا. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Which granulocyte is particularly important in defense against parasitic worms?",
+      "options": [
+        "Eosinophil",
+        "Dendritic cell",
+        "Neutrophil",
+        "Basophil"
+      ],
+      "answer": 0,
+      "explanation": "تشارك الحمضات في الدفاع ضد الديدان الطفيلية، وتُسهم أيضًا في بعض تفاعلات الحساسية. يزيد الإنترلوكين 5 نموها ونشاطها. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "An allergen binds IgE on a circulating basophil and triggers granule release. Which mediator is released?",
+      "options": [
+        "Immunoglobulin G",
+        "Thymosin",
+        "Complement C3b",
+        "Histamine"
+      ],
+      "answer": 3,
+      "explanation": "تحتوي حبيبات الخلايا القاعدية على الهيستامين. يحرّض ارتباط المؤرّج بجزيئات IgE على سطحها إطلاق هذا الوسيط في تفاعلات الحساسية الفورية. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "What feature is used to distinguish the three types of circulating granulocytes microscopically?",
+      "options": [
+        "The color of the surrounding plasma",
+        "The size of the antigen bound to them",
+        "The class of antibody they secrete",
+        "Staining properties of their cytoplasmic granules"
+      ],
+      "answer": 3,
+      "explanation": "تحتوي الخلايا المحببة على حبيبات سيتوبلازمية وفيرة تختلف في قابليتها للأصباغ، وبذلك يمكن تمييز أنواعها. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Which role explains why granulocytes are often described as inflammatory cells?",
+      "options": [
+        "They form the physical skin barrier",
+        "They create antigen-specific memory B cells",
+        "They help eliminate microbes and damaged tissue",
+        "They filter lymph by forming valves"
+      ],
+      "answer": 2,
+      "explanation": "تتجمّع خلايا محببة في مناطق الالتهاب وتساعد في إزالة الميكروبات وبقايا الأنسجة المتضررة. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Which cells can supply cytokines that activate neutrophils during local inflammation?",
+      "options": [
+        "Macrophages and endothelial cells",
+        "Red blood cells and platelets",
+        "Plasma cells and resting B cells",
+        "Eosinophils and resting thymocytes"
+      ],
+      "answer": 0,
+      "explanation": "تنتج البلعميات والخلايا المبطنة للأوعية إشارات تساعد على تنشيط العدلات في المنطقة الملتهبة. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Which receptor pair lets a neutrophil recognize two common coatings on a microbe?",
+      "options": [
+        "T-cell receptors and CD4",
+        "Surface IgM and IgD",
+        "Receptors for IgD and thymosin",
+        "Receptors for IgG and complement fragments"
+      ],
+      "answer": 3,
+      "explanation": "تربط العدلات الجزء الثابت من IgG أو أجزاء المتممة على الميكروب، فتعمل خلية فطرية منفّذة للدفاع الخلطي. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Where are neutrophils especially likely to accumulate in response to complement-derived attractants?",
+      "options": [
+        "Within an uninflamed thymic lobule",
+        "In the lumen of an intact gastric gland",
+        "Inside resting B-cell follicles",
+        "At a focus of local complement activation"
+      ],
+      "answer": 3,
+      "explanation": "تجذب نواتج تنشيط المتممة العدلات كيميائيًا إلى الموضع الذي تنشّطت فيه فتتجمع حوله. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Which granulocyte can contribute to tissue injury at allergic sites and responds strongly to IL-5?",
+      "options": [
+        "Eosinophil",
+        "Monocyte",
+        "Basophil",
+        "Neutrophil"
+      ],
+      "answer": 0,
+      "explanation": "ينشّط IL-5 الحمضات ويساعد على نموها. وقد تُسهم محتويات حبيباتها في التهاب الأنسجة وأذيتها أثناء الحساسية. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Which circulating granulocyte most closely resembles tissue mast cells in its IgE-dependent release of histamine?",
+      "options": [
+        "Eosinophil",
+        "Basophil",
+        "Neutrophil",
+        "Monocyte"
+      ],
+      "answer": 1,
+      "explanation": "تختلف القعدات عن الخلايا البدينة لكنها تشبهها وظيفيًا في حمل مستقبلات IgE وإطلاق الهيستامين، وتوجد القعدات في الدم. (المحاضرة 4، الشريحة 15)"
+    },
+    {
+      "q": "Which property allows the immune system to distinguish a person's normal tissues from foreign material?",
+      "options": [
+        "Immunological memory",
+        "Chemotaxis",
+        "Self–nonself discrimination",
+        "Clonal proliferation"
+      ],
+      "answer": 2,
+      "explanation": "التمييز بين الذات وغير الذات يتيح للجهاز المناعي التعرّف على المواد الغريبة مع المحافظة عادةً على أنسجة الجسم السليمة. (المحاضرة 4، الشريحة 16)"
+    },
+    {
+      "q": "Which set consists of nonspecific defenses in the lecture's classification?",
+      "options": [
+        "Antibodies, memory B cells and helper T cells",
+        "Cytotoxic T cells, B cells and complement",
+        "Interferons, NK cells and complement",
+        "Plasma cells, interferons and memory T cells"
+      ],
+      "answer": 2,
+      "explanation": "تُسهم الإنترفيرونات والخلايا القاتلة الطبيعية والمتممة في الدفاع المبكر الذي لا يحتاج إلى ذاكرة نوعية سابقة. (المحاضرة 4، الشريحة 16)"
+    },
+    {
+      "q": "Which set summarizes the four defining features of adaptive immunity presented together in the lecture?",
+      "options": [
+        "Memory, filtration, inflammation and clotting",
+        "Specificity, diversity, memory and self–nonself discrimination",
+        "Diversity, phagocytosis, degranulation and lysis",
+        "Specificity, clotting, memory and chemotaxis"
+      ],
+      "answer": 1,
+      "explanation": "تجمع المناعة التكيّفية بين دقة التعرّف وتنوّع الأهداف والذاكرة والتمييز بين الذات وغير الذات. (المحاضرة 4، الشريحة 16)"
+    },
+    {
+      "q": "Which name refers to the Y-shaped proteins that bind specific antigens?",
+      "options": [
+        "Complement receptors",
+        "Immunoglobulins",
+        "Interleukins",
+        "Chemokines"
+      ],
+      "answer": 1,
+      "explanation": "الغلوبولينات المناعية (Ig) هي الأجسام المضادة. ترتبط بمستضدات محددة عبر مواقع ارتباط تقع عند طرفي ذراعي البنية الشبيهة بالحرف Y. (المحاضرة 4، الشريحة 17)"
+    },
+    {
+      "q": "Which immunoglobulin is the most abundant in serum and can cross the placenta?",
+      "options": [
+        "IgE",
+        "IgM",
+        "IgA",
+        "IgG"
+      ],
+      "answer": 3,
+      "explanation": "يشكّل IgG النسبة الأكبر من الغلوبولينات المناعية في مصل الدم، ويعبر المشيمة لينقل إلى الجنين جزءًا من حماية الأم المناعية. (المحاضرة 4، الشريحة 17)"
+    },
+    {
+      "q": "Which antibody class is especially important for protecting mucosal surfaces through tears and breast milk?",
+      "options": [
+        "IgD",
+        "IgA",
+        "IgE",
+        "IgG"
+      ],
+      "answer": 1,
+      "explanation": "يكثر IgA الإفرازي في الدموع وحليب الأم وإفرازات الأغشية المخاطية، ويساعد على منع ارتباط الميكروبات بهذه الأسطح. (المحاضرة 4، الشريحة 17)"
+    },
+    {
+      "q": "Which immunoglobulin is typically secreted first during a primary antibody response?",
+      "options": [
+        "IgA",
+        "IgM",
+        "IgD",
+        "IgE"
+      ],
+      "answer": 1,
+      "explanation": "تبدأ الاستجابة الأولية عادةً بإفراز IgM. وقد تتبدّل فئة الجسم المضاد لاحقًا مع استمرار تنشيط الخلايا البائية. (المحاضرة 4، الشريحة 17)"
+    },
+    {
+      "q": "Which immunoglobulin is commonly displayed alongside IgM on mature naive B cells?",
+      "options": [
+        "IgE",
+        "IgG",
+        "IgD",
+        "IgA"
+      ],
+      "answer": 2,
+      "explanation": "يوجد IgD مع IgM على سطح الخلايا البائية الناضجة التي لم تُنشّط بعد، ويعمل كلاهما مستقبلًا للمستضد. (المحاضرة 4، الشريحة 17)"
+    },
+    {
+      "q": "After an activated B cell proliferates, which two cell fates are shown in the diagram?",
+      "options": [
+        "Macrophages and monocytes",
+        "Helper T cells and cytotoxic T cells",
+        "Eosinophils and basophils",
+        "Plasma cells and memory B cells"
+      ],
+      "answer": 3,
+      "explanation": "تُنتج الخلايا البائية بعد تكاثرها خلايا بلازمية للإفراز الحالي وخلايا ذاكرة للاستجابة المستقبلية. (المحاضرة 4، الشريحة 17)"
+    },
+    {
+      "q": "Antibodies link several bacterial cells together into visible clumps. Which process has occurred?",
+      "options": [
+        "Agglutination",
+        "Opsonization",
+        "Neutralization",
+        "Chemotaxis"
+      ],
+      "answer": 0,
+      "explanation": "يحدث التراصّ عندما تربط الأجسام المضادة عدة جسيمات أو خلايا بعضها ببعض، فتتكوّن تكتلات يمكن تمييزها. (المحاضرة 4، الشريحة 18)"
+    },
+    {
+      "q": "An antibody prevents a pathogen from attaching to its target tissue without destroying it. What is this effect called?",
+      "options": [
+        "Neutralization",
+        "Cell lysis",
+        "Agglutination",
+        "Degranulation"
+      ],
+      "answer": 0,
+      "explanation": "يحجب الجسم المضاد موقعًا يحتاجه العامل الممرض للارتباط بالخلية، فيعطّل وظيفته. تُسمّى هذه الآلية التحييد (Neutralization). (المحاضرة 4، الشريحة 18)"
+    },
+    {
+      "q": "Which cell can recognize an antibody-coated abnormal host cell and release perforin to help kill it?",
+      "options": [
+        "Plasma cell",
+        "Helper T cell",
+        "Natural killer cell",
+        "Memory B cell"
+      ],
+      "answer": 2,
+      "explanation": "تتعرف الخلية القاتلة الطبيعية على الأجسام المضادة المرتبطة بالخلية غير الطبيعية وتطلق حبيبات تحتوي على البيرفورين للمساعدة في قتلها. (المحاضرة 4، الشريحة 18)"
+    },
+    {
+      "q": "A complement cascade creates pores in the membrane of a susceptible bacterium. What is the direct outcome?",
+      "options": [
+        "Antibody secretion",
+        "Antigen presentation",
+        "Clonal expansion",
+        "Cell lysis"
+      ],
+      "answer": 3,
+      "explanation": "تؤدي الخطوات النهائية لتنشيط المتممة إلى تكوين ثقوب في الغشاء، فيختلّ توازن الماء والأيونات وقد تتحلّل الخلية البكتيرية. (المحاضرة 4، الشريحة 18)"
+    },
+    {
+      "q": "Which event links antibody binding on a microbial surface to pore formation by a protein cascade?",
+      "options": [
+        "Antibody aggregation alone",
+        "Cytokine secretion by helper T cells",
+        "Complement activation",
+        "Histamine release by basophils"
+      ],
+      "answer": 2,
+      "explanation": "تستطيع أجسام مضادة مرتبطة بسطح الميكروب تنشيط سلسلة المتممة التي قد تنتهي بتكوين ثقوب في غشائه. (المحاضرة 4، الشريحة 18)"
+    },
+    {
+      "q": "How does the complement system relate to innate and adaptive immunity?",
+      "options": [
+        "It is an adaptive system made of memory cells",
+        "It is an innate system that antibodies can recruit",
+        "It functions only after a second antigen exposure",
+        "It requires T-cell receptors to recognize every target"
+      ],
+      "answer": 1,
+      "explanation": "المتممة جزء من المناعة الفطرية، ويمكن للأجسام المضادة الناتجة عن الاستجابة التكيّفية أن تنشّطها، فيتعاون الذراعان في إزالة الميكروبات. (المحاضرة 4، الشريحة 19)"
+    },
+    {
+      "q": "Along with the classical and alternative pathways, which pathway can activate complement?",
+      "options": [
+        "Perforin pathway",
+        "T-cell receptor pathway",
+        "Histamine pathway",
+        "Lectin pathway"
+      ],
+      "answer": 3,
+      "explanation": "للمتممة ثلاثة مسارات تنشيط رئيسية هي المسار الكلاسيكي والمسار البديل ومسار الليكتين. تلتقي هذه المسارات في خطوات مشتركة لاحقًا. (المحاضرة 4، الشريحة 19)"
+    },
+    {
+      "q": "A host cell loses membrane proteins that normally regulate complement. Which risk increases most directly?",
+      "options": [
+        "Loss of antibody production by plasma cells",
+        "Complement-mediated injury to the host cell",
+        "Reduced transport of lipids in lymph",
+        "Failure of thymic T-cell maturation"
+      ],
+      "answer": 1,
+      "explanation": "تحدّ بروتينات تنظيم المتممة على غشاء الخلية من تنشيطها على أنسجة الجسم السليمة. يؤدي فقدانها إلى زيادة احتمال تضرّر الخلية نفسها. (المحاضرة 4، الشريحة 19)"
+    },
+    {
+      "q": "Which cells synthesize most circulating complement proteins?",
+      "options": [
+        "Plasma cells",
+        "Hepatocytes",
+        "Thymocytes",
+        "Basophils"
+      ],
+      "answer": 1,
+      "explanation": "تصنع الخلايا الكبدية معظم بروتينات المتممة الموجودة في الدم. وتُنتج خلايا أخرى مثل البلعميات بعض مكوّناتها أيضًا. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "How are many inactive complement enzyme precursors activated during a cascade?",
+      "options": [
+        "By clonal expansion of lymphocytes",
+        "By cleavage of the precursor protein",
+        "By release of histamine from basophils",
+        "By antibody class switching"
+      ],
+      "answer": 1,
+      "explanation": "تدور إنزيمات عديدة من المتممة على هيئة طلائع غير نشطة. يؤدي شطر الطليعة إلى تنشيطها فتُسهم في تنشيط المكوّن التالي في السلسلة. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "When C4 is cleaved, which fragment can remain attached to the microbial surface?",
+      "options": [
+        "C4b",
+        "C3a",
+        "C4a",
+        "C5a"
+      ],
+      "answer": 0,
+      "explanation": "ينتج عن شطر C4 جزء صغير هو C4a ينتشر بعيدًا، وجزء أكبر هو C4b يستطيع الارتباط بسطح الميكروب. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "Which complement-related effect describes the directed movement of leukocytes toward an inflammatory signal?",
+      "options": [
+        "Cell lysis",
+        "Opsonization",
+        "Chemotaxis",
+        "Immune clearance"
+      ],
+      "answer": 2,
+      "explanation": "الانجذاب الكيميائي هو تحرّك الكريات البيضاء باتجاه تدرّج إشارة كيميائية. تساهم نواتج المتممة في جذبها إلى موقع الالتهاب. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "What is the removal of antigen–antibody complexes from circulation by complement-assisted phagocytosis called?",
+      "options": [
+        "Antibody class switching",
+        "Lymphocyte maturation",
+        "Immune complex clearance",
+        "Mast cell sensitization"
+      ],
+      "answer": 2,
+      "explanation": "تساعد المتممة على وسم المعقّدات المكوّنة من المستضد والجسم المضاد، فتلتقطها البلعميات وتزيلها من الدوران. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "A phagocyte cannot bind activated complement fragments on a bacterium, although complement levels are normal. Which structure is most likely impaired?",
+      "options": [
+        "A T-cell receptor on a lymphocyte",
+        "A complement receptor on the phagocyte",
+        "An IgE receptor on a mast cell",
+        "A membrane antibody on a B cell"
+      ],
+      "answer": 1,
+      "explanation": "تتعرف مستقبلات المتممة على سطح الخلية البلعمية على أجزاء المتممة المرتبطة بالميكروب. يضعف خلل المستقبل هذا الارتباط حتى إذا كانت كمية المتممة طبيعية. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "Which estimate best describes the number of serum and cell-surface proteins in the complement system?",
+      "options": [
+        "More than 30",
+        "Exactly 9",
+        "Only 3",
+        "Fewer than 6"
+      ],
+      "answer": 0,
+      "explanation": "يضم النظام أكثر من ثلاثين بروتينًا بين مكوّنات ومستقبلات ومنظِّمات. لا يقتصر العدد على المكوّنات المرقّمة من C1 إلى C9. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "Which group can contribute to complement synthesis outside the liver?",
+      "options": [
+        "Resting lymphocytes, platelets and erythrocytes",
+        "Monocytes, tissue macrophages and some epithelial cells",
+        "Erythrocytes, platelets and reticulocytes",
+        "Plasma cells, thymocytes and red cells"
+      ],
+      "answer": 1,
+      "explanation": "تُنتج الوحيدات والبلعميات وبعض الخلايا الظهارية في السبيلين الهضمي والبولي التناسلي مكوّنات متممة محليًا. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "Which complement component in the slide is designated by a letter instead of a C-number?",
+      "options": [
+        "C3",
+        "Factor D",
+        "C9",
+        "C4"
+      ],
+      "answer": 1,
+      "explanation": "تحمل بعض بروتينات المتممة رموزًا حرفية مثل العامل D، وتحمل مكوّنات أخرى أرقامًا مثل C3 وC4. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "Using the C2 naming convention shown in this lecture, which fragment is the larger one?",
+      "options": [
+        "C2b",
+        "C4a",
+        "C2a",
+        "C3a"
+      ],
+      "answer": 2,
+      "explanation": "وفق التسمية المستخدمة في المحاضرة، يُعدّ C2 استثناءً إذ يرمز C2a إلى الجزء الأكبر وC2b إلى الأصغر. (المحاضرة 4، الشريحة 20)"
+    },
+    {
+      "q": "What sensitizes a mast cell before a later exposure to the same allergen?",
+      "options": [
+        "A cytotoxic T cell binds to the mast cell",
+        "The cell engulfs an antibody-coated bacterium",
+        "Allergen-specific IgE binds to its surface receptors",
+        "The cell secretes IgG into the bloodstream"
+      ],
+      "answer": 2,
+      "explanation": "بعد التعرّض الأول يرتبط IgE النوعي بمستقبلات على الخلية البدينة. تصبح الخلية بذلك مهيّأة للاستجابة عند التعرّض اللاحق للمؤرّج نفسه. (المحاضرة 4، الشريحة 21)"
+    },
+    {
+      "q": "On re-exposure, an allergen cross-links IgE on a sensitized mast cell. Which event rapidly produces symptoms such as itching?",
+      "options": [
+        "Removal of immune complexes by the spleen",
+        "Maturation of T cells in the thymus",
+        "Differentiation of the mast cell into a plasma cell",
+        "Degranulation and release of inflammatory mediators"
+      ],
+      "answer": 3,
+      "explanation": "يؤدي ارتباط المؤرّج بأكثر من جزيء IgE على الخلية البدينة إلى إفراغ حبيباتها. ينتج عن تحرّر الهيستامين ووسائط أخرى أعراض سريعة مثل الحكة. (المحاضرة 4، الشريحة 21)"
+    },
+    {
+      "q": "Which vascular change helps explain local swelling after mast cell degranulation?",
+      "options": [
+        "Loss of red cell production",
+        "Reduced escape of fluid from capillaries",
+        "Increased capillary permeability",
+        "Complete closure of lymphatic ducts"
+      ],
+      "answer": 2,
+      "explanation": "يزيد الهيستامين ووسائط أخرى نفاذية الشعيرات فيرشح السائل إلى النسيج ويحدث التورم. (المحاضرة 4، الشريحة 21)"
+    },
+    {
+      "q": "Which combination fits the airway effects of mediators released during an immediate allergic reaction?",
+      "options": [
+        "Airway widening and reduced mucus secretion",
+        "Increased oxygen transport and reduced blood flow",
+        "Reduced mucus secretion and less vascular leakage",
+        "Airway narrowing and increased mucus secretion"
+      ],
+      "answer": 3,
+      "explanation": "قد تؤدي وسائط الحساسية إلى تضيّق الممرات التنفسية وزيادة إفراز المخاط، كما يظهر في مخطط الحساسية الفورية. (المحاضرة 4، الشريحة 21)"
+    },
+    {
+      "q": "What does the Latin root immunis mean in the context of immunity?",
+      "options": [
+        "Sensitized",
+        "Infected",
+        "Exempt",
+        "Inflamed"
+      ],
+      "answer": 2,
+      "explanation": "تعني كلمة immunis الإعفاء، واستُخدمت للتعبير عن حالة الحماية من المرض المعدي. (المحاضرة 4، الشريحة 22)"
+    },
+    {
+      "q": "Which vaccine example relies on an inactivated toxin rather than a whole organism?",
+      "options": [
+        "Live attenuated measles vaccine",
+        "Whole-cell pertussis vaccine",
+        "Inactivated polio vaccine",
+        "Tetanus toxoid vaccine"
+      ],
+      "answer": 3,
+      "explanation": "يعتمد لقاح الكزاز على الذوفان المعطّل الذي يحرّض مناعة ضد السم. وقد استُخدمت لقاحات الخلايا الكاملة المعطلة للسعال الديكي والتيفوئيد. (المحاضرة 4، الشريحة 22)"
+    },
+    {
+      "q": "In the functional classification, which term is another name for specific immunity?",
+      "options": [
+        "Adaptive immunity",
+        "Barrier defense",
+        "Innate immunity",
+        "Nonspecific resistance"
+      ],
+      "answer": 0,
+      "explanation": "تُسمّى المناعة التكيّفية نوعية لأن الاستجابة تتوجّه إلى مستضد محدّد، بينما توصف المناعة الفطرية بالعامة أو غير النوعية. (المحاضرة 4، الشريحة 23)"
+    },
+    {
+      "q": "Which feature separates active from passive acquisition of immunity in both natural and artificial settings?",
+      "options": [
+        "Whether the recipient produces the response or receives ready-made antibodies",
+        "Whether a pathogen is bacterial or viral",
+        "Whether the first target is blood or lymph",
+        "Whether the antigen enters through skin or mucosa"
+      ],
+      "answer": 0,
+      "explanation": "في المناعة الفعّالة يصنع الجسم استجابته بنفسه، وفي المنفعلة تصله أجسام مضادة جاهزة. ويمكن أن يحدث كلاهما طبيعيًا أو بتدخل طبي. (المحاضرة 4، الشريحة 24)"
+    },
+    {
+      "q": "Which pattern best fits a primary adaptive immune response?",
+      "options": [
+        "A delay followed by a response specific to the antigen",
+        "Rapid action of a pre-existing chemical barrier",
+        "Immediate protection by a physical barrier",
+        "Immediate clearance by nonspecific phagocytes"
+      ],
+      "answer": 0,
+      "explanation": "يحتاج تنشيط الخلايا اللمفاوية النوعية وتكاثرها إلى وقت عند التعرّض الأول، لذلك تتأخر الاستجابة التكيّفية مقارنة بالدفاعات الفطرية. (المحاضرة 4، الشريحة 25)"
+    },
+    {
+      "q": "Resistance present before any previous exposure because of a person's constitutional makeup belongs to which category?",
+      "options": [
+        "Artificially acquired active immunity",
+        "Passive antibody transfer",
+        "Innate immunity",
+        "Naturally acquired active immunity"
+      ],
+      "answer": 2,
+      "explanation": "ترتبط الدفاعات الفطرية بالتكوين الطبيعي للجسم وتعمل قبل اكتساب خبرة نوعية بالمستضد. (المحاضرة 4، الشريحة 25)"
+    },
+    {
+      "q": "A booster improves protection against the same antigen. Which property accounts for this improvement?",
+      "options": [
+        "Unchanged nonspecific resistance",
+        "Increased thickness of intact skin",
+        "Constitutive gastric acidity",
+        "Adaptive immune memory"
+      ],
+      "answer": 3,
+      "explanation": "تستجيب خلايا الذاكرة المتكوّنة بعد التحصين السابق عند إعطاء الجرعة المعززة فتقوى الاستجابة النوعية. (المحاضرة 4، الشريحة 25)"
+    },
+    {
+      "q": "Which pair represents two innate barriers to infection?",
+      "options": [
+        "Intact skin and gastric acid",
+        "Secreted antibodies and helper T cells",
+        "Memory B cells and plasma cells",
+        "Cytotoxic T cells and memory T cells"
+      ],
+      "answer": 0,
+      "explanation": "يمنع الجلد السليم دخول كثير من الميكروبات، وتقضي حموضة المعدة على كثير مما يُبتلع منها. يعمل الحاجزان قبل تكوّن استجابة نوعية. (المحاضرة 4، الشريحة 26)"
+    },
+    {
+      "q": "A patient has very few functional B cells but retains T-cell activity. Which type of defense is most directly impaired?",
+      "options": [
+        "Humoral immunity",
+        "Cytotoxic T-cell immunity",
+        "Innate phagocytic defense",
+        "Physical barrier defense"
+      ],
+      "answer": 0,
+      "explanation": "تعتمد المناعة الخلطية على الخلايا البائية وما تنتجه الخلايا البلازمية المشتقة منها من أجسام مضادة. لذلك يتأثر هذا الفرع مباشرةً بنقص الخلايا البائية. (المحاضرة 4، الشريحة 26)"
+    },
+    {
+      "q": "Which branch participates in both primary and secondary antibody responses?",
+      "options": [
+        "B-cell immunity",
+        "Mechanical barrier defense",
+        "NK-cell cytotoxicity",
+        "Gastric acid defense"
+      ],
+      "answer": 0,
+      "explanation": "تستجيب الخلايا البائية أول مرة وتنتج خلايا ذاكرة بائية تساهم في الاستجابة الثانوية. (المحاضرة 4، الشريحة 26)"
+    },
+    {
+      "q": "Which list best represents the contents of normal lymph?",
+      "options": [
+        "Water, salts, sugars, proteins, waste and white cells",
+        "Air, mucus, surfactant and epithelial cells",
+        "Water, bile pigments, bile salts and digestive enzymes",
+        "Red cells, hemoglobin, platelets and clotting plugs"
+      ],
+      "answer": 0,
+      "explanation": "يتكوّن اللمف من الماء ومواد ذائبة تشمل السكريات والأملاح والبروتينات والفضلات، ويحمل كريات دم بيضاء. (المحاضرة 4، الشريحة 27)"
+    },
+    {
+      "q": "Which structures are the smallest vessels of the lymphatic system?",
+      "options": [
+        "Lymphatic trunks",
+        "Lymphatic ducts",
+        "Collecting lymphatic vessels",
+        "Lymphatic capillaries"
+      ],
+      "answer": 3,
+      "explanation": "تبدأ الشبكة بالشعيرات اللمفاوية الدقيقة التي تجمع السائل ثم تصبّ في أوعية أكبر. (المحاضرة 4، الشريحة 27)"
+    },
+    {
+      "q": "Which two structures are shown near the entrance to the respiratory and digestive tracts?",
+      "options": [
+        "Appendix and Peyer’s patches",
+        "Thymus and spleen",
+        "Adenoids and tonsils",
+        "Bone marrow and spleen"
+      ],
+      "answer": 2,
+      "explanation": "تقع اللوزتان والناميات خلف الفم والأنف، فتراقبان المستضدات الواردة عبر هذين المدخلين. (المحاضرة 4، الشريحة 28)"
+    },
+    {
+      "q": "Which structures in the anatomy diagram are associated with intestinal immune defense?",
+      "options": [
+        "Spleen and axillary nodes",
+        "Adenoids and tonsils",
+        "Peyer’s patches and appendix",
+        "Thymus and cervical nodes"
+      ],
+      "answer": 2,
+      "explanation": "تتوزع لويحات باير في الأمعاء الدقيقة، وتحتوي الزائدة الدودية أيضًا على نسيج لمفاوي مرتبط بالأمعاء. (المحاضرة 4، الشريحة 28)"
+    },
+    {
+      "q": "When does interstitial fluid become known as lymph?",
+      "options": [
+        "When it leaves a blood capillary",
+        "When it enters a lymphatic capillary",
+        "When it enters a subclavian vein",
+        "When it reaches a lymph node"
+      ],
+      "answer": 1,
+      "explanation": "يُسمّى السائل بين الخلايا سائلًا خلاليًا. وبمجرد دخوله الشعيرات اللمفاوية يُسمّى لمفًا حتى قبل مروره بالعقد. (المحاضرة 4، الشريحة 29)"
+    },
+    {
+      "q": "What structural feature facilitates fluid exchange between blood capillaries and surrounding tissues?",
+      "options": [
+        "A dense layer of cartilage",
+        "Thin capillary walls",
+        "Thick muscular walls",
+        "A capsule of lymphoid follicles"
+      ],
+      "answer": 1,
+      "explanation": "يسمح رِقّ جدار الشعيرة بانتقال السائل والمواد الذائبة بين الدم والحيّز الخلالي. (المحاضرة 4، الشريحة 29)"
+    },
+    {
+      "q": "Which sequence correctly follows drainage from the interstitial space toward venous blood?",
+      "options": [
+        "Vessel → duct → capillary → trunk",
+        "Trunk → capillary → duct → vessel",
+        "Capillary → vessel → trunk → duct",
+        "Duct → trunk → vessel → capillary"
+      ],
+      "answer": 2,
+      "explanation": "يدخل السائل الشعيرات اللمفاوية ثم الأوعية فالجدوع، ويصل عبر القنوات اللمفاوية إلى الدم الوريدي. (المحاضرة 4، الشريحة 29)"
+    },
+    {
+      "q": "Which two major ducts return lymph to the venous circulation?",
+      "options": [
+        "Right lymphatic duct and pancreatic duct",
+        "Cystic duct and thoracic duct",
+        "Thoracic duct and common bile duct",
+        "Right lymphatic duct and thoracic duct"
+      ],
+      "answer": 3,
+      "explanation": "تعود اللمفة إلى الدم عبر القناة اللمفاوية اليمنى والقناة الصدرية قرب اتصال الأوردة تحت الترقوة بالأوردة الوداجية الداخلية. (المحاضرة 4، الشريحة 29)"
+    },
+    {
+      "q": "How does lymph flow differ from blood flow in the circulation diagram?",
+      "options": [
+        "Lymph drains toward veins while blood circulates in a closed loop",
+        "Lymph normally flows from the veins out to the tissues",
+        "Both fluids circulate in separate closed loops driven by the heart",
+        "Lymph flows from arteries directly to veins through the heart"
+      ],
+      "answer": 0,
+      "explanation": "تتحرك اللمفة في اتجاه واحد من الأنسجة نحو الدوران الوريدي، في حين يضخ القلب الدم ضمن دورة مغلقة. (المحاضرة 4، الشريحة 30)"
+    },
+    {
+      "q": "Which structures filter lymph along the collecting vessels before it returns to the veins?",
+      "options": [
+        "Pulmonary alveoli",
+        "Lymph nodes",
+        "Splenic arteries",
+        "Heart valves"
+      ],
+      "answer": 1,
+      "explanation": "تمر اللمفة في طريقها عبر عقد لمفاوية ترشحها وتحتجز ما تحمله من مواد غريبة قبل عودتها إلى الدم. (المحاضرة 4، الشريحة 30)"
+    },
+    {
+      "q": "Which cells in lymph nodes engulf foreign particles carried in lymph?",
+      "options": [
+        "Plasma cells",
+        "Memory B cells",
+        "Macrophages",
+        "Helper T cells"
+      ],
+      "answer": 2,
+      "explanation": "تحتجز العقد اللمفاوية مواد غريبة تصلها مع اللمف، وتبتلعها الخلايا البلعمية الكبيرة الموجودة داخل العقدة. (المحاضرة 4، الشريحة 31)"
+    },
+    {
+      "q": "Besides returning tissue fluid to blood, what do intestinal lymphatic vessels transport?",
+      "options": [
+        "Gastric acid from the stomach to the gut",
+        "Absorbed dietary lipids",
+        "Bile salts from the liver to the gut",
+        "Oxygen bound to hemoglobin"
+      ],
+      "answer": 1,
+      "explanation": "تنقل الأوعية اللمفاوية المعوية جزءًا كبيرًا من الدهون الممتصة في الأمعاء الدقيقة إلى مجرى الدم. (المحاضرة 4، الشريحة 31)"
+    },
+    {
+      "q": "Which site contains a major group of lymph nodes deep in the chest between the lungs?",
+      "options": [
+        "Axilla",
+        "Groin",
+        "Mesentery",
+        "Mediastinum"
+      ],
+      "answer": 3,
+      "explanation": "يقع المنصف داخل الصدر بين الرئتين، ويضم مجموعة مهمة من العقد اللمفاوية العميقة. (المحاضرة 4، الشريحة 31)"
+    },
+    {
+      "q": "An organ in the upper left abdomen filters blood and removes aged red blood cells. Which organ is it?",
+      "options": [
+        "Lymph node",
+        "Spleen",
+        "Thymus",
+        "Tonsil"
+      ],
+      "answer": 1,
+      "explanation": "الطحال أكبر عضو لمفاوي. يقع أعلى يسار البطن، وينقّي الدم من المواد الغريبة ويزيل كريات الدم الحمراء الهرمة. (المحاضرة 4، الشريحة 32)"
+    },
+    {
+      "q": "Which function of the spleen is most directly involved in initiating specific immunity to blood-borne antigens?",
+      "options": [
+        "Transport of intestinal fat",
+        "Maturation of thymocytes",
+        "Destruction of old erythrocytes",
+        "Activation of lymphocytes"
+      ],
+      "answer": 3,
+      "explanation": "إلى جانب ترشيح الدم وإزالة الكريات الهرمة، يسمح الطحال بتنشيط الخلايا اللمفاوية عند التقائها بمستضدات محمولة بالدم. (المحاضرة 4، الشريحة 32)"
+    },
+    {
+      "q": "Which description best fits the thymus?",
+      "options": [
+        "A single abdominal organ that removes old erythrocytes",
+        "A soft bilobed gland prominent in childhood",
+        "A chain of nodules along the groin",
+        "A lymphatic sac at the start of the thoracic duct"
+      ],
+      "answer": 1,
+      "explanation": "تتألف الغدة الزعترية من فصّين وتكون بارزة في الرضاعة والطفولة، ثم يتراجع حجم نسيجها الوظيفي مع العمر. (المحاضرة 4، الشريحة 32)"
+    },
+    {
+      "q": "What are developing T cells within the thymus called?",
+      "options": [
+        "Hepatocytes",
+        "Plasmacytes",
+        "Thymocytes",
+        "Monocytes"
+      ],
+      "answer": 2,
+      "explanation": "تُسمّى الخلايا التائية في مراحل نموها داخل الزعترية بالخلايا الزعترية (Thymocytes). (المحاضرة 4، الشريحة 32)"
+    },
+    {
+      "q": "Which thymic factor is associated with T-cell movement in the lecture?",
+      "options": [
+        "Histamine",
+        "Immunoglobulin A",
+        "Perforin",
+        "Thymosin"
+      ],
+      "answer": 3,
+      "explanation": "تربط المحاضرة الثيموسين بحركة الخلايا التائية، بينما الثيموسايت هو اسم الخلية النامية في الزعترية. (المحاضرة 4، الشريحة 32)"
+    },
+    {
+      "q": "Which sequence matches lymph node groups to neck, armpit and groin, respectively?",
+      "options": [
+        "Cervical, mesenteric, axillary",
+        "Axillary, inguinal, cervical",
+        "Cervical, axillary, inguinal",
+        "Inguinal, cervical, axillary"
+      ],
+      "answer": 2,
+      "explanation": "تقع العقد العنقية في الرقبة والإبطية تحت الذراع والأربية عند اتصال الفخذ بالجذع. (المحاضرة 4، الشريحة 33)"
+    },
+    {
+      "q": "Which nodes lie in the tissue supporting the intestines in the anatomy diagram?",
+      "options": [
+        "Cervical nodes",
+        "Axillary nodes",
+        "Mesenteric nodes",
+        "Mediastinal nodes"
+      ],
+      "answer": 2,
+      "explanation": "تقع العقد المساريقية ضمن المساريقا التي تحمل الأمعاء وتستقبل تصريفها اللمفاوي. (المحاضرة 4، الشريحة 33)"
+    },
+    {
+      "q": "What is the enlarged lymphatic structure at the abdominal origin of the thoracic duct called?",
+      "options": [
+        "Cisterna chyli",
+        "Right lymphatic duct",
+        "Left subclavian vein",
+        "Axillary node"
+      ],
+      "answer": 0,
+      "explanation": "صهريج الكيلوس توسّع لمفاوي في البطن تتجمع فيه اللمفة قبل صعودها عبر القناة الصدرية. (المحاضرة 4، الشريحة 33)"
+    },
+    {
+      "q": "Which node group is closely associated with lymphatic drainage from the breast?",
+      "options": [
+        "Inguinal nodes",
+        "Popliteal nodes",
+        "Axillary nodes",
+        "Mesenteric nodes"
+      ],
+      "answer": 2,
+      "explanation": "يبيّن الرسم مسار الأوعية اللمفاوية للثدي نحو الإبط حيث توجد العقد الإبطية التي تستقبل معظم هذا التصريف. (المحاضرة 4، الشريحة 33)"
+    },
+    {
+      "q": "Near which vein does the thoracic duct normally enter the venous circulation?",
+      "options": [
+        "Right subclavian vein",
+        "Left subclavian vein",
+        "Femoral vein",
+        "Portal vein"
+      ],
+      "answer": 1,
+      "explanation": "تنتهي القناة الصدرية عند الزاوية الوريدية اليسرى قرب الوريد تحت الترقوة الأيسر، بينما تصبّ القناة اللمفاوية اليمنى في الجهة اليمنى. (المحاضرة 4، الشريحة 33)"
+    },
+    {
+      "q": "A lymphocyte stimulates both B cells and cytotoxic T cells by releasing cytokines. Which cell is it?",
+      "options": [
+        "Plasma cell",
+        "Natural killer cell",
+        "Neutrophil",
+        "Helper T cell"
+      ],
+      "answer": 3,
+      "explanation": "تفرز الخلايا التائية المساعدة سيتوكينات تنشّط الخلايا البائية وتدعم تنشيط الخلايا التائية السامة للخلايا، فتنسّق الاستجابة المناعية. (المحاضرة 4، الشريحة 34)"
+    },
+    {
+      "q": "Antibody-coated bacteria are engulfed more efficiently by macrophages. What is the name of this process?",
+      "options": [
+        "Opsonization",
+        "Agglutination",
+        "Chemotaxis",
+        "Neutralization"
+      ],
+      "answer": 0,
+      "explanation": "في الأبسنة (Opsonization) تغلّف الأجسام المضادة سطح البكتيريا، فتتعرف عليها مستقبلات البلعميات بسهولة أكبر ويزداد ابتلاعها. (المحاضرة 4، الشريحة 34)"
+    },
+    {
+      "q": "Which event is characteristic of secondary lymphoid organs?",
+      "options": [
+        "T-cell precursors complete thymic maturation",
+        "Blood stem cells give rise to lymphoid precursors",
+        "B cells first mature in the bone marrow",
+        "Mature lymphocytes respond to foreign antigens"
+      ],
+      "answer": 3,
+      "explanation": "تلتقي الخلايا اللمفاوية الناضجة بالمستضدات في الأعضاء اللمفاوية الثانوية، ومنها الطحال والعقد اللمفاوية، وتبدأ هناك الاستجابة النوعية. (المحاضرة 4، الشريحة 35)"
+    },
+    {
+      "q": "Which lymphocyte lineage normally matures in human bone marrow and gives rise to plasma cells?",
+      "options": [
+        "B lymphocytes",
+        "Natural killer cells",
+        "Cytotoxic T lymphocytes",
+        "Helper T lymphocytes"
+      ],
+      "answer": 0,
+      "explanation": "تنضج الخلايا البائية في نخاع العظم، ويمكن أن تتمايز بعد التنشيط بالمستضد إلى خلايا بلازمية تفرز الأجسام المضادة. (المحاضرة 4، الشريحة 35)"
+    },
+    {
+      "q": "Which lymphocyte population directly kills infected host cells after recognizing a specific foreign peptide?",
+      "options": [
+        "Cytotoxic T cells",
+        "Naive B cells",
+        "Helper T cells",
+        "Regulatory T cells"
+      ],
+      "answer": 0,
+      "explanation": "تتعرّف الخلايا التائية السامة للخلايا على الخلايا المصابة وتقتلها، بينما تساعد الخلايا التائية المساعدة في تنظيم الاستجابة. (المحاضرة 4، الشريحة 35)"
+    },
+    {
+      "q": "Which pair of cells can both engulf foreign material and present antigens to T cells?",
+      "options": [
+        "Plasma cells and neutrophils",
+        "Helper T cells and natural killer cells",
+        "Basophils and eosinophils",
+        "Macrophages and dendritic cells"
+      ],
+      "answer": 3,
+      "explanation": "تلتقط البلعميات الكبيرة والخلايا المتغصنة المواد الغريبة، ثم تعرض أجزاء من مستضداتها على الخلايا التائية لتساعد على تنشيطها. (المحاضرة 4، الشريحة 35)"
+    },
+    {
+      "q": "Which immunoglobulin class is most closely associated with both immediate allergy and defense against worms?",
+      "options": [
+        "IgA",
+        "IgE",
+        "IgG",
+        "IgD"
+      ],
+      "answer": 1,
+      "explanation": "يرتبط IgE بمستقبلات على خلايا مثل الخلايا البدينة والقعدات، ويشارك في الحساسية الفورية وفي مقاومة الديدان الطفيلية. (المحاضرة 4، الشريحة 35)"
+    },
+    {
+      "q": "Which pair represents a cellular and a soluble component of innate defense, respectively?",
+      "options": [
+        "B cell and IgG",
+        "Plasma cell and IgM",
+        "Neutrophil and IgA",
+        "NK cell and complement"
+      ],
+      "answer": 3,
+      "explanation": "الخلية القاتلة الطبيعية عنصر خلوي فطري، والمتممة منظومة بروتينية ذائبة في الدم تشارك في الدفاع الفطري. (المحاضرة 4، الشريحة 36)"
+    }
+  ]
+}

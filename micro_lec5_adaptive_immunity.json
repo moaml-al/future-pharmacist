@@ -1,0 +1,1633 @@
+{
+  "title": "Lec 5: Adaptive Immune Response",
+  "questions": [
+    {
+      "q": "Which comparison correctly links the two adaptive branches to their major targets?",
+      "options": [
+        "Cell-mediated — soluble antigens only, humoral — transplanted cells only",
+        "Cell-mediated — antibodies, humoral — helper T cells",
+        "Cell-mediated — free toxins, humoral — infected cell interiors",
+        "Cell-mediated — infected cells, humoral — extracellular toxins"
+      ],
+      "answer": 3,
+      "explanation": "تستهدف المناعة الخلوية الخلايا المصابة بالدرجة الأولى، بينما تصل الأجسام المضادة في السوائل إلى السموم والعوامل خارج الخلايا. (المحاضرة 5، الشريحة 2)"
+    },
+    {
+      "q": "What initiates the development of an individual's own adaptive response during life?",
+      "options": [
+        "Inheritance of circulating memory cells",
+        "Formation of the skin barrier",
+        "Exposure to a specific antigen",
+        "Continuous production of gastric acid"
+      ],
+      "answer": 2,
+      "explanation": "يحفّز التعرّض لمستضد مثل بروتين ميكروبي أو سمّ تكوّن استجابة نوعية تشمل الخلايا اللمفاوية المتخصصة أو الأجسام المضادة. (المحاضرة 5، الشريحة 3)"
+    },
+    {
+      "q": "A child develops long-term protection after recovering from an infection. Which type of immunity is this?",
+      "options": [
+        "Naturally acquired active",
+        "Naturally acquired passive",
+        "Artificially acquired active",
+        "Artificially acquired passive"
+      ],
+      "answer": 0,
+      "explanation": "دخل المستضد عبر عدوى طبيعية، وصنع جسم الطفل استجابته وذاكرته بنفسه، فهي مناعة طبيعية فعّالة. (المحاضرة 5، الشريحة 3)"
+    },
+    {
+      "q": "An infant receives protective antibodies through breast milk. How is this protection classified?",
+      "options": [
+        "Artificially acquired active",
+        "Naturally acquired active",
+        "Artificially acquired passive",
+        "Naturally acquired passive"
+      ],
+      "answer": 3,
+      "explanation": "ينتقل جسم مضاد جاهز من الأم إلى الرضيع بالحليب، لذا تكون الحماية طبيعية ومنفعلة. (المحاضرة 5، الشريحة 3)"
+    },
+    {
+      "q": "An injection of immune serum supplies preformed antibodies. Which category applies?",
+      "options": [
+        "Artificially acquired active",
+        "Naturally acquired active",
+        "Naturally acquired passive",
+        "Artificially acquired passive"
+      ],
+      "answer": 3,
+      "explanation": "التدخل الطبي يجعل الاكتساب اصطناعيًا، وتلقّي الأجسام المضادة جاهزة يجعله منفعلًا أو سلبيًا. (المحاضرة 5، الشريحة 3)"
+    },
+    {
+      "q": "Which intervention provides immediate specific protection without requiring the recipient to expand antigen-specific lymphocytes first?",
+      "options": [
+        "Exposure to a new antigen during infection",
+        "Induction of a primary B-cell response",
+        "A first dose of an antigen-containing vaccine",
+        "Transfer of preformed antibodies"
+      ],
+      "answer": 3,
+      "explanation": "تستطيع الأجسام المضادة المنقولة العمل فورًا، بينما يحتاج إنتاج أجسام مضادة جديدة إلى تنشيط الخلايا وتكاثرها. (المحاضرة 5، الشريحة 3)"
+    },
+    {
+      "q": "What do recovery from infection and successful active vaccination have in common?",
+      "options": [
+        "The recipient generates an antigen-specific response",
+        "Both transfer ready-made antibodies",
+        "Both require a natural infection",
+        "Neither involves lymphocyte activation"
+      ],
+      "answer": 0,
+      "explanation": "تشترك العدوى والتطعيم الفعّال في تحفيز جهاز الشخص نفسه، ويختلفان في طريقة وصول المستضد. (المحاضرة 5، الشريحة 3)"
+    },
+    {
+      "q": "A newborn has protective antibodies that crossed the placenta before birth. What explains this finding?",
+      "options": [
+        "Artificial active immunization",
+        "Artificial passive transfer",
+        "Natural active immunization",
+        "Natural passive transfer"
+      ],
+      "answer": 3,
+      "explanation": "الجسم المضاد في هذه الحالة من إنتاج الأم، وعبر المشيمة من دون تدخل طبي أو تنشيط مناعة الجنين ضده. (المحاضرة 5، الشريحة 4)"
+    },
+    {
+      "q": "Which example represents artificially acquired active immunity?",
+      "options": [
+        "Vaccination with an antigen",
+        "Receiving antibodies in colostrum",
+        "Injection of immune globulin",
+        "Recovery from a natural infection"
+      ],
+      "answer": 0,
+      "explanation": "يُدخل اللقاح مستضدًا أو يتيح للجسم إنتاجه لتحفيز استجابة مناعية ذاتية، فتكون المناعة اصطناعية فعالة. (المحاضرة 5، الشريحة 4)"
+    },
+    {
+      "q": "Which branch of the cell lineage diagram contains both plasma cells and memory B cells?",
+      "options": [
+        "T-cell progenitor branch",
+        "Granulocyte branch",
+        "Monocyte branch",
+        "B-cell progenitor branch"
+      ],
+      "answer": 3,
+      "explanation": "ترجع الخلايا البلازمية وخلايا الذاكرة البائية إلى أصل بائي مشترك. تختلف النتيجة الوظيفية بعد التنشيط والتمايز. (المحاضرة 5، الشريحة 4)"
+    },
+    {
+      "q": "Which two activities allow macrophages and dendritic cells to connect innate and adaptive defense?",
+      "options": [
+        "Histamine release followed by IgE secretion",
+        "Uptake of microbes followed by antigen presentation",
+        "Complement synthesis followed by T-cell maturation",
+        "Antibody secretion followed by memory formation"
+      ],
+      "answer": 1,
+      "explanation": "تلتقط هذه الخلايا الميكروبات ضمن الدفاع الفطري وتعرض ببتيدات منها للخلايا التائية المساعدة فتربط الذراعين. (المحاضرة 5، الشريحة 5)"
+    },
+    {
+      "q": "Which activity of a macrophage belongs to the innate phase before antigen presentation?",
+      "options": [
+        "Ingesting and killing a microbe",
+        "Expanding a clone of memory B cells",
+        "Recognizing peptide with a T-cell receptor",
+        "Secreting a matching antibody"
+      ],
+      "answer": 0,
+      "explanation": "الابتلاع والقتل من وظائف البلعميات المبكرة، وبعدهما تستطيع عرض أجزاء من المستضد على الخلايا التائية. (المحاضرة 5، الشريحة 5)"
+    },
+    {
+      "q": "Which potent phagocyte is primarily an innate effector rather than a professional antigen-presenting cell for naive helper T cells?",
+      "options": [
+        "Dendritic cell",
+        "B lymphocyte",
+        "Macrophage",
+        "Neutrophil"
+      ],
+      "answer": 3,
+      "explanation": "تتميز العدلات بابتلاع الميكروبات وقتلها سريعًا. أمّا تنشيط الخلايا التائية المساعدة غير المنشطة سابقًا فيعتمد خصوصًا على الخلايا المتغصنة. (المحاضرة 5، الشريحة 5)"
+    },
+    {
+      "q": "What directly links an antigen-presenting cell to activation of an antigen-specific helper T cell?",
+      "options": [
+        "Passive transfer of maternal IgG",
+        "Lysis of a red blood cell",
+        "Release of antibodies by a neutrophil",
+        "Display of a processed antigen to the T cell"
+      ],
+      "answer": 3,
+      "explanation": "تعرض الخلية العارضة ببتيدًا على سطحها كي تتعرّف عليه الخلية التائية الموافقة، وهي خطوة ضرورية لبدء تنشيطها. (المحاضرة 5، الشريحة 5)"
+    },
+    {
+      "q": "Which three adaptive participants are emphasized in the lecture?",
+      "options": [
+        "B lymphocytes, helper T cells and cytotoxic T cells",
+        "NK cells, neutrophils and dendritic cells",
+        "Macrophages, neutrophils and basophils",
+        "Mast cells, eosinophils and monocytes"
+      ],
+      "answer": 0,
+      "explanation": "تساهم الخلايا البائية بإنتاج الأجسام المضادة، وتنسّق الخلايا التائية المساعدة الاستجابة، وتقتل التائية السامة الخلايا المصابة. (المحاضرة 5، الشريحة 6)"
+    },
+    {
+      "q": "Which observation most clearly indicates antigen-specific memory?",
+      "options": [
+        "Immediate defense by intact skin",
+        "Equal protection against every unrelated antigen",
+        "Rapid phagocytosis at a first encounter",
+        "A faster response to antigen X after previous exposure to X"
+      ],
+      "answer": 3,
+      "explanation": "تظهر الذاكرة في تحسن الاستجابة عند تكرار لقاء المستضد نفسه، وهو ما يميزها عن الدفاع السريع العام. (المحاضرة 5، الشريحة 6)"
+    },
+    {
+      "q": "Which two responses make up the specific arm of host defense?",
+      "options": [
+        "Physical barriers and phagocytosis",
+        "Inflammation and gastric acid secretion",
+        "Complement activation and skin protection",
+        "Cell-mediated and antibody-mediated responses"
+      ],
+      "answer": 3,
+      "explanation": "تتفرع المناعة النوعية إلى مناعة بوساطة الخلايا التائية ومناعة خلطية بوساطة الأجسام المضادة. (المحاضرة 5، الشريحة 7)"
+    },
+    {
+      "q": "Why can innate defenses act before the primary adaptive response becomes fully effective?",
+      "options": [
+        "Every antigen must first cause a second infection",
+        "Antibodies must first enter the thymus",
+        "Innate cells require memory B cells to function",
+        "Activation and expansion of specific lymphocytes take several days"
+      ],
+      "answer": 3,
+      "explanation": "تعمل وسائل فطرية متاحة مسبقًا بينما يحتاج تنشيط الخلايا النوعية وتكاثرها وتمايزها إلى عدة أيام. (المحاضرة 5، الشريحة 7)"
+    },
+    {
+      "q": "Which property allows the adaptive immune system to respond to millions of different antigens?",
+      "options": [
+        "Memory",
+        "Chemotaxis",
+        "Diversity",
+        "Cytotoxicity"
+      ],
+      "answer": 2,
+      "explanation": "يعني التنوّع وجود مجموعة كبيرة من المستقبلات المختلفة القادرة مجتمعةً على التعرّف على عدد هائل من المستضدات. (المحاضرة 5، الشريحة 8)"
+    },
+    {
+      "q": "An antibody binds one epitope but fails to bind a similar unrelated structure. Which property is demonstrated?",
+      "options": [
+        "Inflammation",
+        "Persistence",
+        "Specificity",
+        "Diversity"
+      ],
+      "answer": 2,
+      "explanation": "النوعية هي دقّة توجّه الاستجابة إلى محدّد مستضدي بعينه. أمّا التنوّع فيصف اتّساع مجموعة الأهداف الممكنة. (المحاضرة 5، الشريحة 8)"
+    },
+    {
+      "q": "Which cells account for antigen-specific recall many years after the initial response?",
+      "options": [
+        "Neutrophils and basophils",
+        "Memory B and memory T cells",
+        "Mast cells and platelets",
+        "Monocytes and erythrocytes"
+      ],
+      "answer": 1,
+      "explanation": "يستمر جزء من الخلايا البائية والتائية على هيئة خلايا ذاكرة قادرة على الاستجابة السريعة عند تكرار التعرّض. (المحاضرة 5، الشريحة 8)"
+    },
+    {
+      "q": "Interleukins, antibodies and complement act together with lymphocytes and phagocytes to produce which broad host defense reaction?",
+      "options": [
+        "Erythropoiesis",
+        "Inflammation",
+        "Passive immunization",
+        "Thymic maturation"
+      ],
+      "answer": 1,
+      "explanation": "يتكامل عمل الخلايا الدفاعية وبروتينات الإشارة والأجسام المضادة والمتممة لإحداث الاستجابة الالتهابية. (المحاضرة 5، الشريحة 8)"
+    },
+    {
+      "q": "Approximately how long does the comparison table allow for an initial adaptive response to develop?",
+      "options": [
+        "About six minutes",
+        "About six months",
+        "About six seconds",
+        "About six days"
+      ],
+      "answer": 3,
+      "explanation": "يقترح الجدول ستة أيام تقريبًا لتطوّر الاستجابة التكيّفية الأولية. هذه مدة تقريبية تختلف عن زمن كشف الأجسام المضادة في المصل. (المحاضرة 5، الشريحة 9)"
+    },
+    {
+      "q": "What distinguishes innate recognition from the antigen specificity of conventional adaptive receptors?",
+      "options": [
+        "Innate defenses rely on a different memory clone for each epitope",
+        "Innate defenses recognize shared patterns across microbes",
+        "Innate defenses must first generate an antibody",
+        "Only innate cells recognize a unique peptide–MHC complex with a TCR"
+      ],
+      "answer": 1,
+      "explanation": "تتعرف وسائل فطرية على أنماط مشتركة في مجموعات من الميكروبات، بينما ترتبط الاستجابة التكيّفية بمستقبلات نوعية دقيقة. (المحاضرة 5، الشريحة 9)"
+    },
+    {
+      "q": "Which row correctly completes the innate column for speed, specificity and classical immune memory?",
+      "options": [
+        "Rapid, highly antigen-specific, durable B-cell memory",
+        "Delayed, broadly reactive, durable T-cell memory",
+        "Delayed, highly antigen-specific, no memory",
+        "Rapid, broadly reactive, no antigen-specific lymphocyte memory"
+      ],
+      "answer": 3,
+      "explanation": "تعمل المناعة الفطرية سريعًا ضد أنماط مشتركة، ولا تعتمد على ذاكرة الخلايا البائية والتائية المميزة للاستجابة المكتسبة. (المحاضرة 5، الشريحة 10)"
+    },
+    {
+      "q": "Which innate components are listed as supporting antibody-mediated defense in the comparison table?",
+      "options": [
+        "B cells and plasma cells",
+        "Helper and cytotoxic T cells",
+        "Macrophages and NK cells",
+        "Complement and neutrophils"
+      ],
+      "answer": 3,
+      "explanation": "تساعد المتممة والعدلات في التخلص من الميكروبات الموسومة بالأجسام المضادة، لذا يظهران ضمن المساهمات الفطرية في الدفاع الخلطي. (المحاضرة 5، الشريحة 11)"
+    },
+    {
+      "q": "Which innate cell pair is listed under cell-mediated defense in the table?",
+      "options": [
+        "Neutrophils and plasma cells",
+        "B cells and helper T cells",
+        "Macrophages and natural killer cells",
+        "Memory B cells and basophils"
+      ],
+      "answer": 2,
+      "explanation": "تقتل البلعميات ما تبتلعه من ميكروبات وتستطيع الخلايا القاتلة الطبيعية قتل خلايا مصابة. كلاهما يسهم في الدفاع الخلوي الفطري. (المحاضرة 5، الشريحة 11)"
+    },
+    {
+      "q": "Which pair represents the adaptive cellular column of the table?",
+      "options": [
+        "B cells and antibodies",
+        "Macrophages and NK cells",
+        "Helper T cells and cytotoxic T cells",
+        "Complement and neutrophils"
+      ],
+      "answer": 2,
+      "explanation": "تعمل الخلايا التائية المساعدة على تنشيط خلايا منفذة، في حين تستطيع التائية السامة قتل الخلية المستهدفة مباشرة. (المحاضرة 5، الشريحة 11)"
+    },
+    {
+      "q": "Which adaptive product works with complement and neutrophils in humoral immunity?",
+      "options": [
+        "Thymosin released by the thymus",
+        "Histamine released by a basophil",
+        "Perforin released by a cytotoxic T cell",
+        "Antibody secreted by a plasma cell"
+      ],
+      "answer": 3,
+      "explanation": "تنتج الخلايا البلازمية المشتقة من الخلايا البائية أجسامًا مضادة تستطيع الاستعانة بعوامل فطرية مثل المتممة والعدلات. (المحاضرة 5، الشريحة 11)"
+    },
+    {
+      "q": "Which targets make cell-mediated defense especially important?",
+      "options": [
+        "Free extracellular bacterial capsules",
+        "Intracellular mycobacteria and virus-infected cells",
+        "Unbound allergens in nasal mucus",
+        "Soluble toxins circulating in blood"
+      ],
+      "answer": 1,
+      "explanation": "توجد بعض الميكروبات أو مستضداتها داخل خلايا المضيف. تساعد الخلايا التائية على تنشيط البلعميات أو إزالة الخلية المصابة. (المحاضرة 5، الشريحة 12)"
+    },
+    {
+      "q": "Which combination can include intracellular targets of cell-mediated immunity in addition to bacteria and viruses?",
+      "options": [
+        "Allergens and free histamine",
+        "Complement fragments and immunoglobulins",
+        "Certain fungi and protozoa",
+        "Free toxins and soluble antibodies"
+      ],
+      "answer": 2,
+      "explanation": "تتضمن الأمثلة بعض الفطريات والأوّليات التي تقضي مراحل داخل الخلايا، إلى جانب الفيروسات وبعض البكتيريا. (المحاضرة 5، الشريحة 12)"
+    },
+    {
+      "q": "Which complex does a conventional CD4+ helper T cell recognize on an antigen-presenting cell?",
+      "options": [
+        "Peptide with MHC class II",
+        "Peptide with MHC class I",
+        "Intact antigen with IgM",
+        "IgG with an Fc receptor"
+      ],
+      "answer": 0,
+      "explanation": "تتعرف الخلايا التائية المساعدة على ببتيد معروض على جزيء من الصنف الثاني من معقد التوافق النسيجي. (المحاضرة 5، الشريحة 12)"
+    },
+    {
+      "q": "A virus-infected host cell displays a viral peptide to a CD8+ T cell. Which molecule presents it?",
+      "options": [
+        "MHC class I",
+        "Complement C3b",
+        "Surface IgD",
+        "MHC class II"
+      ],
+      "answer": 0,
+      "explanation": "تعرض الخلية المصابة ببتيدات من داخلها على الصنف الأول من MHC لتتعرف عليها الخلايا التائية السامة CD8+. (المحاضرة 5، الشريحة 12)"
+    },
+    {
+      "q": "Which cell interaction is central to delayed-type hypersensitivity in the lecture?",
+      "options": [
+        "Helper T cells activating macrophages",
+        "IgA binding in saliva",
+        "IgG crossing the placenta",
+        "IgE cross-linking on mast cells"
+      ],
+      "answer": 0,
+      "explanation": "يعتمد فرط التحسّس المتأخر على إشارات الخلايا التائية المساعدة وتنشيط البلعميات، ويختلف عن التحسّس الفوري بوساطة IgE. (المحاضرة 5، الشريحة 12)"
+    },
+    {
+      "q": "Which three targets can be directly attacked by cytotoxic T lymphocytes?",
+      "options": [
+        "Free toxins, viruses in plasma and soluble antigens",
+        "Platelets, antibodies and complement proteins",
+        "Mucus, allergens and secreted toxins",
+        "Graft cells, tumor cells and virus-infected cells"
+      ],
+      "answer": 3,
+      "explanation": "تستهدف الخلايا التائية السامة خلايا تحمل محدّدات غريبة أو غير طبيعية، ومنها خلايا الطعم والأورام والخلايا المصابة بفيروس. (المحاضرة 5، الشريحة 12)"
+    },
+    {
+      "q": "After appropriate activation, what happens to both antigen-specific helper and cytotoxic T-cell populations?",
+      "options": [
+        "They become antibody-secreting plasma cells",
+        "They switch their receptors to IgE",
+        "They lose all antigen receptors",
+        "They expand by clonal proliferation"
+      ],
+      "answer": 3,
+      "explanation": "يتكاثر كل نمط تائي منشّط مولّدًا نسيلة من الخلايا ذات النوعية نفسها، وقد تفرز هذه الخلايا سيتوكينات. (المحاضرة 5، الشريحة 12)"
+    },
+    {
+      "q": "Which threat is particularly accessible to circulating antibodies?",
+      "options": [
+        "An extracellular bacterial toxin",
+        "A microbial peptide inside a sealed intracellular vesicle",
+        "An intracellular organism hidden inside a macrophage",
+        "A viral protein inside a host cell cytoplasm"
+      ],
+      "answer": 0,
+      "explanation": "تصل الأجسام المضادة إلى السموم الحرة في السوائل خارج الخلايا ويمكنها تحييدها قبل ارتباطها بالأنسجة. (المحاضرة 5، الشريحة 13)"
+    },
+    {
+      "q": "Which pair can present microbial peptides on class II MHC to helper T cells during a humoral response?",
+      "options": [
+        "Macrophages and B cells",
+        "Neutrophils and red cells",
+        "Platelets and erythrocytes",
+        "NK cells and cytotoxic T cells"
+      ],
+      "answer": 0,
+      "explanation": "تعبّر البلعميات والخلايا البائية عن MHC II وتستطيع عرض الببتيدات على الخلايا المساعدة أثناء الاستجابة الخلطية. (المحاضرة 5، الشريحة 13)"
+    },
+    {
+      "q": "What determines which B-cell clone responds to a particular antigen when helper signals are available?",
+      "options": [
+        "It carries the largest number of complement proteins",
+        "It is closest to the blood vessel",
+        "Its surface antibody matches that antigen",
+        "Its nucleus contains the most DNA"
+      ],
+      "answer": 2,
+      "explanation": "تحدّد ملاءمة مستقبل الخلية البائية للمستضد أيّ نسيلة تُنتقى، ثم تدعم إشارات الخلية المساعدة تكاثرها. (المحاضرة 5، الشريحة 13)"
+    },
+    {
+      "q": "Why is antibody-mediated defense especially useful against encapsulated pneumococci?",
+      "options": [
+        "Their capsule prevents secretion of antibodies",
+        "Their capsule directly activates CD8+ T cells",
+        "The polysaccharide capsule impedes phagocytosis",
+        "They are controlled exclusively inside infected cells"
+      ],
+      "answer": 2,
+      "explanation": "تعرقل المحفظة عديدة السكريات البلعمة. يسهّل ارتباط الأجسام المضادة بسطح المكورات الرئوية تعرّف البلعميات عليها وابتلاعها. (المحاضرة 5، الشريحة 13)"
+    },
+    {
+      "q": "What is the most direct protective effect of antitoxin antibodies against tetanus?",
+      "options": [
+        "Using perforin to lyse infected neurons",
+        "Presenting toxin to CD8+ cells on MHC I",
+        "Converting a toxin into a memory cell",
+        "Binding free toxin and blocking its interaction with targets"
+      ],
+      "answer": 3,
+      "explanation": "ترتبط الأجسام المضادة بسمّ الكزاز الحر فتحجب ارتباطه بالهدف، وهذا مثال على التحييد. (المحاضرة 5، الشريحة 13)"
+    },
+    {
+      "q": "Which toxin-producing bacterium illustrates the importance of humoral defense in the lecture?",
+      "options": [
+        "Plasmodium falciparum",
+        "Mycobacterium tuberculosis",
+        "Clostridium tetani",
+        "Candida albicans"
+      ],
+      "answer": 2,
+      "explanation": "اختارت المحاضرة المطثية الكزازية مثالًا على بكتيريا يسبّب سمّها المرض، لذلك يهم تحييد السم بالأجسام المضادة. (المحاضرة 5، الشريحة 14)"
+    },
+    {
+      "q": "Which order best matches the simplified T-dependent B-cell response?",
+      "options": [
+        "Secretion → expansion → T-cell help → differentiation → recognition",
+        "Antigen recognition → T-cell help → expansion → differentiation → secretion",
+        "T-cell help → secretion → recognition → differentiation → expansion",
+        "Differentiation → recognition → secretion → expansion → T-cell help"
+      ],
+      "answer": 1,
+      "explanation": "بعد التعرّف على المستضد وتلقّي المساعدة التائية تتكاثر الخلايا البائية وتتمايز، ثم تفرز الخلايا البلازمية الأجسام المضادة. (المحاضرة 5، الشريحة 14)"
+    },
+    {
+      "q": "Which event increases the number of B cells with the selected antigen specificity before differentiation?",
+      "options": [
+        "Clonal proliferation",
+        "Complement fixation",
+        "Antibody release",
+        "Opsonization"
+      ],
+      "answer": 0,
+      "explanation": "يُضاعف التكاثر النسيلي عدد الخلايا البائية الموافقة للمستضد قبل أن تتمايز إلى خلايا منفّذة وأخرى للذاكرة. (المحاضرة 5، الشريحة 14)"
+    },
+    {
+      "q": "In the activation diagram, which signal travels from the activated helper T cell to the B cell?",
+      "options": [
+        "C3b deposits",
+        "Cytokines",
+        "Perforin pores",
+        "Secreted IgM"
+      ],
+      "answer": 1,
+      "explanation": "تُفرز الخلية التائية المساعدة سيتوكينات تدعم نمو الخلية البائية وتمايزها عند تلقي إشارات التنشيط المناسبة. (المحاضرة 5، الشريحة 14)"
+    },
+    {
+      "q": "Which two molecules coat the bacterium in the opsonization diagram?",
+      "options": [
+        "IgG and C3b",
+        "IgA and perforin",
+        "IgE and histamine",
+        "IgD and IL-2"
+      ],
+      "answer": 0,
+      "explanation": "يعمل IgG والجزء C3b كواسمين على سطح البكتيريا، ويملك كل منهما مستقبلًا مناسبًا على البلعمية. (المحاضرة 5، الشريحة 15)"
+    },
+    {
+      "q": "Which receptor is labeled CD16 on the macrophage in the diagram?",
+      "options": [
+        "A C3b receptor",
+        "An Fc receptor for IgG",
+        "A T-cell receptor",
+        "A receptor for IL-2"
+      ],
+      "answer": 1,
+      "explanation": "يرمز CD16 في الرسم إلى مستقبل يتعرّف على الجزء الثابت Fc من IgG المرتبط بالهدف. (المحاضرة 5، الشريحة 15)"
+    },
+    {
+      "q": "A bacterium carries C3b but no antibody. Which receptor can still support its uptake by a macrophage?",
+      "options": [
+        "A T-cell receptor recognizing MHC I",
+        "A complement receptor recognizing C3b",
+        "A B-cell receptor for soluble toxin",
+        "An Fc receptor binding IgG"
+      ],
+      "answer": 1,
+      "explanation": "تتعرّف مستقبلات المتممة على C3b المرتبط بالميكروب، فتسمح بالتقاطه حتى عند غياب تغليفه بالأجسام المضادة. (المحاضرة 5، الشريحة 15)"
+    },
+    {
+      "q": "Which pair consists of cytokine signals used for communication between immune cells?",
+      "options": [
+        "Perforin and granzymes",
+        "CD4 and CD8",
+        "IgM and IgD",
+        "Interleukins and interferon-gamma"
+      ],
+      "answer": 3,
+      "explanation": "تنقل الإنترلوكينات والإنترفيرون غاما إشارات بين الخلايا المناعية وتغيّر نشاطها أو توجه تمايزها. (المحاضرة 5، الشريحة 16)"
+    },
+    {
+      "q": "A naive helper T cell receives a strong IL-12 signal. Which differentiation pathway is favored?",
+      "options": [
+        "Th1",
+        "Th17",
+        "Th2",
+        "Regulatory T cell"
+      ],
+      "answer": 0,
+      "explanation": "يدفع IL-12 الخلية التائية المساعدة غير المتمايزة باتجاه نمط Th1 الداعم للدفاع الخلوي. (المحاضرة 5، الشريحة 16)"
+    },
+    {
+      "q": "Which signal favors differentiation of a naive CD4+ helper cell toward the Th2 pathway?",
+      "options": [
+        "IL-12",
+        "IL-4",
+        "IFN-γ",
+        "IL-8"
+      ],
+      "answer": 1,
+      "explanation": "يعزّز IL-4 تمايز الخلية المساعدة إلى النمط Th2 الذي يدعم الاستجابة الخلطية. (المحاضرة 5، الشريحة 16)"
+    },
+    {
+      "q": "How does a memory B cell differ functionally from a plasma cell?",
+      "options": [
+        "It releases perforin to kill infected cells",
+        "It is the main source of antibody during ongoing high-rate secretion",
+        "It has lost its antigen specificity",
+        "It is primed to respond rapidly on re-exposure"
+      ],
+      "answer": 3,
+      "explanation": "تتخصّص الخلية البلازمية بالإفراز الكثيف، بينما تبقى خلية الذاكرة البائية جاهزة للاستجابة السريعة عند عودة المستضد. (المحاضرة 5، الشريحة 16)"
+    },
+    {
+      "q": "In the viral neutralization diagram, which interaction is blocked by antibodies?",
+      "options": [
+        "CD4 binding to MHC II",
+        "IL-2 binding to a T-cell receptor for IL-2",
+        "IgG binding to a macrophage Fc receptor",
+        "Viral spike binding to ACE2 on a human cell"
+      ],
+      "answer": 3,
+      "explanation": "تغطي الأجسام المضادة المعادِلة موقع الارتباط على البروتين الشوكي، فتعيق اتصاله بمستقبل ACE2 على خلية الإنسان. (المحاضرة 5، الشريحة 17)"
+    },
+    {
+      "q": "At what stage does the illustrated neutralizing antibody exert its direct effect?",
+      "options": [
+        "Before the free virus attaches to its host cell",
+        "During MHC I synthesis inside the host cell",
+        "After an infected cell undergoes apoptosis",
+        "After a cytotoxic T cell releases granules"
+      ],
+      "answer": 0,
+      "explanation": "يوضّح الرسم تعطيل ارتباط الفيروس الحر بالخلية قبل دخوله، وتختلف هذه الخطوة عن قتل الخلايا المصابة. (المحاضرة 5، الشريحة 17)"
+    },
+    {
+      "q": "Which signal from Th1 cells is shown acting on both B cells and macrophages?",
+      "options": [
+        "IFN-γ",
+        "IL-5",
+        "IL-8",
+        "IL-4"
+      ],
+      "answer": 0,
+      "explanation": "يدعم الإنترفيرون غاما تنشيط البلعميات وتكوين أنواع من IgG تساعد في وسم الميكروبات. (المحاضرة 5، الشريحة 18)"
+    },
+    {
+      "q": "What antibody property is highlighted on the B-cell side of the Th1 diagram?",
+      "options": [
+        "IgG that promotes opsonization and complement binding",
+        "IgA that directly kills infected host cells",
+        "IgE that triggers mast cell degranulation",
+        "IgD that acts only as a soluble toxin"
+      ],
+      "answer": 0,
+      "explanation": "يبيّن الرسم إنتاج أنماط من IgG ترتبط بالمتممة وتسهّل التقاط البكتيريا بواسطة مستقبلات Fc على البلعميات. (المحاضرة 5، الشريحة 18)"
+    },
+    {
+      "q": "What is the result of classical macrophage activation in the Th1 pathway?",
+      "options": [
+        "Enhanced killing of ingested microbes",
+        "Conversion into a plasma cell",
+        "Loss of phagocytic capacity",
+        "Secretion of surface IgD"
+      ],
+      "answer": 0,
+      "explanation": "تزيد إشارات Th1، ولا سيما الإنترفيرون غاما، قدرة البلعميات على قتل الميكروبات التي ابتلعتها. (المحاضرة 5، الشريحة 18)"
+    },
+    {
+      "q": "Which cell first contains Mycobacterium tuberculosis in the granuloma diagram?",
+      "options": [
+        "T lymphocyte",
+        "Plasma cell",
+        "Macrophage",
+        "Eosinophil"
+      ],
+      "answer": 2,
+      "explanation": "يبدأ تسلسل الرسم ببلعمية كبيرة تحمل المتفطّرة السلية، ثم تتجمع خلايا أخرى حولها. (المحاضرة 5، الشريحة 19)"
+    },
+    {
+      "q": "Which sequence follows the stages of granuloma development illustrated in the lecture?",
+      "options": [
+        "Innate granuloma → chronic granuloma → infection → immune granuloma",
+        "Infection → innate granuloma → immune granuloma → chronic granuloma",
+        "Infection → chronic granuloma → immune granuloma → innate granuloma",
+        "Immune granuloma → infection → chronic granuloma → innate granuloma"
+      ],
+      "answer": 1,
+      "explanation": "يبدأ التجمّع بخلايا فطرية، ثم تنضم الخلايا التائية فتتكوّن الحبيبة المناعية، وقد تصبح مزمنة ومحاطة بالتليّف. (المحاضرة 5، الشريحة 19)"
+    },
+    {
+      "q": "Which population becomes prominent around the innate cell cluster as an immune granuloma develops?",
+      "options": [
+        "T lymphocytes",
+        "Platelets",
+        "Plasma cells",
+        "Erythrocytes"
+      ],
+      "answer": 0,
+      "explanation": "تُمثّل النقاط الداكنة في الرسم خلايا تائية تتجمع حول البلعميات والوحيدات والعدلات والخلايا المتغصنة مع بدء الاستجابة النوعية. (المحاضرة 5، الشريحة 19)"
+    },
+    {
+      "q": "Which features distinguish the chronic granuloma in the final panel?",
+      "options": [
+        "An isolated infected macrophage without other cells",
+        "Fibrotic encapsulation with foamy and epithelioid macrophages",
+        "A follicle filled with resting B cells",
+        "A cluster consisting solely of neutrophils"
+      ],
+      "answer": 1,
+      "explanation": "تميّز المرحلة المزمنة محفظة ليفية حول التجمّع وظهور بلعميات رغوية وأخرى شبيهة بالخلايا الظهارية. (المحاضرة 5، الشريحة 19)"
+    },
+    {
+      "q": "Before a helper T cell recognizes viral antigen, what happens to viral proteins inside the presenting cell?",
+      "options": [
+        "They are processed into short peptides",
+        "They become immunoglobulin heavy chains",
+        "They are converted into intact T-cell receptors",
+        "They bind directly to the CD8 molecule in blood"
+      ],
+      "answer": 0,
+      "explanation": "تُعالج الخلية العارضة البروتينات الفيروسية إلى ببتيدات قصيرة، وتعرضها على MHC II للتعرّف المساعد. (المحاضرة 5، الشريحة 20)"
+    },
+    {
+      "q": "In the antiviral response diagram, which cytokine from an activated helper T cell supports cytotoxic T-cell expansion?",
+      "options": [
+        "IL-5",
+        "IL-2",
+        "IL-8",
+        "IL-4"
+      ],
+      "answer": 1,
+      "explanation": "يرتبط IL-2 بمستقبلاته على الخلايا التائية ويدعم تكاثرها، ومنها الخلايا التائية السامة للخلايا. (المحاضرة 5، الشريحة 20)"
+    },
+    {
+      "q": "Which combination coordinates defense against free virus and cells already infected with it?",
+      "options": [
+        "Antibodies kill intracellular virus and B cells secrete perforin",
+        "Helper T cells neutralize virions by secreting IgG",
+        "Antibodies block free virus and cytotoxic T cells kill infected cells",
+        "CD8+ cells produce antibodies and plasma cells lyse host cells"
+      ],
+      "answer": 2,
+      "explanation": "تمنع الأجسام المضادة الفيروس الحر من دخول خلايا جديدة، وتتولى الخلايا التائية السامة إزالة الخلايا التي أُصيبت بالفعل. (المحاضرة 5، الشريحة 20)"
+    },
+    {
+      "q": "Which memory populations appear downstream of antiviral activation in the diagram?",
+      "options": [
+        "Memory plasma cells and mast cells only",
+        "Memory CD4+ cells, memory CD8+ cells and memory B cells",
+        "Memory neutrophils, platelets and erythrocytes",
+        "Memory basophils and monocytes only"
+      ],
+      "answer": 1,
+      "explanation": "يبين الرسم تفرّع خلايا ذاكرة من المسارات التائية المساعدة والتائية السامة والبائية، ما يدعم سرعة الاستجابة اللاحقة. (المحاضرة 5، الشريحة 20)"
+    },
+    {
+      "q": "What provides antigen specificity on both CD4+ and CD8+ T lymphocytes?",
+      "options": [
+        "Membrane IgM",
+        "IL-2 receptor",
+        "T-cell receptor (TCR)",
+        "Membrane IgD"
+      ],
+      "answer": 2,
+      "explanation": "يتعرف مستقبل الخلية التائية على ببتيد محدد معروض على MHC. ويساعد CD4 أو CD8 على الارتباط بالصنف الموافق. (المحاضرة 5، الشريحة 21)"
+    },
+    {
+      "q": "Which membrane immunoglobulins act as antigen receptors on mature naive B cells?",
+      "options": [
+        "IgG and IgA",
+        "IgM and IgD",
+        "IgG and IgE",
+        "IgA and IgE"
+      ],
+      "answer": 1,
+      "explanation": "يحمل سطح الخلية البائية الناضجة قبل تنشيطها جزيئات من IgM وIgD ترتبط بالمستضد مباشرة. (المحاضرة 5، الشريحة 21)"
+    },
+    {
+      "q": "Which recognition step can a B-cell receptor perform that a conventional T-cell receptor cannot?",
+      "options": [
+        "Use CD8 as its antigen-binding site",
+        "Bind an intact native antigen directly",
+        "Require MHC II for every initial binding event",
+        "Recognize only peptides carried by MHC I"
+      ],
+      "answer": 1,
+      "explanation": "يرتبط مستقبل الخلية البائية بالمستضد في حالته الأصلية، أما مستقبل الخلية التائية التقليدية فيتعرّف على ببتيد معروض على MHC. (المحاضرة 5، الشريحة 21)"
+    },
+    {
+      "q": "After a B cell binds and processes a protein, how can it show a fragment to a helper T cell?",
+      "options": [
+        "Bind the fragment to secreted IL-2",
+        "Present a peptide on MHC II",
+        "Display intact protein on CD8",
+        "Secrete the peptide as IgD"
+      ],
+      "answer": 1,
+      "explanation": "تُدخل الخلية البائية البروتين وتعالجه ثم تعرض ببتيدًا منه ضمن MHC II ليتعرف عليه مستقبل الخلية المساعدة. (المحاضرة 5، الشريحة 21)"
+    },
+    {
+      "q": "Why can the same interleukin act on lymphocytes with different antigen specificities?",
+      "options": [
+        "It changes every B-cell receptor to the same specificity",
+        "It replaces MHC on antigen-presenting cells",
+        "It recognizes the unique epitope bound by each TCR",
+        "It signals through a cytokine receptor without selecting a particular antigen"
+      ],
+      "answer": 3,
+      "explanation": "يتوقف تأثير الإنترلوكين على وجود مستقبله الملائم. وتأتي نوعية التعرّف على المستضد من مستقبلات الخلايا اللمفاوية. (المحاضرة 5، الشريحة 21)"
+    },
+    {
+      "q": "Into which two broad categories does the lecture divide T-cell functions?",
+      "options": [
+        "Natural and artificial",
+        "Primary and secondary",
+        "Regulatory and effector",
+        "Secretory and placental"
+      ],
+      "answer": 2,
+      "explanation": "تنظّم بعض الخلايا التائية نشاط خلايا أخرى، وتنفّذ خلايا تائية وظائف دفاعية مباشرة مثل قتل الخلايا المصابة. (المحاضرة 5، الشريحة 22)"
+    },
+    {
+      "q": "Which set correctly summarizes the three helper functions of CD4+ cells?",
+      "options": [
+        "Support plasma-cell development, activate CD8+ cells and assist macrophages",
+        "Form membrane pores, secrete IgA and transport lymph",
+        "Secrete IgG, engulf bacteria and synthesize complement",
+        "Mature erythrocytes, produce histamine and digest antibodies"
+      ],
+      "answer": 0,
+      "explanation": "تساعد خلايا CD4+ الخلايا البائية على التمايز، وتدعم تنشيط التائيات السامة وقدرة البلعميات على القتل. (المحاضرة 5، الشريحة 22)"
+    },
+    {
+      "q": "Which helper subsets are contrasted for their roles in cellular and antibody-mediated defense?",
+      "options": [
+        "IgM and IgD",
+        "CD8 and NK",
+        "C3a and C3b",
+        "Th1 and Th2"
+      ],
+      "answer": 3,
+      "explanation": "تركز المقارنة على دور Th1 في دعم الدفاع الخلوي ودور Th2 في دعم بعض الاستجابات الخلطية. (المحاضرة 5، الشريحة 22)"
+    },
+    {
+      "q": "Which arm of adaptive defense is especially important against Mycobacterium tuberculosis living inside macrophages?",
+      "options": [
+        "IgE-mediated immediate allergy",
+        "Passive transfer of IgA",
+        "Neutralization of free toxin",
+        "Cell-mediated immunity"
+      ],
+      "answer": 3,
+      "explanation": "تحتاج مكافحة المتفطرات داخل البلعميات إلى مناعة خلوية تنشّط الخلية البلعمية حتى تتحسن قدرتها على قتل ما ابتلعته. (المحاضرة 5، الشريحة 23)"
+    },
+    {
+      "q": "Which Th1 cytokine makes macrophages more effective against intracellular microbes?",
+      "options": [
+        "IL-8",
+        "IL-4",
+        "Interferon-gamma",
+        "IL-5"
+      ],
+      "answer": 2,
+      "explanation": "الإنترفيرون غاما إشارة مهمة لتنشيط البلعميات وزيادة قدرتها القاتلة للميكروبات داخل الخلايا. (المحاضرة 5، الشريحة 23)"
+    },
+    {
+      "q": "How does IFN-γ affect expression of antigen-presenting MHC molecules in the lecture?",
+      "options": [
+        "It decreases both classes",
+        "It increases both MHC I and MHC II expression",
+        "It removes MHC I while preserving only MHC II",
+        "It replaces MHC molecules with antibodies"
+      ],
+      "answer": 1,
+      "explanation": "يزيد الإنترفيرون غاما التعبير عن جزيئات MHC من الصنفين الأول والثاني، فيدعم عرض الببتيدات. (المحاضرة 5، الشريحة 23)"
+    },
+    {
+      "q": "Which B-cell change is associated with IFN-γ in the Th1 response?",
+      "options": [
+        "Switching to IgG subclasses effective at opsonization",
+        "Switching exclusively to IgE",
+        "Replacing membrane immunoglobulin with CD8",
+        "Losing antigen recognition after activation"
+      ],
+      "answer": 0,
+      "explanation": "يساعد الإنترفيرون غاما في التحول إلى فئات فرعية من IgG تتميّز بقدرتها على تسهيل البلعمة. (المحاضرة 5، الشريحة 23)"
+    },
+    {
+      "q": "Which cytokine functions as a growth factor for both CD4+ and CD8+ T cells?",
+      "options": [
+        "IL-2",
+        "IL-8",
+        "IL-4",
+        "IL-5"
+      ],
+      "answer": 0,
+      "explanation": "يحفّز IL-2 تكاثر الخلايا التائية المساعدة والسامة المنشّطة، لذلك يوصف بعامل نمو الخلايا التائية. (المحاضرة 5، الشريحة 23)"
+    },
+    {
+      "q": "Which pair of Th2 cytokines supports B-cell growth and differentiation toward plasma cells in the lecture?",
+      "options": [
+        "IL-2 and IFN-γ",
+        "IL-12 and IFN-γ",
+        "IL-4 and IL-5",
+        "IL-8 and IL-12"
+      ],
+      "answer": 2,
+      "explanation": "يساعد IL-4 وIL-5 الصادران عن Th2 على نمو الخلايا البائية وتمايزها إلى خلايا تفرز الأجسام المضادة. (المحاضرة 5، الشريحة 24)"
+    },
+    {
+      "q": "Which cytokine encourages antibody class switching to IgE during defense against worms?",
+      "options": [
+        "IL-8",
+        "IL-4",
+        "IL-2",
+        "IL-12"
+      ],
+      "answer": 1,
+      "explanation": "يحفّز IL-4 تبديل فئة الجسم المضاد إلى IgE، ما يدعم الدفاع عن الجسم في مواجهة الديدان. (المحاضرة 5، الشريحة 24)"
+    },
+    {
+      "q": "A Th2 response increases the number and activity of eosinophils. Which cytokine is most directly responsible?",
+      "options": [
+        "IL-2",
+        "IL-5",
+        "IL-12",
+        "IL-8"
+      ],
+      "answer": 1,
+      "explanation": "يزيد IL-5 أعداد الحمضات وينشّطها، فتشارك بكفاءة أكبر في الاستجابة للطفيليات. (المحاضرة 5، الشريحة 24)"
+    },
+    {
+      "q": "Which antibody class is associated with IL-5-supported mucosal responses in the gut?",
+      "options": [
+        "IgM",
+        "IgD",
+        "IgE",
+        "IgA"
+      ],
+      "answer": 3,
+      "explanation": "يدعم IL-5 إنتاج IgA من الخلايا البائية المهيّأة لذلك، ويساهم IgA الإفرازي في حماية مخاطية الأمعاء. (المحاضرة 5، الشريحة 24)"
+    },
+    {
+      "q": "Which combination best explains the complementary effects of IL-4 and IL-5 during a helminth infection?",
+      "options": [
+        "IgG placental transfer and thymic maturation",
+        "CD8+ expansion and perforin synthesis",
+        "IgE production and eosinophil activation",
+        "Neutrophil recruitment and complement cleavage"
+      ],
+      "answer": 2,
+      "explanation": "يعزّز IL-4 إنتاج IgE ويدعم IL-5 الحمضات، فتجتمع آليتان متكاملتان ضد الديدان. (المحاضرة 5، الشريحة 24)"
+    },
+    {
+      "q": "Which macrophage-derived cytokine promotes Th1 differentiation while limiting the competing Th2 response?",
+      "options": [
+        "IL-8",
+        "IL-4",
+        "IL-5",
+        "IL-12"
+      ],
+      "answer": 3,
+      "explanation": "يساعد IL-12 الصادر عن البلعميات على توجيه الاستجابة نحو Th1 والحدّ من غلبة نمط Th2. (المحاضرة 5، الشريحة 25)"
+    },
+    {
+      "q": "Which change accompanies a strong IL-4 signal during helper T-cell differentiation?",
+      "options": [
+        "Complete inhibition of Th2 development",
+        "Reduced Th1 differentiation",
+        "Conversion of CD4+ cells into B cells",
+        "Preferential expansion of Th1 over Th2"
+      ],
+      "answer": 1,
+      "explanation": "يشجّع IL-4 تمايز Th2 ويثبّط الاتجاه إلى نمط Th1، فيؤثّر في توازن الاستجابة. (المحاضرة 5، الشريحة 25)"
+    },
+    {
+      "q": "Which cytokine acts as a powerful chemoattractant for neutrophils in infected tissue?",
+      "options": [
+        "IL-5",
+        "IL-8 (CXCL8)",
+        "IL-2",
+        "IL-4"
+      ],
+      "answer": 1,
+      "explanation": "يوجّه IL-8 حركة العدلات نحو النسيج الملتهب. يعمل هنا كإشارة جذب كيميائي. (المحاضرة 5، الشريحة 25)"
+    },
+    {
+      "q": "Which helper subset is linked to neutrophil recruitment through induction of inflammatory chemokines?",
+      "options": [
+        "Th17",
+        "Naive CD8+ T cells",
+        "Th2",
+        "Regulatory T cells"
+      ],
+      "answer": 0,
+      "explanation": "تسهم خلايا Th17 عبر إشارات منها IL-17 في تحفيز إنتاج كيموكينات مثل IL-8 في الأنسجة، ما يجذب العدلات. (المحاضرة 5، الشريحة 25)"
+    },
+    {
+      "q": "Which T-cell subset can directly contribute to rejection by killing cells of a tissue graft?",
+      "options": [
+        "Th2 cells",
+        "Regulatory CD4+ cells",
+        "CD8+ cytotoxic T cells",
+        "Naive CD4+ cells"
+      ],
+      "answer": 2,
+      "explanation": "يمكن للخلايا التائية السامة CD8+ التعرّف على خلايا الطعم وقتلها، فتشارك في رفض الأنسجة المزروعة. (المحاضرة 5، الشريحة 25)"
+    },
+    {
+      "q": "Which two components of cytotoxic granules cooperate in killing a target cell?",
+      "options": [
+        "Perforin and granzymes",
+        "IgM and IgD",
+        "C3b and IgG",
+        "IL-4 and IL-5"
+      ],
+      "answer": 0,
+      "explanation": "تحتوي حبيبات الخلايا التائية السامة على بيرفورين يساعد على دخول الغرانزيمات، وإنزيمات غرانزيم تحفّز موت الخلية. (المحاضرة 5، الشريحة 25)"
+    },
+    {
+      "q": "In the cytotoxic T-cell diagram, which molecule forms pores that facilitate granzyme entry?",
+      "options": [
+        "Caspase",
+        "IL-12",
+        "Perforin",
+        "IgG"
+      ],
+      "answer": 2,
+      "explanation": "يُحدث البيرفورين مسامًا غشائية تساعد الغرانزيمات على الوصول إلى داخل الخلية المستهدفة. (المحاضرة 5، الشريحة 26)"
+    },
+    {
+      "q": "What intracellular enzymes are activated by granzymes in the illustrated killing pathway?",
+      "options": [
+        "Interleukins",
+        "Caspases",
+        "Complement receptors",
+        "Immunoglobulins"
+      ],
+      "answer": 1,
+      "explanation": "تنشّط الغرانزيمات إنزيمات الكاسبيز داخل الخلية، فتبدأ سلسلة تفكيك منظّم لمكوّناتها. (المحاضرة 5، الشريحة 26)"
+    },
+    {
+      "q": "What is the final outcome of the perforin–granzyme pathway shown in the figure?",
+      "options": [
+        "Antibody secretion by the target cell",
+        "Clonal expansion of the target cell",
+        "Apoptosis of the target cell",
+        "Conversion of the target into a macrophage"
+      ],
+      "answer": 2,
+      "explanation": "ينتهي تنشيط الكاسبيز بالاستماتة، أي موت الخلية المستهدفة المبرمج. (المحاضرة 5، الشريحة 26)"
+    },
+    {
+      "q": "Which CD4+ subset can suppress both helper and cytotoxic T-cell effector functions?",
+      "options": [
+        "Th1 cells",
+        "Regulatory T cells (Treg)",
+        "Th2 cells",
+        "Memory B cells"
+      ],
+      "answer": 1,
+      "explanation": "تحدّ الخلايا التائية التنظيمية من نشاط التائيات المساعدة CD4+ والتائيات السامة CD8+، وتسمى أيضًا الخلايا الكابحة. (المحاضرة 5، الشريحة 27)"
+    },
+    {
+      "q": "If regulatory T-cell activity falls, what is the most direct expected change in the pathways shown?",
+      "options": [
+        "Loss of the capacity of IgG to bind antigen",
+        "Less inhibition of CD4+ and CD8+ effector responses",
+        "Greater inhibition of both effector populations",
+        "Direct prevention of complement cleavage"
+      ],
+      "answer": 1,
+      "explanation": "يخفّ الكبح الذي تمارسه الخلايا التنظيمية عند نقص نشاطها، وقد تنشط الاستجابة التائية المنفّذة بشكل مفرط. (المحاضرة 5، الشريحة 27)"
+    },
+    {
+      "q": "Which immunoglobulin acts as a monomeric surface receptor during the B-cell induction step illustrated here?",
+      "options": [
+        "IgM",
+        "IgE",
+        "IgG",
+        "IgA"
+      ],
+      "answer": 0,
+      "explanation": "يعمل IgM الغشائي الأحادي مستقبلًا للمستضد على الخلية البائية، بينما يكون IgM المفرز عادة خماسيًا. (المحاضرة 5، الشريحة 28)"
+    },
+    {
+      "q": "Which set contains only nonprotein molecules that can serve as targets of B-cell antigen receptors?",
+      "options": [
+        "Immunoglobulins, sugars, lipids and RNA",
+        "Carbohydrates, lipids, DNA and RNA",
+        "Cytokines, albumin, DNA and sugars",
+        "Peptides, DNA, lipids and enzymes"
+      ],
+      "answer": 1,
+      "explanation": "يمكن لمستقبل الخلية البائية التعرّف مباشرةً على جزيئات متنوعة تشمل السكريات والدهون والأحماض النووية إلى جانب البروتينات. (المحاضرة 5، الشريحة 28)"
+    },
+    {
+      "q": "Which two roles can the same B cell perform during induction of a T-dependent response?",
+      "options": [
+        "Produce histamine and digest red blood cells",
+        "Bind antigen and present processed peptides to helper T cells",
+        "Engulf all microbes and generate thymocytes",
+        "Secrete perforin and activate caspases in target cells"
+      ],
+      "answer": 1,
+      "explanation": "يلتقط مستقبل الخلية البائية المستضد، ثم تعرض الخلية ببتيدات منه على التائية المساعدة لتتلقى إشارات الدعم. (المحاضرة 5، الشريحة 28)"
+    },
+    {
+      "q": "In the B-cell fate diagram, which daughter population retains surface receptors for future antigen encounters?",
+      "options": [
+        "Memory B cells",
+        "Cytotoxic T cells",
+        "Antibody-secreting plasma cells",
+        "Activated helper T cells"
+      ],
+      "answer": 0,
+      "explanation": "يظهر فرع الذاكرة البائية محتفظًا بمستقبلات سطحية قابلة للتعرّف على المستضد لاحقًا، بينما يركّز الفرع البلازمي على الإفراز. (المحاضرة 5، الشريحة 29)"
+    },
+    {
+      "q": "What do the antibodies released by a plasma-cell clone have in common with the parent B-cell receptor?",
+      "options": [
+        "They recognize the same original antigenic determinant",
+        "They bind only the cytokine that stimulated the B cell",
+        "They recognize every unrelated antigen equally",
+        "They become T-cell receptors after secretion"
+      ],
+      "answer": 0,
+      "explanation": "تحمل الأجسام المضادة المفرزة نوعية النسيلة البائية المنتقاة، لذا تستهدف المحدّد الذي حفّز تلك النسيلة. (المحاضرة 5، الشريحة 29)"
+    },
+    {
+      "q": "Which chains make up a typical Y-shaped antibody monomer?",
+      "options": [
+        "Four identical heavy chains",
+        "Two light chains without heavy chains",
+        "Two heavy and two light chains",
+        "One heavy and three light chains"
+      ],
+      "answer": 2,
+      "explanation": "يتكوّن الجسم المضاد الأحادي من سلسلتين ثقيلتين وسلسلتين خفيفتين. تمتد السلاسل الثقيلة من الذراعين إلى ساق الجزيء. (المحاضرة 5، الشريحة 30)"
+    },
+    {
+      "q": "Where are the antigen-binding sites on an antibody monomer?",
+      "options": [
+        "Only within the constant heavy-chain stem",
+        "Only at the central hinge",
+        "At the bottom of the Fc stem",
+        "At the tips of its two arms"
+      ],
+      "answer": 3,
+      "explanation": "يقع موقع ارتباط في نهاية كل ذراع، ويشترك فيه جزء متغيّر من سلسلة ثقيلة وآخر من سلسلة خفيفة. (المحاضرة 5، الشريحة 30)"
+    },
+    {
+      "q": "Which antibody region most directly determines the epitope recognized?",
+      "options": [
+        "Secretory component alone",
+        "Variable regions of the heavy and light chains",
+        "Entire Fc stem without the arms",
+        "Constant region of the heavy chain alone"
+      ],
+      "answer": 1,
+      "explanation": "تختلف بنية المناطق المتغيّرة بين الأجسام المضادة، فتحدد شكل موقع الارتباط والمحدّد المستضدي الملائم له. (المحاضرة 5، الشريحة 30)"
+    },
+    {
+      "q": "Which chains form the stem of the Y-shaped antibody shown in the lecture?",
+      "options": [
+        "One heavy and one light chain",
+        "Two free secretory components",
+        "The two heavy chains",
+        "The two light chains"
+      ],
+      "answer": 2,
+      "explanation": "يُظهر الرسم استمرار السلسلتين الثقيلتين في الساق، بينما تقتصر السلسلتان الخفيفتان على الذراعين. (المحاضرة 5، الشريحة 30)"
+    },
+    {
+      "q": "Which arrangement describes the common secreted form of IgM?",
+      "options": [
+        "Dimer with four potential binding sites",
+        "Monomer with two potential binding sites",
+        "Pentamer with ten potential antigen-binding sites",
+        "Pentamer with five potential binding sites"
+      ],
+      "answer": 2,
+      "explanation": "يتكوّن IgM المفرز غالبًا من خمس وحدات، ولكل وحدة موقعان، فيكون المجموع عشرة مواقع ارتباط محتملة. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which structural feature distinguishes secretory IgA in the table?",
+      "options": [
+        "A single heavy chain with no light chain",
+        "A pentamer with ten binding sites",
+        "A monomer with two sites and a μ chain",
+        "A dimer with a secretory component and four binding sites"
+      ],
+      "answer": 3,
+      "explanation": "تتألف الصيغة الإفرازية الشائعة لـ IgA من وحدتين مع مكوّن إفرازي، وتحمل أربع نقاط ارتباط محتملة. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which three antibody classes are shown as monomers with two antigen-binding sites each?",
+      "options": [
+        "IgM, IgG and secretory IgA",
+        "Pentameric IgM, IgE and IgG",
+        "Secretory IgA, IgE and IgD",
+        "IgG, IgE and IgD"
+      ],
+      "answer": 3,
+      "explanation": "تظهر IgG وIgE وIgD كوحدات أحادية ثنائية الارتباط، بخلاف الشكلين المرسومين لـ IgM وIgA الإفرازي. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which heavy-chain symbols correspond to IgM, IgG and IgA, in that order?",
+      "options": [
+        "μ, α, γ",
+        "μ, γ, α",
+        "γ, μ, α",
+        "α, δ, ε"
+      ],
+      "answer": 1,
+      "explanation": "السلسلة ميو μ خاصة بـ IgM وغاما γ بـ IgG وألفا α بـ IgA، وتحدد السلسلة الثقيلة فئة الجسم المضاد. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which heavy chains distinguish IgE and IgD, respectively?",
+      "options": [
+        "ε and δ",
+        "μ and γ",
+        "δ and ε",
+        "γ and α"
+      ],
+      "answer": 0,
+      "explanation": "ترتبط تسمية IgE بالسلسلة الثقيلة إبسيلون ε وتسمية IgD بالسلسلة دلتا δ. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which immunoglobulin has the greatest molecular mass in the table, about 900,000 Da?",
+      "options": [
+        "Monomeric IgG",
+        "Secretory IgA",
+        "Pentameric IgM",
+        "Monomeric IgD"
+      ],
+      "answer": 2,
+      "explanation": "يبلغ وزن IgM الخماسي نحو 900 ألف دالتون في الجدول بسبب اجتماع خمس وحدات في جزيء واحد. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which pair of approximate molecular masses matches IgG and secretory IgA in the table, respectively?",
+      "options": [
+        "385 and 150 kDa",
+        "150 and 385 kDa",
+        "180 and 200 kDa",
+        "200 and 900 kDa"
+      ],
+      "answer": 1,
+      "explanation": "يقدّر الجدول كتلة IgG الأحادي بنحو 150 كيلودالتون وIgA الإفرازي الثنائي بنحو 385 كيلودالتون. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which IgE and IgD molecular masses are listed in the lecture, respectively?",
+      "options": [
+        "900 and 150 kDa",
+        "180 and 200 kDa",
+        "200 and 180 kDa",
+        "150 and 385 kDa"
+      ],
+      "answer": 2,
+      "explanation": "تبلغ الكتلة التقريبية لـ IgE نحو 200 ألف دالتون ولـ IgD نحو 180 ألف دالتون بحسب الجدول. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which descending order of serum antibody abundance matches the lecture's approximate values?",
+      "options": [
+        "IgG, IgA, IgM, IgD, IgE",
+        "IgA, IgM, IgD, IgG, IgE",
+        "IgG, IgE, IgA, IgM, IgD",
+        "IgM, IgG, IgA, IgE, IgD"
+      ],
+      "answer": 0,
+      "explanation": "يعرض الجدول نسبًا تقريبية تبدأ بـ IgG بنحو 80% ثم IgA بنحو 13% وIgM بنحو 6% وIgD بنحو 1%، وأقلها IgE بنحو 0.002%. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which two antibody classes are identified as fixing complement in the comparison table?",
+      "options": [
+        "IgD and IgE",
+        "IgM and IgG",
+        "IgA and IgE",
+        "IgA and IgD"
+      ],
+      "answer": 1,
+      "explanation": "يستطيع IgM وبعض الأنماط الفرعية من IgG تنشيط المسار الكلاسيكي للمتممة بعد الارتباط بالمستضد. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which antibody is especially efficient at fixing classical complement after binding a target surface?",
+      "options": [
+        "Pentameric IgM",
+        "Monomeric IgE",
+        "Secretory IgA",
+        "Monomeric IgD"
+      ],
+      "answer": 0,
+      "explanation": "يسهّل ترتيب وحدات IgM الخمس ارتباط المكوّنات المبكرة للمسار الكلاسيكي عند ارتباطه بالمستضد. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which antibody combines placental transfer with Fc-mediated recognition by phagocytes?",
+      "options": [
+        "IgE",
+        "IgM",
+        "IgG",
+        "IgD"
+      ],
+      "answer": 2,
+      "explanation": "يتميز IgG بعبور المشيمة، وتتعرف البلعميات على الجزء Fc منه عند تغليفه للهدف. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which sample is especially rich in the secretory antibody also present in saliva, mucus and tears?",
+      "options": [
+        "Packed red blood cells",
+        "The contents of a cytotoxic granule",
+        "The interior of a resting T cell",
+        "Colostrum"
+      ],
+      "answer": 3,
+      "explanation": "اللبأ هو الحليب الأول بعد الولادة، ويحتوي على IgA الإفرازي الذي يحمي الأسطح المخاطية للرضيع. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Which antibody has an Fc region that binds receptors on mast cells and basophils in immediate allergy?",
+      "options": [
+        "IgD",
+        "IgM",
+        "IgE",
+        "IgA"
+      ],
+      "answer": 2,
+      "explanation": "يثبت IgE على الخلايا البدينة والقعدات من خلال ارتباط الجزء Fc بمستقبلاته، وتبقى أطراف التعرّف متاحة للمؤرّج. (المحاضرة 5، الشريحة 31)"
+    },
+    {
+      "q": "Why can a specific antibody test be negative in the first few days of a first encounter?",
+      "options": [
+        "Memory cells immediately destroy the antibodies",
+        "Primary responses never produce antibodies",
+        "Only cytotoxic T cells can secrete antibodies",
+        "Newly produced antibodies may still be below detection"
+      ],
+      "answer": 3,
+      "explanation": "تشمل الاستجابة الأولية فترة كمون قد تكون فيها كمية الجسم المضاد النوعي دون حدّ الكشف، مع استمرار نشاط دفاعات أخرى. (المحاضرة 5، الشريحة 32)"
+    },
+    {
+      "q": "After the initial lag, how does antibody production change over the next 10–15 days in the primary response described?",
+      "options": [
+        "It falls immediately to zero",
+        "It reaches its maximum in a few seconds",
+        "It rises steadily",
+        "It remains permanently undetectable"
+      ],
+      "answer": 2,
+      "explanation": "تزداد كمية الأجسام المضادة تدريجيًا خلال الأيام العشرة إلى الخمسة عشر التالية مع تكاثر الخلايا وتمايزها. (المحاضرة 5، الشريحة 32)"
+    },
+    {
+      "q": "Which exposure triggers a secondary response to antigen X?",
+      "options": [
+        "Transfer of antibodies alone without exposure to X",
+        "A later encounter with X after prior priming",
+        "The first contact with any new antigen",
+        "The first encounter with X after exposure to unrelated Y"
+      ],
+      "answer": 1,
+      "explanation": "تحتاج الاستجابة الثانوية إلى ذاكرة سابقة للمستضد نفسه. لا يُعدّ التعرّض السابق لمستضد مختلف تهيئة نوعية له. (المحاضرة 5، الشريحة 32)"
+    },
+    {
+      "q": "Which antibody curve begins rising first after the first antigen exposure in the graph?",
+      "options": [
+        "IgE before IgA",
+        "IgD before IgM",
+        "IgM before IgG",
+        "IgG before IgM"
+      ],
+      "answer": 2,
+      "explanation": "يبدأ منحنى IgM بالارتفاع أولًا في الاستجابة الأولية، ثم يتبعه منحنى IgG ويستمر مدة أطول. (المحاضرة 5، الشريحة 33)"
+    },
+    {
+      "q": "At approximately what day does the primary IgG curve peak in the lecture graph?",
+      "options": [
+        "Day 7",
+        "Day 35",
+        "Day 21",
+        "Day 1"
+      ],
+      "answer": 2,
+      "explanation": "تقع ذروة IgG الأولية المرسومة قرب اليوم الحادي والعشرين، وهي قراءة تقريبية لهذا الرسم. (المحاضرة 5، الشريحة 33)"
+    },
+    {
+      "q": "Which change is most striking after the second exposure in the graph?",
+      "options": [
+        "A longer delay before any IgG appears",
+        "Complete disappearance of the IgM response",
+        "An IgM peak far above the IgG peak",
+        "A much higher and more sustained IgG curve"
+      ],
+      "answer": 3,
+      "explanation": "يُظهر الرسم ارتفاعًا كبيرًا ومستمرًا في IgG بعد التعرّض الثاني، مع بقاء استجابة IgM أصغر نسبيًا. (المحاضرة 5، الشريحة 33)"
+    },
+    {
+      "q": "How does the second IgM peak compare with the first in the illustrated response?",
+      "options": [
+        "It appears only after day 35",
+        "It vanishes completely",
+        "It rises to many times the second IgG peak",
+        "It remains of broadly similar magnitude"
+      ],
+      "answer": 3,
+      "explanation": "تتقارب ذروتا IgM في الرسم، في حين يكون التغيّر الأوضح في مقدار IgG بعد التعرّض الثاني. (المحاضرة 5، الشريحة 33)"
+    },
+    {
+      "q": "Which lag periods before detectable antibody match the primary and secondary responses, respectively?",
+      "options": [
+        "1–2 days and 15–20 days",
+        "21–28 days and 10–15 days",
+        "3–5 days and 7–10 days",
+        "7–10 days and 3–5 days"
+      ],
+      "answer": 3,
+      "explanation": "يعطي الجدول 7 إلى 10 أيام للكشف في الاستجابة الأولية، وتنخفض المدة إلى 3 إلى 5 أيام في الثانوية بفضل الذاكرة. (المحاضرة 5، الشريحة 34)"
+    },
+    {
+      "q": "Which pairing of predominant antibody types best matches the comparison table?",
+      "options": [
+        "Primary — IgM, secondary — IgG",
+        "Primary — IgA, secondary — IgE",
+        "Primary — IgG, secondary — IgM",
+        "Primary — IgE, secondary — IgD"
+      ],
+      "answer": 0,
+      "explanation": "يبرز IgM في بداية الاستجابة الأولية، ويسود IgG في الاستجابة الثانوية الجهازية الموضحة في الجدول. (المحاضرة 5، الشريحة 34)"
+    },
+    {
+      "q": "How do antibody quantity and duration usually change in a secondary response to the same antigen?",
+      "options": [
+        "Smaller quantity and shorter duration",
+        "Smaller quantity and longer duration",
+        "Greater quantity and shorter duration",
+        "Greater quantity and longer duration"
+      ],
+      "answer": 3,
+      "explanation": "تنتج الاستجابة الثانوية كمية أكبر من الأجسام المضادة وتبقى مستوياتها مرتفعة مدة أطول مقارنة بالأولية. (المحاضرة 5، الشريحة 34)"
+    },
+    {
+      "q": "Antibodies after a booster bind the same antigen more tightly on average. Which process explains this?",
+      "options": [
+        "Degranulation",
+        "Passive transfer",
+        "Affinity maturation",
+        "Complement fixation"
+      ],
+      "answer": 2,
+      "explanation": "يؤدي نضج الألفة إلى انتقاء خلايا تنتج أجسامًا مضادة أشد ارتباطًا بالمستضد. يظهر أثر هذا الانتقاء بوضوح في الاستجابة الثانوية. (المحاضرة 5، الشريحة 34)"
+    },
+    {
+      "q": "Which action can an antibody perform directly without recruiting complement or an effector cell?",
+      "options": [
+        "Engulf an opsonized bacterium",
+        "Block a toxin from binding to its target",
+        "Produce a membrane attack complex by itself",
+        "Release cytotoxic granules"
+      ],
+      "answer": 1,
+      "explanation": "يستطيع ارتباط الجسم المضاد بالسمّ منعه مباشرة من الارتباط بالخلية. أمّا البلعمة والتحلل بالمتممة فيحتاجان إلى عناصر إضافية. (المحاضرة 5، الشريحة 35)"
+    },
+    {
+      "q": "Which set consists entirely of antibody-supported defense mechanisms?",
+      "options": [
+        "Thymic selection, clonal deletion and hematopoiesis",
+        "Neutralization, opsonization and complement-mediated lysis",
+        "Antigen presentation, cytokine synthesis and T-cell maturation",
+        "Chemotaxis, erythropoiesis and lymph drainage"
+      ],
+      "answer": 1,
+      "explanation": "تُعادل الأجسام المضادة السموم والفيروسات وتُسهّل البلعمة، ويمكن أن تبدأ مسارًا ينتهي بتحلل الهدف بواسطة المتممة. (المحاضرة 5، الشريحة 35)"
+    },
+    {
+      "q": "Which cells are listed as carrying receptors for IgE in the lecture?",
+      "options": [
+        "Mast cells, basophils and eosinophils",
+        "Erythrocytes, platelets and thymocytes",
+        "Plasma cells, memory T cells and erythrocytes",
+        "Helper T cells, cytotoxic T cells and platelets"
+      ],
+      "answer": 0,
+      "explanation": "تذكر المحاضرة مستقبلات IgE على الخلايا البدينة والقعدات والحمضات في سياق الحساسية والدفاع ضد الطفيليات. (المحاضرة 5، الشريحة 35)"
+    },
+    {
+      "q": "Which antibody fragment contains the sites that recognize and bind antigen?",
+      "options": [
+        "Fab",
+        "C1q",
+        "C3b",
+        "Fc"
+      ],
+      "answer": 0,
+      "explanation": "يحتوي كل ذراع Fab على منطقة ارتباط بالمستضد، بينما يتفاعل الجزء الثابت Fc مع مستقبلات الخلايا وبعض بروتينات المتممة. (المحاضرة 5، الشريحة 36)"
+    },
+    {
+      "q": "An antibody retains antigen binding but loses its Fc region. Which function is most directly impaired?",
+      "options": [
+        "Recognition of viral protein by an intact Fab arm",
+        "Recognition of the same epitope by Fab",
+        "Recruitment of a macrophage through an Fc receptor",
+        "Binding of the variable region to a toxin"
+      ],
+      "answer": 2,
+      "explanation": "يتطلب ارتباط البلعمية بالجسم المضاد وجود منطقة Fc. ويمكن للأذرع Fab السليمة أن تظلّ قادرة على التعرّف النوعي. (المحاضرة 5، الشريحة 36)"
+    },
+    {
+      "q": "Which subcomponent of C1 recognizes clustered Fc regions in classical complement activation?",
+      "options": [
+        "C9",
+        "C5a",
+        "C1q",
+        "C3b"
+      ],
+      "answer": 2,
+      "explanation": "يرتبط C1q بالمناطق الثابتة المتقاربة على الأجسام المضادة المرتبطة بالهدف، ويبدأ تنشيط مركّب C1. (المحاضرة 5، الشريحة 36)"
+    },
+    {
+      "q": "Which two components accompany C1q in the classical C1 complex diagram?",
+      "options": [
+        "C3a and C3b",
+        "C1r and C1s",
+        "C5b and C9",
+        "C4a and C4b"
+      ],
+      "answer": 1,
+      "explanation": "يظهر C1q في الرسم مع البروتينين الإنزيميين C1r وC1s اللذين ينقلان التنشيط في بداية المسار الكلاسيكي. (المحاضرة 5، الشريحة 36)"
+    },
+    {
+      "q": "What does MAC stand for in the complement-mediated lysis pathway?",
+      "options": [
+        "Memory antigen carrier",
+        "Membrane attack complex",
+        "Macrophage activation cytokine",
+        "Major antibody chain"
+      ],
+      "answer": 1,
+      "explanation": "معقّد الهجوم الغشائي هو البنية النهائية التي تكوّن مسامًا في غشاء الخلية المستهدفة وقد تسبّب تحلّلها. (المحاضرة 5، الشريحة 36)"
+    },
+    {
+      "q": "How do the outcomes of opsonization followed by macrophage uptake and NK-cell ADCC differ in the diagram?",
+      "options": [
+        "Memory formation versus antigen presentation",
+        "Complement cleavage versus class switching",
+        "Phagocytosis versus target-cell apoptosis",
+        "Target-cell apoptosis versus antibody secretion"
+      ],
+      "answer": 2,
+      "explanation": "تبتلع البلعمية الهدف الموسوم، بينما تقتل الخلية القاتلة الطبيعية الخلية المغطاة بالأجسام المضادة بتحفيز الاستماتة. (المحاضرة 5، الشريحة 36)"
+    },
+    {
+      "q": "What does ADCC stand for?",
+      "options": [
+        "Antibody-dependent cell-mediated cytotoxicity",
+        "Adaptive dendritic cell communication",
+        "Antibody-dependent clonal conversion",
+        "Antigen-directed complement cleavage"
+      ],
+      "answer": 0,
+      "explanation": "يقصد بالاختصار السمية الخلوية المعتمدة على الأجسام المضادة. يحدد الجسم المضاد الهدف وتنفّذ خلية مناعية عملية القتل. (المحاضرة 5، الشريحة 37)"
+    },
+    {
+      "q": "How does IgG bridge a target and an effector cell during ADCC?",
+      "options": [
+        "Both Fab arms bind the effector and Fc binds free cytokine",
+        "Both regions bind MHC II on a helper T cell",
+        "Fab binds target antigen and Fc binds an effector receptor",
+        "Fc binds target antigen and Fab binds the effector receptor"
+      ],
+      "answer": 2,
+      "explanation": "ترتبط أذرع Fab بالمستضد السطحي على الهدف، ويبقى Fc متاحًا لمستقبل الخلية المنفّذة فتتصل الخليتان. (المحاضرة 5، الشريحة 37)"
+    },
+    {
+      "q": "Which effector is shown releasing perforin and granzymes against an IgG-coated target in ADCC?",
+      "options": [
+        "Natural killer cell",
+        "Helper T cell",
+        "Memory B cell",
+        "Plasma cell"
+      ],
+      "answer": 0,
+      "explanation": "تتعرف الخلية القاتلة الطبيعية على IgG عبر مستقبل Fc، ثم تطلق البيرفورين والغرانزيمات المتسببة بموت الهدف. (المحاضرة 5، الشريحة 37)"
+    },
+    {
+      "q": "Besides NK cells, which effector cells appear around the antibody-coated target in the ADCC figure?",
+      "options": [
+        "Helper T cell, cytotoxic T cell and B cell",
+        "Neutrophil, macrophage and eosinophil",
+        "Erythrocyte, platelet and plasma cell",
+        "Plasma cell, B cell and thymocyte"
+      ],
+      "answer": 1,
+      "explanation": "يضم الرسم إلى جانب الخلية القاتلة الطبيعية عدلة وبلعمية كبيرة وحمضة تحمل مستقبلات للجزء Fc. (المحاضرة 5، الشريحة 37)"
+    },
+    {
+      "q": "Which mediator is shown alongside lytic enzymes on the macrophage side of the ADCC diagram?",
+      "options": [
+        "IL-4",
+        "Immunoglobulin D",
+        "Tumor necrosis factor (TNF)",
+        "Thymosin"
+      ],
+      "answer": 2,
+      "explanation": "يشير مفتاح الرسم إلى عامل نخر الورم باللون البنفسجي، ويظهر بجوار الإنزيمات الحالّة التي تطلقها البلعمية. (المحاضرة 5، الشريحة 37)"
+    },
+    {
+      "q": "Which finding would most directly indicate impaired adaptive cellular immunity with preserved humoral neutralization?",
+      "options": [
+        "Poor killing of infected cells despite effective antitoxin antibodies",
+        "Failure of antibodies to bind toxins despite normal CD8+ killing",
+        "Reduced skin barrier function with intact lymphocytes",
+        "Absent gastric acid with normal cytotoxic T cells"
+      ],
+      "answer": 0,
+      "explanation": "يعتمد قتل الخلايا المصابة على الخلايا التائية السامة، بينما تقيس معادلة السموم وظيفة الأجسام المضادة في المناعة الخلطية. (المحاضرة 5، الشريحة 38)"
+    },
+    {
+      "q": "Which type of protection is expected to fade as transferred antibodies are cleared, without generating the recipient's own memory from the transfer alone?",
+      "options": [
+        "Active immunity after infection",
+        "Active immunity after vaccination",
+        "A memory T-cell response",
+        "Passive immunity"
+      ],
+      "answer": 3,
+      "explanation": "تعتمد المناعة المنفعلة على بقاء الأجسام المضادة المنقولة. لا ينشئ نقلها وحده خلايا ذاكرة نوعية عند المتلقّي. (المحاضرة 5، الشريحة 38)"
+    },
+    {
+      "q": "What does MHC stand for in antigen presentation?",
+      "options": [
+        "Major histocompatibility complex",
+        "Membrane heavy chain",
+        "Memory helper cell",
+        "Macrophage histamine cascade"
+      ],
+      "answer": 0,
+      "explanation": "يشير MHC إلى معقّد التوافق النسيجي الرئيسي، وتعرض جزيئاته الببتيدات على الخلايا التائية. (المحاضرة 5، الشريحة 39)"
+    },
+    {
+      "q": "What does CD stand for in the markers CD4 and CD8?",
+      "options": [
+        "Cytotoxic determinant",
+        "Complement domain",
+        "Cluster of differentiation",
+        "Cellular defense"
+      ],
+      "answer": 2,
+      "explanation": "تعني CD مجموعة التمايز، وهي تسمية لواسمات خلوية تُستخدم للتمييز بين مجموعات الخلايا. (المحاضرة 5، الشريحة 39)"
+    },
+    {
+      "q": "Which abbreviation pair correctly names interferon-gamma and interleukin, respectively?",
+      "options": [
+        "IgG and IgM",
+        "TCR and MHC",
+        "IFN-γ and IL",
+        "CD and C3b"
+      ],
+      "answer": 2,
+      "explanation": "الاختصار IFN-γ يعني الإنترفيرون غاما، وIL يعني إنترلوكين، وكلاهما من إشارات التواصل المناعي. (المحاضرة 5، الشريحة 39)"
+    },
+    {
+      "q": "Which sequence matches tuberculosis, tetanus toxin and encapsulated pneumococci with their key defenses, respectively?",
+      "options": [
+        "Neutralization, opsonization, cell-mediated defense",
+        "Passive transfer, degranulation, graft rejection",
+        "Opsonization, cell-mediated defense, neutralization",
+        "Cell-mediated defense, neutralization, opsonization"
+      ],
+      "answer": 3,
+      "explanation": "تحتاج المتفطرة داخل الخلايا إلى دفاع خلوي، ويحتاج سمّ الكزاز إلى التحييد، وتستفيد بلعمة المكورات الرئوية المغلّفة من الأبسنة. (المحاضرة 5، الشريحة 39)"
+    }
+  ]
+}
