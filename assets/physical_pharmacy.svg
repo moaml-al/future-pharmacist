@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" fill="none">
+ <defs>
+  <radialGradient id="blue" cx=".32" cy=".18" r=".88"><stop stop-color="#f2ffff"/><stop offset=".22" stop-color="#8edfff"/><stop offset=".72" stop-color="#479dfb"/><stop offset=".93" stop-color="#286bde"/><stop offset="1" stop-color="#5492ff"/></radialGradient>
+  <radialGradient id="ice" cx=".32" cy=".18" r=".88"><stop stop-color="white"/><stop offset=".5" stop-color="#86ecff"/><stop offset="1" stop-color="#239ccc"/></radialGradient>
+  <radialGradient id="shade"><stop stop-color="#3479de" stop-opacity=".35"/><stop offset="1" stop-color="#4d9bfd" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#94d8ff"/><stop offset=".48" stop-color="#69bcff"/><stop offset="1" stop-color="#397ee1"/></linearGradient>
+  <g id="orbit">
+   <ellipse rx="73" ry="26" stroke="url(#edge)" stroke-width="7"/>
+   <ellipse rx="73" ry="26" stroke="#d6f6ff" stroke-opacity=".69" stroke-width="1.7" cy="-1.4"/>
+  </g>
+ </defs>
+ <ellipse cx="90" cy="139" rx="52" ry="8" fill="url(#shade)"/>
+ <g transform="translate(90 74) rotate(-8) scale(.92)">
+  <use href="#orbit" transform="rotate(-60)"/>
+  <use href="#orbit" transform="rotate(60)"/>
+  <use href="#orbit"/>
+  <circle r="22" fill="url(#blue)"/>
+  <circle cx="-71" cy="5" r="11" fill="url(#blue)"/>
+  <circle cx="35" cy="-63" r="11" fill="url(#ice)"/>
+  <circle cx="40" cy="60" r="11" fill="url(#blue)"/>
+ </g>
+</svg>

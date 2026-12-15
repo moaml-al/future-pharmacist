@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" fill="none">
+ <defs>
+  <radialGradient id="green" cx=".29" cy=".18" r=".9"><stop stop-color="#c2ffe5"/><stop offset=".4" stop-color="#62edc0"/><stop offset=".84" stop-color="#22b69c"/><stop offset=".97" stop-color="#15948f"/><stop offset="1" stop-color="#3acac0"/></radialGradient>
+  <linearGradient id="rod"><stop stop-color="#28a49b"/><stop offset=".42" stop-color="#84eac1"/><stop offset="1" stop-color="#1ab499"/></linearGradient>
+  <radialGradient id="spot" cy=".2"><stop stop-color="#0d937e"/><stop offset="1" stop-color="#2bc5a9"/></radialGradient>
+  <radialGradient id="shade"><stop stop-color="#00997d" stop-opacity=".35"/><stop offset="1" stop-color="#60d5b3" stop-opacity="0"/></radialGradient>
+  <g id="arm"><rect x="-4" y="-61" width="8" height="24" rx="4" fill="url(#rod)"/><ellipse cy="-60" rx="10" ry="7" fill="url(#green)"/></g>
+  <g id="pair"><use href="#arm"/><use href="#arm" transform="rotate(180)"/></g>
+  <g id="germ">
+   <use href="#pair"/><use href="#pair" transform="rotate(36)"/><use href="#pair" transform="rotate(72)"/><use href="#pair" transform="rotate(108)"/><use href="#pair" transform="rotate(144)"/>
+   <circle r="48" fill="url(#green)"/>
+   <g fill="url(#spot)" stroke="#adecda" stroke-width="1.5">
+    <circle cx="-18" cy="-14" r="10"/><circle cx="16" cy="5" r="12"/><circle cx="-11" cy="21" r="6"/>
+    <circle cx="10" cy="-26" r="5"/><circle cx="-32" cy="9" r="4"/><circle cx="32" cy="-15" r="4"/>
+   </g>
+   <path d="M-34-22Q-26-35-16-37" stroke="white" stroke-opacity=".7" stroke-linecap="round" stroke-width="4"/>
+  </g>
+ </defs>
+ <ellipse cx="82" cy="137" rx="59" ry="9" fill="url(#shade)"/>
+ <use href="#germ" transform="translate(77 76) rotate(-12) scale(.95)"/>
+ <use href="#germ" transform="translate(142 42) rotate(12) scale(.34)"/>
+ <circle cx="142" cy="108" r="7" fill="url(#green)"/>
+</svg>

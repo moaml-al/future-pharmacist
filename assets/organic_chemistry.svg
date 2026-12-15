@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" fill="none">
+ <defs>
+  <linearGradient id="glass"><stop stop-color="#aa83de"/><stop offset=".16" stop-color="#d3bcff"/><stop offset=".34" stop-color="#fff"/><stop offset=".65" stop-color="#ebdfff"/><stop offset=".91" stop-color="#ae8aee"/><stop offset="1" stop-color="#ded1ff"/></linearGradient>
+  <radialGradient id="purple" cx=".31" cy=".1" r=".92"><stop stop-color="#efb8ff"/><stop offset=".47" stop-color="#be7bff"/><stop offset=".84" stop-color="#9352ee"/><stop offset="1" stop-color="#7440c9"/></radialGradient>
+  <radialGradient id="foam" cx=".31" cy=".2" r=".88"><stop stop-color="#fff"/><stop offset=".3" stop-color="#e4caff"/><stop offset=".91" stop-color="#a771f9"/><stop offset="1" stop-color="#dbb5ff"/></radialGradient>
+  <radialGradient id="shade"><stop stop-color="#7848bd" stop-opacity=".45"/><stop offset="1" stop-color="#a26ded" stop-opacity="0"/></radialGradient>
+ </defs>
+ <ellipse cx="89" cy="135" rx="61" ry="9" fill="url(#shade)"/>
+ <g transform="rotate(8 88 75)">
+  <path d="M70 30v26L36 110Q24 133 52 135H127Q155 133 142 110L109 56V30Z" fill="url(#glass)" stroke="#c9a9f9" stroke-width="2"/>
+  <path d="M73 59 42 111Q33 128 53 129H126Q143 128 137 112L105 59Z" fill="#ebdbff" opacity=".4"/>
+  <path d="M60 82Q75 74 92 81T119 82L138 113Q145 129 125 130H53Q35 129 42 112Z" fill="url(#purple)"/>
+  <path d="M60 82Q74 74 91 81T119 82" stroke="#eec0ff" stroke-width="3.5"/>
+  <rect x="61" y="19" width="57" height="18" rx="9" fill="url(#glass)" stroke="#bd92fe" stroke-width="1.6"/>
+  <path d="M70 23H106M48 115l21-35M75 66l2-5V42" stroke="#fff" stroke-opacity=".8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M110 96h12m-9 10h14m-17 10h22" stroke="#f9ebff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="76" cy="110" r="7" fill="url(#foam)"/><circle cx="91" cy="93" r="4" fill="url(#foam)"/>
+ </g>
+ <circle cx="54" cy="38" r="9" fill="url(#foam)"/><circle cx="67" cy="14" r="5.5" fill="url(#foam)"/>
+ <circle cx="130" cy="55" r="6" fill="url(#foam)"/>
+</svg>
