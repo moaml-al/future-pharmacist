@@ -76,7 +76,10 @@ function read(key) {
   try { return localStorage.getItem(key); } catch { return null; }
 }
 function save(key, value) {
-  try { localStorage.setItem(key, value); } catch { /* Private browsing may block storage. */ }
+  try {
+    localStorage.setItem(key, value);
+    return true;
+  } catch { return false; }
 }
 function cached(key) {
   try { return JSON.parse(read(key)); } catch { return null; }
@@ -121,18 +124,17 @@ async function getJSON(file) {
 let refreshing = false;
 async function syncCatalog(manual = false) {
   if (refreshing) return;
-  if (!manual && catalog.subjects.length && navigator.onLine === false) return;
   refreshing = true;
   const refresh = $('#refreshBtn');
   refresh.classList.add('busy');
   try {
+    if (!manual && catalog.subjects.length && navigator.onLine === false) return;
     const fresh = await getJSON('catalog.json');
     if (!fresh.subjects?.length || !fresh.subjects.every(s => Array.isArray(s.files))) throw new Error();
     const next = JSON.stringify(fresh);
     if (next !== JSON.stringify(catalog)) {
       const query = $('#search')?.value || '';
       catalog = fresh;
-      save(CATALOG_KEY, next);
       renderDrawer();
       if (currentView === 'home') renderHome(query);
       if (currentView === 'subject') {
@@ -140,7 +142,7 @@ async function syncCatalog(manual = false) {
         else navigateHome();
       }
       if (manual) toast('تم تحديث المواد');
-    } else if (manual) toast('عندك آخر تحديث');
+    } else if (manual) toast('المواد محدّثة');
   } catch {
     if (!catalog.subjects.length) {
       app.innerHTML = `<div class="state">تعذّر تحميل المواد. تأكد من اتصالك بالإنترنت.<button class="primary" data-action="refresh">إعادة المحاولة ${icon('refresh')}</button></div>`;
@@ -148,28 +150,121 @@ async function syncCatalog(manual = false) {
   } finally {
     refreshing = false;
     refresh.classList.remove('busy');
+    if (catalog.subjects.length) prepareOffline();
   }
 }
 
-// Use stored quizzes immediately and share a single revalidation across consecutive opens.
+// Opening a quiz and the background download share the same in-flight request.
 const pending = new Map();
-function fetchQuiz(file) {
-  const key = FILE_PREFIX + file;
-  const local = cached(key);
-  if (local?.questions?.length && navigator.onLine === false) return local;
+function validQuiz(quiz, expected) {
+  return Array.isArray(quiz?.questions) && quiz.questions.length === expected &&
+    quiz.questions.every(q => typeof q?.q === 'string' && Array.isArray(q.options) &&
+      q.options.length === 4 && (q.correct !== undefined
+        ? q.options.includes(q.correct)
+        : Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4));
+}
+function downloadQuiz({file, count}) {
   if (!pending.has(file)) {
     const request = getJSON(file).then(data => {
-      if (!data.questions?.length) throw new Error('Missing questions');
-      save(key, JSON.stringify(data));
+      if (!validQuiz(data, count)) throw new Error('Incomplete quiz');
+      save(FILE_PREFIX + file, JSON.stringify(data));
       return data;
     }).finally(() => pending.delete(file));
     pending.set(file, request);
   }
-  if (local?.questions?.length) {
-    pending.get(file).catch(() => {});
+  return pending.get(file);
+}
+function fetchQuiz(entry) {
+  const local = cached(FILE_PREFIX + entry.file);
+  if (validQuiz(local, entry.count)) {
+    if (navigator.onLine !== false) downloadQuiz(entry).catch(() => {});
     return local;
   }
-  return pending.get(file);
+  return downloadQuiz(entry);
+}
+
+// Wait for the worker that is installing, not the previous one controlling an upgrade.
+async function checkShell() {
+  if (!('serviceWorker' in navigator)) return false;
+  const sw = navigator.serviceWorker;
+  const registration = await sw.register('./sw.js', { updateViaCache:'none' })
+    .catch(() => sw.getRegistration());
+  const worker = registration?.installing || registration?.waiting || registration?.active;
+  if (!worker) return false;
+  return new Promise(resolve => {
+    const channel = new MessageChannel();
+    const timer = setTimeout(() => finish(false), 45000);
+    function finish(ready) {
+      clearTimeout(timer);
+      worker.removeEventListener('statechange', check);
+      channel.port1.close();
+      resolve(ready);
+    }
+    function check() {
+      if (worker.state === 'redundant') return finish(false);
+      if (worker.state !== 'activated') return;
+      worker.removeEventListener('statechange', check);
+      channel.port1.onmessage = event => finish(event.data === true);
+      worker.postMessage('check-shell', [channel.port2]);
+    }
+    worker.addEventListener('statechange', check);
+    check();
+  });
+}
+
+let offlineStatus = '';
+function showOfflineStatus(state, message) {
+  const retry = state === 'failed'
+    ? '<button data-action="refresh">إعادة المحاولة</button>' : '';
+  const marker = state === 'ready' ? icon('check',17) :
+    state === 'saving' ? '<span class="spinner"></span>' : '';
+  offlineStatus = `<span class="${state === 'ready' ? 'ok' : ''}">${marker}${message}</span>${retry}`;
+  const status = $('#offlineStatus');
+  if (status) status.innerHTML = offlineStatus;
+}
+
+let offlineRun = 0;
+async function prepareOffline() {
+  const run = ++offlineRun;
+  const files = catalog.subjects.flatMap(s => s.files);
+  const stored = entry => validQuiz(cached(FILE_PREFIX + entry.file), entry.count);
+  const missing = files.filter(entry => !stored(entry));
+  const catalogText = JSON.stringify(catalog);
+  let storageFailed = read(CATALOG_KEY) !== catalogText && !save(CATALOG_KEY, catalogText);
+  const shellReady = checkShell().catch(() => false);
+  const downloading = missing.length > 0;
+  let saved = files.length - missing.length;
+  const progress = () => showOfflineStatus('saving', saved === files.length
+    ? 'نتأكد من جاهزية التطبيق بدون نت…'
+    : `جارٍ الحفظ للاستخدام بدون نت · ${saved} من ${files.length}`);
+  progress();
+
+  // Limit parallel requests on mobile. Only missing files are retried on reconnect.
+  async function downloadNext() {
+    while (run === offlineRun && missing.length && navigator.onLine !== false) {
+      const entry = missing.shift();
+      try {
+        await downloadQuiz(entry);
+        if (run !== offlineRun) return;
+        if (stored(entry)) saved++;
+        else storageFailed = true;
+        progress();
+      } catch { /* Preserve other files and allow retrying this one. */ }
+    }
+  }
+  await Promise.all(Array.from({length: Math.min(4, missing.length)}, downloadNext));
+  const installed = await shellReady;
+  if (run !== offlineRun) return;
+  if (storageFailed) {
+    showOfflineStatus('failed', 'تعذّر الحفظ، تأكّد من مساحة الجهاز والسماح بالتخزين');
+  } else if (installed && saved === files.length) {
+    showOfflineStatus('ready', 'جاهز بدون نت');
+    if (downloading && currentView !== 'home') toast('كل الاختبارات جاهزة بدون نت');
+  } else if (navigator.onLine === false) {
+    showOfflineStatus('paused', 'نكمل الحفظ تلقائيًا من يرجع النت');
+  } else {
+    showOfflineStatus('failed', 'ما اكتمل الحفظ بدون نت');
+  }
 }
 
 function setPage(view, id, markup) {
@@ -221,6 +316,7 @@ function renderHome(query = '') {
         <button class="clear" type="button" aria-label="مسح البحث" data-action="clear" hidden>${icon('close',18)}</button>
       </div>
     </section>
+    <div id="offlineStatus" role="status">${offlineStatus}</div>
     <div class="section-head">
       <h2 id="sectionTitle" aria-live="polite">المواد الدراسية</h2>
       <div class="modes" role="group" aria-label="طريقة عرض المواد">
@@ -359,7 +455,7 @@ async function openExam(button, id, index) {
   button.setAttribute('data-loading','');
   button.setAttribute('aria-busy','true');
   try {
-    const quizzes = await Promise.all(files.map(f => fetchQuiz(f.file)));
+    const quizzes = await Promise.all(files.map(fetchQuiz));
     if (request !== loadId) return;
     drawer.close();
     const pool = quizzes.flatMap((quiz,i) => quiz.questions.map(q => ({...q, lecTag: files[i].title})));
@@ -631,4 +727,3 @@ if (saved?.subjects?.length && saved.subjects.every(s => Array.isArray(s.files))
 }
 syncCatalog();
 window.addEventListener('online', () => syncCatalog());
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});

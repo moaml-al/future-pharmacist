@@ -1,19 +1,32 @@
-// Keep the interface available offline. Catalog and quiz freshness are handled in app.js.
+// App shell only. scripts/app.js saves the catalog and all quizzes in device storage.
 const scope = self.registration.scope;
 const prefix = 'future-pharmacist:' + scope;
-const cacheName = prefix + 'ui-2';
+const cacheName = prefix + 'ui-3';
 const shell = [
-  'index.html', 'style.css', 'app.js', 'manifest.json', 'icon.jpg',
+  'index.html', 'style.css', 'scripts/app.js', 'manifest.json', 'icon.jpg', 'icon.png', 'icon1.png',
   'assets/alexandria.woff2', 'assets/jakarta.woff2', 'assets/bow.svg', 'assets/study.svg',
   'assets/physiology.svg', 'assets/physical_pharmacy.svg', 'assets/organic_chemistry.svg', 'assets/microbiology.svg'
 ].map(path => new URL(path,scope).href);
 
+async function saveShell() {
+  const cache = await caches.open(cacheName);
+  await cache.addAll(shell.map(url => new Request(url, { cache: 'reload' })));
+}
+
 self.addEventListener('install', event => {
+  event.waitUntil(saveShell().then(() => self.skipWaiting()));
+});
+
+// A registered worker alone is not proof that every asset is still on disk.
+self.addEventListener('message', event => {
+  if (event.data !== 'check-shell' || !event.ports[0]) return;
   event.waitUntil((async () => {
     const cache = await caches.open(cacheName);
-    await cache.addAll(shell.map(url => new Request(url, { cache: 'reload' })));
-    await self.skipWaiting();
-  })());
+    const saved = new Set((await cache.keys()).map(request => request.url));
+    const missing = shell.filter(url => !saved.has(url));
+    if (missing.length) await cache.addAll(missing);
+    event.ports[0].postMessage(true);
+  })().catch(() => event.ports[0].postMessage(false)));
 });
 
 self.addEventListener('activate', event => {
@@ -34,11 +47,14 @@ self.addEventListener('fetch', event => {
   if (!shell.includes(key)) return;
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);
-    if (request.mode === 'navigate') {
+    if (request.mode === 'navigate' && self.navigator.onLine !== false) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 3500);
       try {
-        const response = await fetch(request);
-        if (response.ok || response.status < 500) return response;
+        const response = await fetch(request, { signal: controller.signal });
+        if (response.ok) return response;
       } catch { /* Fall back to the installed interface. */ }
+      finally { clearTimeout(timer); }
     }
     return await cache.match(key) || fetch(request);
   })());

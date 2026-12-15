@@ -19,7 +19,18 @@
   <link rel="preload" href="./assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/study.svg" as="image">
   <link rel="stylesheet" href="./style.css">
-  <script defer src="./app.js"></script>
+  <style>
+    #offlineStatus,#offlineStatus span { display:flex; align-items:center; justify-content:center; gap:7px; }
+    #offlineStatus { margin-top:16px; min-height:22px; flex-wrap:wrap; color:var(--muted); font-size:12px; }
+    #offlineStatus .spinner { width:14px; height:14px; border-width:2px; }
+    #offlineStatus button { color:var(--accent); font-weight:650; text-decoration:underline; text-underline-offset:4px; padding:5px; }
+    #offlineStatus + .section-head { margin-top:10px; }
+    @media (max-width:540px) {
+      #offlineStatus { margin-top:10px; font-size:11px; }
+      #offlineStatus + .section-head { margin-top:4px; }
+    }
+  </style>
+  <script defer src="./scripts/app.js"></script>
 </head>
 <body>
   <header class="topbar">
