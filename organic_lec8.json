@@ -1,0 +1,737 @@
+{
+  "title": "Lec 8: Pyridine & Six-Membered Rings",
+  "questions": [
+    {
+      "q": "One CH vertex of I is replaced by neutral sp² N. Which formula is required for II?",
+      "options": [
+        "C₅H₁₁N",
+        "C₅H₆N",
+        "C₅H₅N",
+        "C₆H₅N"
+      ],
+      "answer": 2,
+      "explanation": "نطرح CH من C₆H₆ ونضيف N فنحصل على C₅H₅N. كتابة C₆H₅N في سطر الشريحة خطأ مطبعي. (المحاضرة 8، الشريحة 2)",
+      "figure": "m29 m111"
+    },
+    {
+      "q": "Which electron assignment reconciles aromaticity with basicity in the ring shown?",
+      "options": [
+        "N is tetrahedral with no p orbital",
+        "N contributes one p electron and keeps an in-plane lone pair",
+        "The lone pair supplies all six π electrons",
+        "N contributes its lone pair and no p electron"
+      ],
+      "answer": 1,
+      "explanation": "يساهم النيتروجين بإلكترون p في النظام العطري ويبقى الزوج الحر في مدار sp² ضمن المستوى. (المحاضرة 8، الشريحة 2)",
+      "figure": "m111"
+    },
+    {
+      "q": "How does the π-electron count change on protonating I to give II?",
+      "options": [
+        "6 to 4",
+        "6 to 6",
+        "4 to 6",
+        "6 to 8"
+      ],
+      "answer": 1,
+      "explanation": "يستهلك البروتون الزوج الحر الواقع خارج منظومة π، فيظل السداسي العطري. (المحاضرة 8، الشريحة 2)",
+      "figure": "m111 m158"
+    },
+    {
+      "q": "In the lecture resonance model, which set of carbon atoms can carry partial positive character due to N withdrawal?",
+      "options": [
+        "2 and 3 only",
+        "2, 4 and 6",
+        "3 and 5",
+        "3, 4 and 5"
+      ],
+      "answer": 1,
+      "explanation": "تسحب ذرة N الكثافة فتظهر مساهمات موجبة على الموضعين المجاورين والمقابل. (المحاضرة 8، الشريحة 3)",
+      "figure": "m111"
+    },
+    {
+      "q": "With N fixed at 1, how many symmetry-distinct sites are available for monosubstitution at a ring carbon?",
+      "options": [
+        "Five",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 1,
+      "explanation": "الموضعان 2 و6 متكافئان وكذلك 3 و5 ويبقى الموضع 4 منفرداً. (المحاضرة 8، الشريحة 3)",
+      "figure": "m111"
+    },
+    {
+      "q": "Which polarity comparison follows from the dominant resonance effects of N in I and II?",
+      "options": [
+        "N withdraws from the carbon framework in I and donates into it in II",
+        "N is a saturated amine in both",
+        "Both donate a lone pair into the ring",
+        "Both strongly withdraw by identical π effects"
+      ],
+      "answer": 0,
+      "explanation": "يسحب نيتروجين البيريدين الكثافة بينما يتبرع نيتروجين البيرول بزوج يدخل السداسي العطري. (المحاضرة 8، الشريحة 3)",
+      "figure": "m111 m98"
+    },
+    {
+      "q": "At pH 5.2 with pKa 5.2 for II, which statement holds for an ideal solution?",
+      "options": [
+        "Only the protonated form exists",
+        "Equal concentrations of I and II",
+        "II exceeds I by a factor of 10",
+        "I exceeds II by a factor of 10"
+      ],
+      "answer": 1,
+      "explanation": "عندما يتساوى pH وpKa تكون نسبة القاعدة إلى حمضها المرافق واحداً. (المحاضرة 8، الشريحة 4)",
+      "figure": "m111 m158"
+    },
+    {
+      "q": "After addition of Br₂ to pyridinium bromide in the illustrated salt reaction, what changes?",
+      "options": [
+        "The N–H becomes N–Br and nitrogen is neutral",
+        "C-3 and C-5 are necessarily brominated",
+        "Br⁻ becomes Br₃⁻ while the pyridinium ring remains",
+        "The ring is hydrogenated to piperidine"
+      ],
+      "answer": 2,
+      "explanation": "يتحد البروم مع البروميد لتكوين أنيون ثلاثي البروميد من دون استبدال كربوني في هذا المخطط. (المحاضرة 8، الشريحة 4)",
+      "figure": "m158"
+    },
+    {
+      "q": "A weak base forms a crystalline hydrochloride. Which event accounts for the new positive charge?",
+      "options": [
+        "Addition of H across every π bond",
+        "C-3 proton loss",
+        "Oxidation to N-oxide",
+        "N lone-pair protonation"
+      ],
+      "answer": 3,
+      "explanation": "يتكون أيون البيريدينيوم بارتباط البروتون بنيتروجين الحلقة ويكون الكلوريد الأيون المقابل. (المحاضرة 8، الشريحة 4)",
+      "figure": "m111"
+    },
+    {
+      "q": "Which ordering predicts decreasing basicity of the neutral compounds shown?",
+      "options": [
+        "I > II > III",
+        "I > III > II",
+        "II > I > III",
+        "III > II > I"
+      ],
+      "answer": 0,
+      "explanation": "البايبيريدين أمين مشبع، ويستقر حمض الإيميدازول بالرنين بين نيتروجينين فيسبق البيريدين في القاعدية. (المحاضرة 8، الشريحة 5)",
+      "figure": "m97 m60 m111"
+    },
+    {
+      "q": "Why is N-protonation less favorable in II than in I?",
+      "options": [
+        "I has no aromaticity to lose",
+        "II has an sp³ nitrogen before protonation",
+        "I must gain two extra π electrons",
+        "II would lose a lone pair essential to the aromatic sextet"
+      ],
+      "answer": 3,
+      "explanation": "زوج نيتروجين البيرول جزء من الأروماتية بينما يستقبل البيريدين البروتون بزوج لا يدخل فيها. (المحاضرة 8، الشريحة 5)",
+      "figure": "m111 m98"
+    },
+    {
+      "q": "What orbital argument predicts the lower basicity of II?",
+      "options": [
+        "Its lone pair occupies the aromatic p orbital",
+        "Its sp² orbital has less s character than sp³",
+        "Its N atom has no lone pair",
+        "Its sp² lone pair has greater s character and is held more tightly"
+      ],
+      "answer": 3,
+      "explanation": "زيادة نسبة s في sp² تقرّب الزوج من النواة فتقل قابليته لالتقاط البروتون مقارنة بالأمين المشبع. (المحاضرة 8، الشريحة 5)",
+      "figure": "m97 m111"
+    },
+    {
+      "q": "Which stabilization is particularly important for the more basic compound I after protonation?",
+      "options": [
+        "One nitrogen leaves as ammonia",
+        "All ring double bonds are destroyed",
+        "Positive charge can be distributed over two nitrogen atoms",
+        "Negative charge appears on an exocyclic oxygen"
+      ],
+      "answer": 2,
+      "explanation": "يُثبَّت الإيميدازوليوم بصيغ رنين تتوزع فيها الشحنة بين نيتروجينين، ويبقى البيريدينيوم عطرياً أيضاً. (المحاضرة 8، الشريحة 5)",
+      "figure": "m60 m111"
+    },
+    {
+      "q": "Why is the β position favored when electrophilic ring substitution is forced?",
+      "options": [
+        "It is the only position bearing H",
+        "It is the most positively polarized carbon",
+        "Its σ complex avoids a contributor with the positive charge on N",
+        "It is adjacent to two nitrogen atoms"
+      ],
+      "answer": 2,
+      "explanation": "لا يضع هجوم 3 الشحنة الموجبة مباشرة على النيتروجين الكهرسلبي، فيكون أقل سوءاً من هجوم 2 أو 4. (المحاضرة 8، الشريحة 6)",
+      "figure": "m111"
+    },
+    {
+      "q": "Which reaction readily associated with I is strongly disfavored for unmodified II?",
+      "options": [
+        "N-alkylation by methyl iodide",
+        "Protonation at ring nitrogen",
+        "N-oxide formation",
+        "Friedel–Crafts acylation"
+      ],
+      "answer": 3,
+      "explanation": "تفتقر حلقة البيريدين للكثافة الإلكترونية ويتناسق N مع حمض لويس فيزداد تعطيلها. (المحاضرة 8، الشريحة 7)",
+      "figure": "m29 m111"
+    },
+    {
+      "q": "Which two positions have been substituted in II following further β substitution of I?",
+      "options": [
+        "2 and 4",
+        "3 and 4",
+        "2 and 6",
+        "3 and 5"
+      ],
+      "answer": 3,
+      "explanation": "الموقعان بيتا في البيريدين هما 3 و5، وهما موضعا البروم في الناتج الثاني. (المحاضرة 8، الشريحة 7)",
+      "figure": "m159 m160"
+    },
+    {
+      "q": "Which pairing matches the lecture route to pyridine-3-sulfonic acid?",
+      "options": [
+        "H₂SO₄ with HgSO₄ at high temperature",
+        "A peracid at room temperature",
+        "Acetic anhydride with BF₃ at low temperature",
+        "Ammonia with a β-ketoester"
+      ],
+      "answer": 0,
+      "explanation": "تحتاج سلفنة الحلقة الفقيرة بالإلكترونات إلى ظروف قاسية وقد ذُكر كبريتات الزئبق مع حمض الكبريتيك. (المحاضرة 8، الشريحة 7)",
+      "figure": "m111"
+    },
+    {
+      "q": "Why is direct diazonium coupling a poor expectation for I but reasonable for II?",
+      "options": [
+        "The carbon framework of I is strongly deactivated toward electrophiles",
+        "Both rings have identical electron density",
+        "Only I possesses high carbon electron density",
+        "The N–H of II must leave as H₂"
+      ],
+      "answer": 0,
+      "explanation": "تختلف كثافة الكربون بين البيريدين الفقير والبيرول الغني، لذلك يناسب الاقتران الأخير. (المحاضرة 8، الشريحة 7)",
+      "figure": "m111 m98"
+    },
+    {
+      "q": "Which transformation creates the cation II without any change to the ring carbon substituents?",
+      "options": [
+        "N-alkylation by methyl iodide",
+        "Reduction of a pyridine N-oxide",
+        "Replacement of a ring CH by N",
+        "C-2 methylation followed by protonation"
+      ],
+      "answer": 0,
+      "explanation": "يهاجم زوج N كربون يوديد الميثيل ويترك اليوديد كمقابل أيوني. (المحاضرة 8، الشريحة 8)",
+      "figure": "m111 m161"
+    },
+    {
+      "q": "Which cation can regenerate neutral pyridine by simple N-deprotonation?",
+      "options": [
+        "I only",
+        "Neither",
+        "II only",
+        "Both"
+      ],
+      "answer": 0,
+      "explanation": "يحمل الأول بروتوناً قابلاً للنزع، بينما تتطلب إزالة الميثيل من الثاني كسر رابطة C–N. (المحاضرة 8، الشريحة 8)",
+      "figure": "m158 m161"
+    },
+    {
+      "q": "What change in formal charge accompanies oxygen transfer from a peracid?",
+      "options": [
+        "N and O both become positive",
+        "An external anion is required for neutrality",
+        "N becomes positive and O negative, net charge zero",
+        "N becomes negative and O positive"
+      ],
+      "answer": 2,
+      "explanation": "يمثّل أكسيد البيريدين بصيغة N⁺–O⁻ متعادلة إجمالاً. (المحاضرة 8، الشريحة 8)",
+      "figure": "m111 m162"
+    },
+    {
+      "q": "Which pair of transformations both use the nonaromatic lone pair while preserving the six-π system?",
+      "options": [
+        "Protonation and N-methylation",
+        "Ring cleavage and protonation",
+        "C-3 nitration and ring cleavage",
+        "Complete hydrogenation and N-methylation"
+      ],
+      "answer": 0,
+      "explanation": "يستقبل الزوج الحر بروتوناً أو يرتبط بمجموعة ميثيل من دون تكسير الترافق الحلقي. (المحاضرة 8، الشريحة 8)",
+      "figure": "m111"
+    },
+    {
+      "q": "Assuming identical leaving groups, which pair has the clearest resonance advantage for nucleophilic aromatic substitution?",
+      "options": [
+        "I and II",
+        "II and III",
+        "II only",
+        "I and III"
+      ],
+      "answer": 3,
+      "explanation": "إضافة النوكليوفيل عند 2 أو 4 تسمح بتوزيع الشحنة السالبة على N، على خلاف 3. (المحاضرة 8، الشريحة 9)",
+      "figure": "m163 m164 m165"
+    },
+    {
+      "q": "Why can a chloro derivative of I react faster by addition–elimination than the analogous chlorobenzene at an activated site?",
+      "options": [
+        "II has no delocalized electrons",
+        "The ring nitrogen stabilizes the anionic addition intermediate",
+        "The nitrogen always donates its lone pair into the ring",
+        "Only II is electron deficient"
+      ],
+      "answer": 1,
+      "explanation": "يخفض النيتروجين الكثافة الإلكترونية ويدعم الوسيط الأنيوني إذا كان في موضع مناسب بالنسبة لمجموعة المغادرة. (المحاضرة 8، الشريحة 9)",
+      "figure": "m111 m29"
+    },
+    {
+      "q": "What is missing from the simple σ-adduct resonance set for nucleophilic attack at the C–Cl site shown?",
+      "options": [
+        "Any contributor with charge on carbon",
+        "A carbon attached to chlorine",
+        "Any possibility of C–Nu bond formation",
+        "A contributor with the negative charge on ring N"
+      ],
+      "answer": 3,
+      "explanation": "ترتيب الموضع 3 يحصر الشحنة في مساهمات كربونية ويحرم الوسيط من تثبيت مباشر على N. (المحاضرة 8، الشريحة 10)",
+      "figure": "m164"
+    },
+    {
+      "q": "Which comparison correctly contrasts ring attack by E⁺ and Nu⁻ on the parent system?",
+      "options": [
+        "C-2 for E⁺, C-3 only for Nu⁻",
+        "C-4 only for both",
+        "C-3 for E⁺, C-2 or C-4 for Nu⁻",
+        "C-3 only for both"
+      ],
+      "answer": 2,
+      "explanation": "يفضل الإلكتروفيل بيتا نسبياً ويستفيد النوكليوفيل من تثبيت موقع ألفا أو غاما. (المحاضرة 8، الشريحة 10)",
+      "figure": "m111"
+    },
+    {
+      "q": "Which reaction name connects I to II by formal replacement of an α-hydrogen by NH₂?",
+      "options": [
+        "Chichibabin amination",
+        "Ehrlich reaction",
+        "Knorr condensation",
+        "Clemmensen reduction"
+      ],
+      "answer": 0,
+      "explanation": "يُدخل تفاعل تشيتشيبابين مجموعة أمين في الموضع 2 من البيريدين. (المحاضرة 8، الشريحة 11)",
+      "figure": "m111 m166"
+    },
+    {
+      "q": "What distinguishes the nitrogen atoms in the drawn aminopyridine?",
+      "options": [
+        "Only one nitrogen is present in the formula",
+        "One is a ring atom and one is an exocyclic amino N",
+        "Both are amide nitrogens",
+        "Both occupy ring positions 1 and 2"
+      ],
+      "answer": 1,
+      "explanation": "تظل ذرة نيتروجين البيريدين داخل الحلقة وتضاف NH₂ كبديل خارجي عند الكربون المجاور. (المحاضرة 8، الشريحة 11)",
+      "figure": "m166"
+    },
+    {
+      "q": "Which formal bond connects the butyl fragment in the organolithium example?",
+      "options": [
+        "C-3 to a butyl carbon",
+        "C-2 to a butyl carbon",
+        "Ring N to a butyl carbon",
+        "C-4 to a butyl oxygen"
+      ],
+      "answer": 1,
+      "explanation": "الناتج 2-بيوتيل بيريدين، وهو استبدال على الكربون وليس تكوين ملح N-بيوتيل. (المحاضرة 8، الشريحة 11)",
+      "figure": "m167"
+    },
+    {
+      "q": "Which observation would favor II over I in an IR spectrum?",
+      "options": [
+        "A lactam carbonyl absorption",
+        "An isolated O–H stretch without carbonyl",
+        "A new C–Cl absorption",
+        "A nitrile stretch"
+      ],
+      "answer": 0,
+      "explanation": "يحتوي توتومر البيريدون على كربونيل أميد حلقي وNH بخلاف صورة الهيدروكسي. (المحاضرة 8، الشريحة 11)",
+      "figure": "m71 m72"
+    },
+    {
+      "q": "Complete catalytic hydrogenation of 0.25 mol of I to II requires how much H₂?",
+      "options": [
+        "0.25 mol",
+        "1.50 mol",
+        "0.75 mol",
+        "0.50 mol"
+      ],
+      "answer": 2,
+      "explanation": "يحتاج تشبيع الروابط الثلاث إلى ثلاثة مولات هيدروجين لكل مول بيريدين. (المحاضرة 8، الشريحة 12)",
+      "figure": "m111 m97"
+    },
+    {
+      "q": "Which reduction pairing follows the two partial-reduction schemes in the lecture?",
+      "options": [
+        "Hydride route for I, Birch route for II",
+        "Complete hydrogenation for I and II",
+        "Peracid oxidation for both",
+        "Birch route for I, hydride route for II"
+      ],
+      "answer": 0,
+      "explanation": "يرسم المخطط ناتج 1 و2 مع الهيدريد وناتج 1 و4 في مسار بيرش. (المحاضرة 8، الشريحة 12)",
+      "figure": "m168 m169"
+    },
+    {
+      "q": "How many equivalents of H₂ separate I from II if all remaining double bonds are hydrogenated?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 1,
+      "explanation": "بقيت رابطتان مزدوجتان بعد الاختزال الجزئي فتحتاجان جزيئتين من الهيدروجين. (المحاضرة 8، الشريحة 12)",
+      "figure": "m169 m97"
+    },
+    {
+      "q": "The vigorous HI reduction in the lecture cleaves the ring. Which pair accounts for all five carbons and the nitrogen?",
+      "options": [
+        "Piperidine and methane",
+        "Hexane and ammonia",
+        "Pentane and ammonia",
+        "Butane and nitrogen gas"
+      ],
+      "answer": 2,
+      "explanation": "يفتح الاختزال الشديد الحلقة فتظهر الكربونات الخمسة في البنتان والنيتروجين في الأمونيا. (المحاضرة 8، الشريحة 12)",
+      "figure": "m111"
+    },
+    {
+      "q": "Which resonance effect helps explain electrophilic attack at positions that are electron-poor in pyridine itself?",
+      "options": [
+        "O inserts as a seventh ring atom",
+        "N loses its ring bonds",
+        "O⁻ donation gives contributors with excess density at C-2 and C-4",
+        "All π bonds become permanently saturated"
+      ],
+      "answer": 2,
+      "explanation": "يسمح تبرع الأكسجين بصيغ تضع شحنة سالبة عند 2 و4 فيتغير نشاط الحلقة نحو الإلكتروفيلات. (المحاضرة 8، الشريحة 13)",
+      "figure": "m162"
+    },
+    {
+      "q": "How can this internally charge-separated derivative show reactivity toward both electrophiles and nucleophiles?",
+      "options": [
+        "Different contributors polarize the same ring positions in opposite directions",
+        "It releases molecular oxygen before every reaction",
+        "It permanently contains two free radicals",
+        "It is a mixture of saturated and open-chain molecules"
+      ],
+      "answer": 0,
+      "explanation": "تسمح صيغ الرنين بمظاهر غنى وفقر إلكتروني عند 2 و4 فلا تمثل صيغة واحدة وحدها كامل التوزيع. (المحاضرة 8، الشريحة 13)",
+      "figure": "m162"
+    },
+    {
+      "q": "Which sequence exploits a temporary directing group to favor a 4-nitro product?",
+      "options": [
+        "N-oxidation, nitration, deoxygenation",
+        "Nitration, N-methylation, hydrolysis",
+        "Complete hydrogenation, nitration, deprotonation",
+        "C-3 bromination, hydrolysis, reduction"
+      ],
+      "answer": 0,
+      "explanation": "يتغير التوجيه بعد أكسدة N إلى الموضع 4 ثم يزال الأكسجين مع الاحتفاظ بالنيترو. (المحاضرة 8، الشريحة 14)",
+      "figure": "m111 m162"
+    },
+    {
+      "q": "Which product is favored by forcing direct nitration and which by the N-oxide detour?",
+      "options": [
+        "Both routes favor I",
+        "Direct I, detour II",
+        "Both routes favor II",
+        "Direct II, detour I"
+      ],
+      "answer": 1,
+      "explanation": "تتجه النترتة المباشرة إلى 3 أما نترتة أكسيد البيريدين ثم اختزاله فتتيح الوصول إلى 4. (المحاضرة 8، الشريحة 14)",
+      "figure": "m170 m171"
+    },
+    {
+      "q": "At the illustrated 6% direct nitration yield, what quantity of II is isolated from 50 mmol of I?",
+      "options": [
+        "30 mmol",
+        "3 mmol",
+        "8.3 mmol",
+        "6 mmol"
+      ],
+      "answer": 1,
+      "explanation": "بضرب 50 في 0.06 يكون الناتج المعزول 3 مليمول فقط. (المحاضرة 8، الشريحة 15)",
+      "figure": "m111 m170"
+    },
+    {
+      "q": "Which reagent is selected to remove the N-oxide oxygen while retaining the nitro group in the illustrated scheme?",
+      "options": [
+        "H₂ with Pd and acid",
+        "PCl₃",
+        "HNO₃ with H₂SO₄",
+        "Peracetic acid"
+      ],
+      "answer": 1,
+      "explanation": "يعطي ثلاثي كلوريد الفوسفور نزع أكسجين N الانتقائي في المخطط بينما الاختزال الحفزي المذكور يختزل النيترو أيضاً. (المحاضرة 8، الشريحة 15)",
+      "figure": "m172 m171"
+    },
+    {
+      "q": "To reach II from I, which two changes are needed?",
+      "options": [
+        "Remove N-oxide O and reduce NO₂ to NH₂",
+        "Remove only N-oxide O",
+        "Reduce NO₂ while retaining N-oxide",
+        "Move NO₂ to C-3 and add NH₂ at C-2"
+      ],
+      "answer": 0,
+      "explanation": "يختفي أكسجين N وتتحول مجموعة النيترو عند 4 إلى أمين في الناتج النهائي. (المحاضرة 8، الشريحة 15)",
+      "figure": "m172 m173"
+    },
+    {
+      "q": "Which interpretation fits the two chlorinated structures illustrated from pyridine N-oxide?",
+      "options": [
+        "They are two resonance forms",
+        "II is the C-3 isomer",
+        "Only I contains an N-oxide",
+        "They differ in substitution at C-2 versus C-4"
+      ],
+      "answer": 3,
+      "explanation": "تختلف مواضع اتصال الكلور فعلياً مع بقاء N–O، فهما متماكبان موضعيان كما في الرسم. (المحاضرة 8، الشريحة 15)",
+      "figure": "m174 m175"
+    },
+    {
+      "q": "Which isomer supplies nicotinic acid when only its methyl side chain is oxidized?",
+      "options": [
+        "III",
+        "II",
+        "I",
+        "All three"
+      ],
+      "answer": 1,
+      "explanation": "حمض النيكوتينيك هو بيريدين-3-كربوكسيليك وتحافظ أكسدة السلسلة على رقم الموضع. (المحاضرة 8، الشريحة 16)",
+      "figure": "m176 m177 m178"
+    },
+    {
+      "q": "Which atom of I becomes the carboxyl carbon in II?",
+      "options": [
+        "The ring nitrogen",
+        "Ring C-4",
+        "An incoming carbon from permanganate",
+        "The methyl carbon"
+      ],
+      "answer": 3,
+      "explanation": "يتأكسد ميثيل البيكولين نفسه إلى COOH من دون فقده أو كسر الحلقة. (المحاضرة 8، الشريحة 16)",
+      "figure": "m178 m179"
+    },
+    {
+      "q": "Which molecular-formula change accompanies oxidation of this picoline?",
+      "options": [
+        "Lose one C and gain one O",
+        "Gain two O and lose two H",
+        "Gain one carbon and two O",
+        "Gain two H and one O"
+      ],
+      "answer": 1,
+      "explanation": "استبدال CH₃ بوحدة COOH يزيد أكسجينين وينقص هيدروجينين ويبقى عدد الكربونات ثابتاً. (المحاضرة 8، الشريحة 16)",
+      "figure": "m176 m180"
+    },
+    {
+      "q": "Which carbonyl spacing is designed for a six-membered ring in the 5 + 1 strategy?",
+      "options": [
+        "Both because each has two carbonyls",
+        "II, a 1,5-dicarbonyl",
+        "Neither because a 1,6-dicarbonyl is required",
+        "I, a 1,4-dicarbonyl"
+      ],
+      "answer": 1,
+      "explanation": "تقدم خمس ذرات كربون متتابعة مع نيتروجين واحد حلقة سداسية، بينما تميل 1 و4 إلى حلقة خماسية. (المحاضرة 8، الشريحة 17)",
+      "figure": "m123 m124"
+    },
+    {
+      "q": "Which atom source completes the ring when the five-carbon chain is cyclized by the lecture strategy?",
+      "options": [
+        "A second nitrogen from a nitrile",
+        "Oxygen from both aldehydes",
+        "Carbon from acetate",
+        "Nitrogen from ammonia or ammonium acetate"
+      ],
+      "answer": 3,
+      "explanation": "إغلاق الطرفين بمصدر نيتروجين واحد يكوّن هيكل C₅N، ولا يبقى الأكسجينان في الحلقة. (المحاضرة 8، الشريحة 17)",
+      "figure": "m181 m111"
+    },
+    {
+      "q": "If both terminal methyl groups survive the cyclocondensation and oxidation, which pyridine should result?",
+      "options": [
+        "2,5-Dimethylpyridine",
+        "3,5-Dimethylpyridine",
+        "2-Ethylpyridine",
+        "2,6-Dimethylpyridine"
+      ],
+      "answer": 3,
+      "explanation": "يصبح كربونا الكربونيل على جانبي النيتروجين عند 2 و6 وتبقى عليهما مجموعتا الميثيل. (المحاضرة 8، الشريحة 17)",
+      "figure": "m124"
+    },
+    {
+      "q": "In the formal Bönnemann atom balance, which combination supplies C₅H₅N?",
+      "options": [
+        "Two acetylene units and ammonia only",
+        "Three acetylene units",
+        "Two acetylene units and one HCN unit",
+        "One acetylene and two HCN units"
+      ],
+      "answer": 2,
+      "explanation": "توفر وحدتا الأسيتيلين أربع كربونات وتقدم وحدة النتريل الكربون الخامس والنيتروجين. (المحاضرة 8، الشريحة 18)",
+      "figure": "m133 m111"
+    },
+    {
+      "q": "Which additional reactant and ratio of I to II characterize the Hantzsch pyridine example?",
+      "options": [
+        "Hydrazine, 1:1",
+        "An α-haloketone, 1:1",
+        "Ammonia, 2:1",
+        "Ammonia, 1:2"
+      ],
+      "answer": 2,
+      "explanation": "يتكاثف مكافئان من بيتا كيتو إستر مع مكافئ ألدهيد وأمونيا لبناء ثنائي هيدروبيريدين. (المحاضرة 8، الشريحة 18)",
+      "figure": "m126 m15"
+    },
+    {
+      "q": "What is the net formula change on aromatizing this intermediate without modifying its ester groups?",
+      "options": [
+        "Loss of CO₂",
+        "Gain of H₂",
+        "Gain of one oxygen",
+        "Loss of H₂"
+      ],
+      "answer": 3,
+      "explanation": "تتطلب الأرومة نزع هيدروجين من N وآخر من الموضع 4 لتكتمل منظومة π. (المحاضرة 8، الشريحة 18)",
+      "figure": "m182"
+    },
+    {
+      "q": "Which ring positions bear the two ester groups in the illustrated Hantzsch intermediate?",
+      "options": [
+        "2 and 6",
+        "1 and 4",
+        "3 and 5",
+        "2 and 4"
+      ],
+      "answer": 2,
+      "explanation": "بعد ترقيم N بالواحد تقع مجموعتا الميثيل عند 2 و6 والإستران عند 3 و5. (المحاضرة 8، الشريحة 18)",
+      "figure": "m182"
+    },
+    {
+      "q": "After aromatization, ester hydrolysis and decarboxylation, which substituents persist in II?",
+      "options": [
+        "Two carboxyl groups",
+        "Two ethoxy groups at C-3 and C-5",
+        "A new methyl group on N",
+        "The two methyl groups at C-2 and C-6"
+      ],
+      "answer": 3,
+      "explanation": "تزال مجموعتا الكربوكسيل الناتجتان من التحلل وتبقى مجموعتا الميثيل الأصليتان. (المحاضرة 8، الشريحة 18)",
+      "figure": "m182 m183"
+    },
+    {
+      "q": "A Hantzsch mixture contains 12 mmol of I, 8 mmol of II and excess ammonia. What is the theoretical maximum product amount?",
+      "options": [
+        "6 mmol",
+        "4 mmol",
+        "12 mmol",
+        "8 mmol"
+      ],
+      "answer": 0,
+      "explanation": "يستهلك كل مول ناتج مولين من الإستر، فيحدّ الإستر الناتج عند 6 مليمول. (المحاضرة 8، الشريحة 18)",
+      "figure": "m126 m15"
+    },
+    {
+      "q": "Which change distinguishes the illustrated pyrrole ring expansion from simple formylation?",
+      "options": [
+        "A six-membered ring contracts to five",
+        "A CHO group is attached outside an unchanged pyrrole",
+        "An extra carbon becomes a ring vertex in a chloropyridine",
+        "Nitrogen is expelled to give a carbocycle"
+      ],
+      "answer": 2,
+      "explanation": "في توسع الحلقة يدخل الكربون الجديد في الهيكل السداسي، بخلاف الفورملة التي تترك البيرول خماسياً. (المحاضرة 8، الشريحة 19)",
+      "figure": "m98 m164"
+    },
+    {
+      "q": "Which partner provides the ring nitrogen in the illustrated cycloaddition route to III?",
+      "options": [
+        "The diene I",
+        "The nitrile partner II",
+        "Atmospheric nitrogen",
+        "A later oxidation reagent"
+      ],
+      "answer": 1,
+      "explanation": "تشارك رابطة من النتريل بذرتي كربون ونيتروجين في إكمال الحلقة، وتبقى مجموعة سيانو خارجية. (المحاضرة 8، الشريحة 19)",
+      "figure": "m184 m185 m186"
+    },
+    {
+      "q": "After the cycloaddition shown in the lecture, what last change gives the aromatic product without losing the external nitrile?",
+      "options": [
+        "Formal loss of H₂",
+        "Hydrolysis of CN",
+        "Elimination of the ring N",
+        "Addition of two H₂ equivalents"
+      ],
+      "answer": 0,
+      "explanation": "يتحول الوسيط الأقل تشبعاً بالروابط المزدوجة إلى حلقة عطرية بنزع هيدروجينين ويبقى السيانو. (المحاضرة 8، الشريحة 19)",
+      "figure": "m186"
+    },
+    {
+      "q": "Assume pyridinium pKa = 5.2. At pH 3.2, what percentage of total pyridine is protonated in an ideal buffer?",
+      "options": [
+        "99.0%",
+        "1.0%",
+        "75.0%",
+        "50.0%"
+      ],
+      "answer": 0,
+      "explanation": "نسبة الشكل المتعادل إلى المبرتن تساوي 10 مرفوعة إلى فرق pH وpKa أي 0.01. نقسم حصة الشكل المطلوب على مجموع الحصتين فنحصل على 99.0%. (المحاضرة 8، الشريحة 4)",
+      "figure": "m111 m158"
+    },
+    {
+      "q": "In a buffer, 9.1% of the total pyridine is present as I and the rest as II. If the pKa of II is 5.2, what is the approximate pH?",
+      "options": [
+        "3.2",
+        "4.2",
+        "5.2",
+        "6.2"
+      ],
+      "answer": 1,
+      "explanation": "نسبة البيريدين المتعادل إلى البيريدينيوم تساوي 9.1 ÷ 90.9، أي نحو 0.10. بإضافة لوغاريتم هذه النسبة إلى 5.2 نحصل على 4.2. (المحاضرة 8، الشريحة 4)",
+      "figure": "m111 m158"
+    },
+    {
+      "q": "A 22 mM solution contains only forms I and II of pyridine. If pH = 6.2 and the pKa of II is 5.2, what is the approximate concentration of II?",
+      "options": [
+        "0.22 mM",
+        "11 mM",
+        "2 mM",
+        "20 mM"
+      ],
+      "answer": 2,
+      "explanation": "عند فرق وحدة واحدة بين pH وpKa تكون نسبة المتعادل إلى المبرتن 10 إلى 1. يشكل II جزءاً واحداً من 11، فيكون تركيزه 22 ÷ 11 أي 2 ملي مول لكل لتر. (المحاضرة 8، الشريحة 4)",
+      "figure": "m111 m158"
+    },
+    {
+      "q": "A buffer initially contains 8 mmol of I and 2 mmol of II. After adding 3 mmol of HCl, what is the approximate pH? Assume complete proton transfer, ideal behavior and pKa(II) = 5.2.",
+      "options": [
+        "4.6",
+        "4.2",
+        "5.2",
+        "5.8"
+      ],
+      "answer": 2,
+      "explanation": "يحوّل الحمض 3 ملي مول من البيريدين إلى بيريدينيوم. يتبقى 5 ملي مول من I ويصبح مقدار II أيضاً 5 ملي مول، وعند تساويهما تكون قيمة pH مساوية لقيمة pKa أي 5.2. (المحاضرة 8، الشريحة 4)",
+      "figure": "m111 m158"
+    }
+  ]
+}

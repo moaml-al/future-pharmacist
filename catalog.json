@@ -96,6 +96,36 @@
           "count": 20
         },
         {
+          "file": "organic_lec5.json",
+          "title": "Lec 5: Aldehydes & Ketones",
+          "count": 76
+        },
+        {
+          "file": "organic_lec6.json",
+          "title": "Lec 6 (Part 1): Heterocyclic Nomenclature",
+          "count": 52
+        },
+        {
+          "file": "organic_lec6_part2.json",
+          "title": "Lec 6 (Part 2): Five-Membered Rings & Pyrrole",
+          "count": 66
+        },
+        {
+          "file": "organic_lec7.json",
+          "title": "Lec 7: Furan & Thiophene",
+          "count": 49
+        },
+        {
+          "file": "organic_lec8.json",
+          "title": "Lec 8: Pyridine & Six-Membered Rings",
+          "count": 61
+        },
+        {
+          "file": "organic_clinical.json",
+          "title": "Clinical Cases: Organic Chemistry (Lec 5–8)",
+          "count": 36
+        },
+        {
           "file": "organic_applied.json",
           "title": "مسائل وتطبيقات شاملة",
           "count": 10

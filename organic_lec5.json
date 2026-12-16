@@ -1,0 +1,917 @@
+{
+  "title": "Lec 5: Aldehydes & Ketones",
+  "questions": [
+    {
+      "q": "Which name correctly accounts for both methyl groups on the same carbon of the aldehyde shown?",
+      "options": [
+        "3,3-Dimethylpentanal",
+        "4-Methylhexanal",
+        "2,2-Dimethylpentanal",
+        "4,4-Dimethylpentanal"
+      ],
+      "answer": 3,
+      "explanation": "كربون الألدهيد هو الأول، فتقع مجموعتا الميثيل على الكربون الرابع في سلسلة خماسية. (المحاضرة 5، الشريحة 2)",
+      "figure": "m1"
+    },
+    {
+      "q": "What is the preferred name when the aldehyde and the terminal double bond compete for low locants?",
+      "options": [
+        "Hex-5-enal",
+        "Hex-1-enal",
+        "Hex-4-enal",
+        "Pent-4-enal"
+      ],
+      "answer": 0,
+      "explanation": "نعدّ من CHO حتى لو كانت الرابطة المزدوجة أقرب إلى الطرف الآخر، فتبدأ عند 5. (المحاضرة 5، الشريحة 2)",
+      "figure": "m2"
+    },
+    {
+      "q": "How should the branched aldehyde be named if the longest chain must include its formyl carbon?",
+      "options": [
+        "4-Methylpentanal",
+        "2-Methylpentanal",
+        "3-Methylpentanal",
+        "2-Ethylbutanal"
+      ],
+      "answer": 2,
+      "explanation": "أطول مسار يبدأ بالألدهيد يضم خمسة كربونات والفرع عند 3. (المحاضرة 5، الشريحة 2)",
+      "figure": "m3"
+    },
+    {
+      "q": "Which name assigns the correct suffix to the higher-priority oxygen function shown?",
+      "options": [
+        "3-Hydroxybutanal",
+        "1-Hydroxybutan-2-one",
+        "2-Hydroxybutanal",
+        "2-Oxobutan-1-ol"
+      ],
+      "answer": 2,
+      "explanation": "تأخذ CHO اللاحقة ويصبح الهيدروكسيل المجاور بديلاً عند 2. (المحاضرة 5، الشريحة 2)",
+      "figure": "m4"
+    },
+    {
+      "q": "Which name matches the aldehyde with substituents on two successive carbons?",
+      "options": [
+        "2,3-Dimethylbutanal",
+        "3,4-Dimethylbutanal",
+        "2-Ethylbutanal",
+        "2,2-Dimethylbutanal"
+      ],
+      "answer": 0,
+      "explanation": "السلسلة المحتوية على CHO رباعية وتحمل فرعين متجاورين عند 2 و3. (المحاضرة 5، الشريحة 2)",
+      "figure": "m5"
+    },
+    {
+      "q": "Which name preserves the separation between the aldehyde and the phenyl ring?",
+      "options": [
+        "Benzaldehyde",
+        "2-Phenylethanal",
+        "3-Phenylpropanal",
+        "1-Phenylethanone"
+      ],
+      "answer": 1,
+      "explanation": "هناك CH₂ بين الحلقة والكربونيل، فلا يرتبط الألدهيد مباشرة بالبنزين. (المحاضرة 5، الشريحة 2)",
+      "figure": "m6"
+    },
+    {
+      "q": "What is the preferred name when numbering can favor either the carbonyl or the methyl branch?",
+      "options": [
+        "4-Methylpentan-2-one",
+        "2-Methylpentan-4-one",
+        "4-Methylhexan-2-one",
+        "2-Methylpentan-3-one"
+      ],
+      "answer": 0,
+      "explanation": "الأولوية لأصغر رقم لمجموعة الكيتون حتى لو أخذ الميثيل رقماً أكبر. (المحاضرة 5، الشريحة 3)",
+      "figure": "m7"
+    },
+    {
+      "q": "Which ring name correctly positions the methyl group relative to the cyclic ketone?",
+      "options": [
+        "3-Methylcyclohexanone",
+        "1-Methylcyclohexanone",
+        "4-Methylcyclopentanone",
+        "4-Methylcyclohexanone"
+      ],
+      "answer": 3,
+      "explanation": "كربون الكيتون في الحلقة هو 1 والكربون المقابل له هو 4. (المحاضرة 5، الشريحة 3)",
+      "figure": "m8"
+    },
+    {
+      "q": "Which preferred name locates the carbonyl in the straight-chain ketone shown?",
+      "options": [
+        "2-Methylpentan-3-one",
+        "Hexan-4-one",
+        "Hexan-3-one",
+        "Pentan-3-one"
+      ],
+      "answer": 2,
+      "explanation": "طرف الإيثيل يضع الكربونيل عند 3 في سلسلة سداسية. (المحاضرة 5، الشريحة 3)",
+      "figure": "m9"
+    },
+    {
+      "q": "Which unsaturated ketone name correctly places both multiple bonds in this skeleton?",
+      "options": [
+        "Pent-3-en-2-one",
+        "But-3-en-2-one",
+        "Pent-4-en-2-one",
+        "Pent-1-en-4-one"
+      ],
+      "answer": 2,
+      "explanation": "يحصل الكيتون على 2 قبل مراعاة موقع الرابطة المزدوجة. (المحاضرة 5، الشريحة 3)",
+      "figure": "m10"
+    },
+    {
+      "q": "How should the hydroxy ketone be named when both ends are equally near an oxygen-bearing carbon?",
+      "options": [
+        "2-Hydroxypentan-4-one",
+        "4-Oxopentan-2-ol",
+        "4-Hydroxypentan-2-one",
+        "3-Hydroxypentan-2-one"
+      ],
+      "answer": 2,
+      "explanation": "الكيتون أعلى أولوية من الكحول لذلك نرقّم من طرف الكربونيل الأقرب. (المحاضرة 5، الشريحة 3)",
+      "figure": "m11"
+    },
+    {
+      "q": "Which name correctly assigns the ketone and phenyl locants on this chain?",
+      "options": [
+        "1-Phenylbutan-2-one",
+        "2-Phenylbutanal",
+        "1-Phenylbutan-3-one",
+        "1-Phenylbutan-1-one"
+      ],
+      "answer": 0,
+      "explanation": "الكيتون بين بنزيل وإيثيل، يبدأ الترقيم من كربون البنزيل ليأخذ الكربونيل الرقم 2. (المحاضرة 5، الشريحة 3)",
+      "figure": "m12"
+    },
+    {
+      "q": "Which name correctly places chlorine relative to the ketone in the drawing?",
+      "options": [
+        "4-Chloropentan-2-one",
+        "2-Chloropentan-3-one",
+        "3-Chloropentan-2-one",
+        "3-Chloropentan-4-one"
+      ],
+      "answer": 2,
+      "explanation": "الكلور عند 3 والكربونيل عند 2 بعد الترقيم من جهة الميثيل. (المحاضرة 5، الشريحة 3)",
+      "figure": "m13"
+    },
+    {
+      "q": "When numbering from either end keeps the same ketone locant, which name breaks the tie correctly?",
+      "options": [
+        "4-Methylpentan-3-one",
+        "3-Methylpentan-2-one",
+        "2-Methylpentan-2-one",
+        "2-Methylpentan-3-one"
+      ],
+      "answer": 3,
+      "explanation": "عند تساوي رقم الكربونيل من الطرفين نختار الرقم الأصغر للميثيل. (المحاضرة 5، الشريحة 3)",
+      "figure": "m14"
+    },
+    {
+      "q": "Which feature do I and II share that is absent from III?",
+      "options": [
+        "A hydrogen bonded to carbonyl carbon",
+        "An aromatic ring",
+        "Two carbon groups on C=O",
+        "An α-methyl group"
+      ],
+      "answer": 0,
+      "explanation": "كلا الألدهيدين فيه رابطة بين هيدروجين وكربون الكربونيل، أما الكيتون فيرتبط بكربونين. (المحاضرة 5، الشريحة 2)",
+      "figure": "m15 m16 m17"
+    },
+    {
+      "q": "Which change converts I into II without altering the carbonyl carbon?",
+      "options": [
+        "Replace methyl by hydrogen",
+        "Replace methyl by phenyl",
+        "Replace phenyl by benzyl",
+        "Insert CH₂ next to phenyl"
+      ],
+      "answer": 1,
+      "explanation": "يحمل الأسيتوفينون ميثيلاً وفينيلاً، بينما يحمل البنزوفينون مجموعتي فينيل. (المحاضرة 5، الشريحة 3)",
+      "figure": "m17 m18"
+    },
+    {
+      "q": "Three samples of comparable mass boil at −6, 49 and 97 °C. Which order assigns the values from lowest to highest?",
+      "options": [
+        "I, III, II",
+        "I, II, III",
+        "III, II, I",
+        "II, I, III"
+      ],
+      "answer": 1,
+      "explanation": "في الألكين قوى تشتت، ثم يضاف تجاذب ثنائي القطب في البروبانال، وتوجد روابط هيدروجينية بين جزيئات الكحول. (المحاضرة 5، الشريحة 4)",
+      "figure": "m19 m20 m21"
+    },
+    {
+      "q": "Why can I interact with water yet boil well below II?",
+      "options": [
+        "Its oxygen has no lone pairs",
+        "Its molecules are entirely nonpolar",
+        "Its C–H group donates stronger H bonds than O–H",
+        "Its oxygen accepts H bonds but I lacks an O–H donor"
+      ],
+      "answer": 3,
+      "explanation": "أكسجين الكربونيل يستقبل رابطة من الماء لكنه يفتقر إلى O–H اللازمة للترابط الذاتي مثل الكحول. (المحاضرة 5، الشريحة 4)",
+      "figure": "m20 m21"
+    },
+    {
+      "q": "A solubility of 20 g per 100 mL of water is quoted for this solute. How much water corresponds to 15 g at that ratio?",
+      "options": [
+        "30 mL",
+        "133 mL",
+        "60 mL",
+        "75 mL"
+      ],
+      "answer": 3,
+      "explanation": "كل 20 غراماً تقابل 100 مل من الماء، لذلك 15 غراماً تقابل ثلاثة أرباع الحجم. (المحاضرة 5، الشريحة 4)",
+      "figure": "m20"
+    },
+    {
+      "q": "A two-step route converts the acid shown to an aldehyde via complete reduction and controlled oxidation. Which intermediate must be isolated?",
+      "options": [
+        "Benzyl alcohol",
+        "Benzoyl chloride",
+        "Phenol",
+        "Acetophenone"
+      ],
+      "answer": 0,
+      "explanation": "يختزل الحمض أولاً إلى كحول بنزيلي أولي ثم تؤكسد CH₂OH انتقائياً إلى CHO. (المحاضرة 5، الشريحة 5)",
+      "figure": "m22"
+    },
+    {
+      "q": "Which reagent abbreviation correctly matches the chlorochromate salt used for controlled oxidation?",
+      "options": [
+        "PCC, pyridinium dichromate",
+        "PCC, pyridinium chlorochromate",
+        "PDC, potassium dichromate",
+        "PDC, pyridinium chlorochromate"
+      ],
+      "answer": 1,
+      "explanation": "الاختصار القياسي للكلوروكرومات هو PCC، أما PDC فهو ثنائي كرومات البيريدينيوم. يوجد خلط مطبعي في الشريحة. (المحاضرة 5، الشريحة 5)",
+      "figure": "m23"
+    },
+    {
+      "q": "Two isolated steps in the route give 81% and 83%. From 100 mmol of the acid, how much aldehyde is expected at 1:1 stoichiometry?",
+      "options": [
+        "82.00 mmol",
+        "64.00 mmol",
+        "67.23 mmol",
+        "83.00 mmol"
+      ],
+      "answer": 2,
+      "explanation": "مردود الخطوة الثانية ينطبق على ما تبقّى من الأولى، فنضرب 100 في 0.81 ثم 0.83. (المحاضرة 5، الشريحة 5)",
+      "figure": "m22"
+    },
+    {
+      "q": "Which product follows selective reduction with the bulky hydride LiAlH(O-t-Bu)₃?",
+      "options": [
+        "3-Methylbutanal",
+        "3-Methylbutan-2-one",
+        "2-Methylbutanal",
+        "3-Methylbutan-1-ol"
+      ],
+      "answer": 0,
+      "explanation": "يستبدل هيدروجين بالكلور مع بقاء الهيكل وتوقف الاختزال عند الألدهيد. (المحاضرة 5، الشريحة 6)",
+      "figure": "m24"
+    },
+    {
+      "q": "A protected benzylic oxidation is followed by hydrolysis. Which group occupies the original methyl position before hydrolysis?",
+      "options": [
+        "CH(OCOCH₃)₂",
+        "CH₂OCOCH₃",
+        "COOH",
+        "CCl₃"
+      ],
+      "answer": 0,
+      "explanation": "يتكون ثنائي أسيتات على كربون واحد، ويحرر تحلله الألدهيد مع بقاء البروم في موضعه. (المحاضرة 5، الشريحة 6)",
+      "figure": "m25"
+    },
+    {
+      "q": "Which feature explains why both oxidations stop at ketones under ordinary alcohol-oxidation conditions?",
+      "options": [
+        "Both products must undergo ring cleavage",
+        "Both products retain a formyl H",
+        "Both alcohols lack a carbinol H",
+        "Each carbinol carbon starts with one H and two C neighbors"
+      ],
+      "answer": 3,
+      "explanation": "كل كحول ثانوي يفقد هيدروجيناً من الكربون وآخر من OH فينشأ كيتون لا يحمل هيدروجيناً فورميلياً. (المحاضرة 5، الشريحة 7)",
+      "figure": "m26 m27"
+    },
+    {
+      "q": "Which acylation product retains all four carbons of the acyl fragment?",
+      "options": [
+        "1-Phenylpentan-1-one",
+        "1-Phenylpropan-1-one",
+        "1-Phenylbutan-1-one",
+        "Butylbenzene"
+      ],
+      "answer": 2,
+      "explanation": "ترتبط الحلقة بكربون الأسيل نفسه فتكون السلسلة PhCOCH₂CH₂CH₃. (المحاضرة 5، الشريحة 7)",
+      "figure": "m28 m29"
+    },
+    {
+      "q": "Diethylcuprate transfers one ethyl group to this acyl chloride. What is the ketone?",
+      "options": [
+        "2-Methylbutan-3-one",
+        "2-Methylpentan-3-one",
+        "Hexan-3-one",
+        "3-Methylpentan-2-one"
+      ],
+      "answer": 1,
+      "explanation": "تنتقل مجموعة إيثيل واحدة لتحل محل الكلور ويبقى تفرع الأيزوبروبيل. (المحاضرة 5، الشريحة 8)",
+      "figure": "m30"
+    },
+    {
+      "q": "All three can converge on benzaldehyde. Which substrate must undergo reduction rather than oxidation?",
+      "options": [
+        "II only",
+        "III only",
+        "I and II",
+        "I only"
+      ],
+      "answer": 1,
+      "explanation": "في كلوريد البنزويل تُخفض حالة أكسدة كربون الأسيل، بينما يتطلب الكحول والتولوين أكسدة. (المحاضرة 5، الشريحة 9)",
+      "figure": "m23 m31 m32"
+    },
+    {
+      "q": "Which organocuprate group supplies the missing fragment of pentan-2-one from this acyl chloride?",
+      "options": [
+        "n-Butyl",
+        "Ethyl",
+        "Isopropyl",
+        "n-Propyl"
+      ],
+      "answer": 3,
+      "explanation": "يوفر الأسيتيل كربونين ويلزم بروبيل مستقيم بثلاثة كربونات لإتمام السلسلة الخماسية. (المحاضرة 5، الشريحة 10)",
+      "figure": "m33"
+    },
+    {
+      "q": "Which disconnection leads to both an arene acylation and an acyl chloride–cuprate route using the same acid chloride?",
+      "options": [
+        "PhCOCH₂CH₂–Me",
+        "Ph–COPr",
+        "PhCOCH₂–Et",
+        "PhCO–Pr"
+      ],
+      "answer": 1,
+      "explanation": "فصل الفينيل عن كربون الأسيل يعطي كلوريد البوتانويل، ويمكن إدخال الفينيل من البنزين أو من كاشف النحاس. (المحاضرة 5، الشريحة 10)",
+      "figure": "m34"
+    },
+    {
+      "q": "An incoming group bonds to the carbonyl carbon while the π electrons move to oxygen. Which reaction family has begun?",
+      "options": [
+        "Nucleophilic addition",
+        "Radical substitution",
+        "Electrophilic aromatic substitution",
+        "α-Halogenation"
+      ],
+      "answer": 0,
+      "explanation": "يتعرض الكربون الموجب جزئياً لهجوم نوكليوفيل وينتقل زوج π إلى الأكسجين. (المحاضرة 5، الشريحة 11)",
+      "figure": "m35"
+    },
+    {
+      "q": "An ideal Tollens test consumes 0.40 mmol of this aldehyde. How much metallic Ag forms?",
+      "options": [
+        "1.60 mmol",
+        "0.40 mmol",
+        "0.80 mmol",
+        "0.20 mmol"
+      ],
+      "answer": 2,
+      "explanation": "تمنح أكسدة كل جزيء ألدهيد إلكترونين، فيُختزل أيونان من الفضة. (المحاضرة 5، الشريحة 12)",
+      "figure": "m36"
+    },
+    {
+      "q": "Which test pattern distinguishes I from II in separate samples?",
+      "options": [
+        "Both give iodoform",
+        "Both give a silver mirror",
+        "I gives iodoform, II gives a silver mirror",
+        "I gives a silver mirror, II gives iodoform"
+      ],
+      "answer": 3,
+      "explanation": "الأول ألدهيد، والثاني كيتون ميثيلي يعطي راسب CHI₃ الأصفر. (المحاضرة 5، الشريحة 12)",
+      "figure": "m16 m17"
+    },
+    {
+      "q": "After haloform cleavage, which fragment contains the original carbonyl carbon?",
+      "options": [
+        "Butanoate",
+        "Acetate",
+        "Iodoform",
+        "Propanoate"
+      ],
+      "answer": 3,
+      "explanation": "ينفصل الميثيل المجاور كـ CHI₃ ويبقى كربون الكربونيل في ملح حمض البروبانويك. (المحاضرة 5، الشريحة 12)",
+      "figure": "m37"
+    },
+    {
+      "q": "Both are ketones. Which structural difference predicts the iodoform test?",
+      "options": [
+        "Only II contains a polarized C=O",
+        "Only II has CH₃ directly bonded to C=O",
+        "Only I contains α-hydrogens",
+        "Only I has a terminal CH₃"
+      ],
+      "answer": 1,
+      "explanation": "وجود ميثيل طرفي بعيد لا يكفي، المطلوب وحدة CH₃CO نفسها. (المحاضرة 5، الشريحة 12)",
+      "figure": "m38 m37"
+    },
+    {
+      "q": "An achiral hydride reagent reduces the ketone. What stereochemical outcome is expected in an achiral medium?",
+      "options": [
+        "Racemic 2-phenylethanol",
+        "Achiral benzyl alcohol",
+        "Racemic 1-phenylethanol",
+        "Only (R)-1-phenylethanol"
+      ],
+      "answer": 2,
+      "explanation": "وجها الكربونيل المستوي متكافئان، وينتج مركز فراغي يحمل H وOH وفينيلاً وميثيلاً. (المحاضرة 5، الشريحة 13)",
+      "figure": "m17"
+    },
+    {
+      "q": "Which relationship survives hydride reduction and protonation?",
+      "options": [
+        "The skeleton becomes straight-chain",
+        "The branch moves to C-3 in a secondary alcohol",
+        "The original C=O becomes CH₃",
+        "The branch remains at C-2 in a primary alcohol"
+      ],
+      "answer": 3,
+      "explanation": "الكربون الطرفي يتحول إلى CH₂OH من دون تغيير الروابط الكربونية. (المحاضرة 5، الشريحة 13)",
+      "figure": "m39"
+    },
+    {
+      "q": "A base-labile protecting group must survive carbonyl-to-methylene conversion. Assuming acid stability, which route is preferred?",
+      "options": [
+        "Clemmensen reduction",
+        "Catalytic hydration",
+        "Wolff–Kishner reduction",
+        "NaBH₄ reduction"
+      ],
+      "answer": 0,
+      "explanation": "اختزال كليمنسن حمضي ويزيل أكسجين الكربونيل، بينما وولف كشنر قاعدي والبوروهيدريد يعطي كحولاً. (المحاضرة 5، الشريحة 14)",
+      "figure": "m34"
+    },
+    {
+      "q": "A related analogue cannot tolerate acid but survives hot base. Which transformation gives the ethyl side chain?",
+      "options": [
+        "Hydroxylamine condensation only",
+        "Hydride then protonation",
+        "Hydrazine followed by strongly basic reduction",
+        "Acidic zinc amalgam reduction"
+      ],
+      "answer": 2,
+      "explanation": "يستبدل وولف كشنر C=O بوحدة CH₂ في وسط قاعدي مناسب للشرط المذكور. (المحاضرة 5، الشريحة 14)",
+      "figure": "m17"
+    },
+    {
+      "q": "Acylation followed by complete carbonyl deoxygenation gives which side chain on benzene?",
+      "options": [
+        "n-Butyl",
+        "sec-Butyl",
+        "Isobutyl",
+        "n-Propyl"
+      ],
+      "answer": 0,
+      "explanation": "يتحول كربون الأسيل نفسه إلى CH₂ ولا يُحذف، فتبقى السلسلة رباعية مستقيمة. (المحاضرة 5، الشريحة 14)",
+      "figure": "m28 m29"
+    },
+    {
+      "q": "Which carbon atom was absent from the parent ketone before this addition?",
+      "options": [
+        "The carbon bearing OH",
+        "Both carbons adjacent to OH",
+        "The carbon opposite OH in the ring",
+        "The nitrile carbon"
+      ],
+      "answer": 3,
+      "explanation": "المجموعة الداخلة تضيف كربوناً واحداً، أما كربون OH فهو كربون الكربونيل السابق. (المحاضرة 5، الشريحة 15)",
+      "figure": "m40"
+    },
+    {
+      "q": "What change in geometry occurs at the ketone carbon during cyanohydrin formation?",
+      "options": [
+        "Trigonal planar to tetrahedral",
+        "Tetrahedral to linear",
+        "Trigonal planar to linear",
+        "Linear to trigonal planar"
+      ],
+      "answer": 0,
+      "explanation": "تحل رابطتان أحاديتان إلى OH وCN محل الرابطة المزدوجة فتتغير هندسة الكربون من sp² إلى sp³. (المحاضرة 5، الشريحة 15)",
+      "figure": "m41"
+    },
+    {
+      "q": "Which structural change converts I to II at the former carbonyl carbon?",
+      "options": [
+        "H is replaced by Me",
+        "OMe is replaced by OH",
+        "OH is replaced by OMe",
+        "Two OH groups are introduced"
+      ],
+      "answer": 2,
+      "explanation": "يحمل نصف الأسيتال OH وOR على الكربون نفسه، وفي الأسيتال ترتبط مجموعتا OR به. (المحاضرة 5، الشريحة 16)",
+      "figure": "m42 m43"
+    },
+    {
+      "q": "Which fragment results from complete acetalization with excess ethanol?",
+      "options": [
+        "PhCH₂CH(OEt)₂",
+        "PhCH(OEt)₂",
+        "PhCH₂COOEt",
+        "PhCH₂CH(OH)OEt"
+      ],
+      "answer": 0,
+      "explanation": "يبقى كربون CH₂ البنزيلي ويتصل كربون الألدهيد بمجموعتي إيثوكسي. (المحاضرة 5، الشريحة 16)",
+      "figure": "m6"
+    },
+    {
+      "q": "A cyclic ketone forms a dimethyl ketal. Which formula fits the product after loss of water?",
+      "options": [
+        "C₇H₁₄O₂",
+        "C₆H₁₂O₂",
+        "C₈H₁₆O₂",
+        "C₈H₁₈O₃"
+      ],
+      "answer": 2,
+      "explanation": "نجمع C₆H₁₀O مع جزيئين من الميثانول ثم نطرح H₂O. (المحاضرة 5، الشريحة 16)",
+      "figure": "m44"
+    },
+    {
+      "q": "Which bond change converts this carbinolamine into a Schiff base?",
+      "options": [
+        "C–C becomes C=C with N lost",
+        "C–N becomes C=N as water leaves",
+        "C–N is cleaved and OH remains",
+        "C–O becomes C=O with retention of N"
+      ],
+      "answer": 1,
+      "explanation": "تجف مجموعة الكربينول أمين فتتكوّن رابطة مزدوجة بين الكربون والنيتروجين. (المحاضرة 5، الشريحة 17)",
+      "figure": "m45"
+    },
+    {
+      "q": "In imine formation with a primary amine, where does the original aldehyde oxygen end up if exchange is excluded?",
+      "options": [
+        "A newly formed alcohol",
+        "An alkoxy substituent",
+        "Imine nitrogen",
+        "Water"
+      ],
+      "answer": 3,
+      "explanation": "ينتقل الأكسجين إلى الماء المطروح في التكاثف، ولا يدخل تركيب الإيمين. (المحاضرة 5، الشريحة 17)",
+      "figure": "m16"
+    },
+    {
+      "q": "Which starting pair gives this C=N derivative?",
+      "options": [
+        "Propanal and methylamine",
+        "Propanal and hydrazine",
+        "Propanone and hydroxylamine",
+        "Propanal and hydroxylamine"
+      ],
+      "answer": 3,
+      "explanation": "تحدد النهاية N–OH الأوكسيم ويحدد الهيدروجين على كربون الإيمين أصل الألدهيد. (المحاضرة 5، الشريحة 18)",
+      "figure": "m46"
+    },
+    {
+      "q": "Which fragment replaces C=O when the ketone condenses with semicarbazide?",
+      "options": [
+        "C=NOH",
+        "C=NNHCONH₂",
+        "C=NH",
+        "C=NNHPh"
+      ],
+      "answer": 1,
+      "explanation": "تشارك مجموعة الأمين الطرفية وتبقى NHCONH₂ متصلة بنيتروجين الرابطة المزدوجة. (المحاضرة 5، الشريحة 18)",
+      "figure": "m44"
+    },
+    {
+      "q": "A derivative has a new C=N bond and an intact N–NHPh linkage. Which reagent supplied both nitrogen atoms?",
+      "options": [
+        "Phenylhydrazine",
+        "Aniline",
+        "Semicarbazide",
+        "Hydroxylamine"
+      ],
+      "answer": 0,
+      "explanation": "وحدة N–NHPh تميّز الفينيل هيدرازون، بينما الأنيلين يعطي إيميناً بنيتروجين واحد. (المحاضرة 5، الشريحة 18)",
+      "figure": "m47"
+    },
+    {
+      "q": "Which substrate is suited to self-Cannizzaro rather than a simple self-aldol reaction?",
+      "options": [
+        "Both equally",
+        "I only",
+        "Neither",
+        "II only"
+      ],
+      "answer": 1,
+      "explanation": "الكربون المجاور للألدهيد الأول رباعي الارتباط بالكربون فلا يحمل H، بينما الثاني يحمل هيدروجين ألفا. (المحاضرة 5، الشريحة 19)",
+      "figure": "m48 m39"
+    },
+    {
+      "q": "A pure sample undergoes self-Cannizzaro. Which products appear before acidic workup?",
+      "options": [
+        "p-Nitrophenol and acetate",
+        "p-Nitrobenzyl alcohol and p-nitrobenzoate",
+        "p-Aminobenzoate and benzene",
+        "p-Nitrobenzaldehyde and methanol"
+      ],
+      "answer": 1,
+      "explanation": "تختزل جزيئة إلى كحول وتتأكسد أخرى إلى كربوكسيلات وتبقى مجموعة النيترو. (المحاضرة 5، الشريحة 19)",
+      "figure": "m49"
+    },
+    {
+      "q": "In a crossed Cannizzaro reaction, which species supplies the hydride and where does its carbon finish?",
+      "options": [
+        "II, in methanol",
+        "I, in benzoate",
+        "II, in formate",
+        "I, in formate"
+      ],
+      "answer": 2,
+      "explanation": "الفورمالدهيد هو الأسهل تأكسداً وينتج الفورمات، بينما يتحول البنزالدهيد إلى كحول بنزيلي. (المحاضرة 5، الشريحة 19)",
+      "figure": "m16 m15"
+    },
+    {
+      "q": "At complete self-disproportionation, how many moles of methanol form from 0.60 mol of this compound?",
+      "options": [
+        "0.15",
+        "1.20",
+        "0.30",
+        "0.60"
+      ],
+      "answer": 2,
+      "explanation": "كل جزيئتين تعطيان جزيئة كحول وجزيئة فورمات، فتكون كمية الكحول نصف البداية. (المحاضرة 5، الشريحة 19)",
+      "figure": "m15"
+    },
+    {
+      "q": "Which pair of disconnections both lead to the displayed tertiary alcohol after Grignard addition and workup?",
+      "options": [
+        "Pentan-3-one + EtMgBr or pentan-2-one + EtMgBr",
+        "Butanal + EtMgBr or hexanal + MeMgBr",
+        "Acetone + n-PrMgBr or pentan-2-one + MeMgBr",
+        "Acetone + n-BuMgBr or hexan-2-one + MeMgBr"
+      ],
+      "answer": 3,
+      "explanation": "يحمل كربون OH مجموعتي ميثيل وبيوتيلاً مستقيماً، لذلك يمكن فصل البيوتيل أو أحد الميثيلين. (المحاضرة 5، الشريحة 21)",
+      "figure": "m50"
+    },
+    {
+      "q": "Which precursor pair independently supplies the phenyl group and both methyl groups of this product?",
+      "options": [
+        "MeMgBr and benzaldehyde",
+        "PhMgBr and acetone",
+        "PhMgBr and ethanal",
+        "EtMgBr and acetophenone"
+      ],
+      "answer": 1,
+      "explanation": "يقدم الكاشف الفينيل وتقدم الأسيتون كربون الكحول ومجموعتي الميثيل. (المحاضرة 5، الشريحة 21)",
+      "figure": "m51"
+    },
+    {
+      "q": "How many constitutionally distinct monobromination products arise at α positions if stereoisomers are ignored?",
+      "options": [
+        "Three",
+        "Four",
+        "One",
+        "Two"
+      ],
+      "answer": 2,
+      "explanation": "طرفا البنتان-3-ون متماثلان، فيؤدي الاستبدال في أي منهما إلى الاتصال نفسه. (المحاضرة 5، الشريحة 22)",
+      "figure": "m38"
+    },
+    {
+      "q": "Before multiple halogenation, how many non-equivalent α-carbon sites can enolize?",
+      "options": [
+        "One",
+        "Three",
+        "Two",
+        "Zero"
+      ],
+      "answer": 2,
+      "explanation": "الكربونيل يجاوره ميثيل من طرف وميثيلين من الطرف الآخر، وهما غير متكافئين. (المحاضرة 5، الشريحة 22)",
+      "figure": "m37"
+    },
+    {
+      "q": "In the first C–C bond-forming step of a self-aldol reaction, which two atoms connect?",
+      "options": [
+        "Two α-carbons",
+        "Two carbonyl carbons",
+        "Donor α-carbon and acceptor carbonyl carbon",
+        "Two carbonyl oxygens"
+      ],
+      "answer": 2,
+      "explanation": "يهاجم كربون الإينولات النوكليوفيلي كربون الكربونيل الإلكتروفيلي في الجزيء الآخر. (المحاضرة 5، الشريحة 23)",
+      "figure": "m36"
+    },
+    {
+      "q": "In the aldol shown, which carbon came from the acceptor carbonyl carbon when numbering from CHO?",
+      "options": [
+        "C-4",
+        "C-1",
+        "C-3",
+        "C-2"
+      ],
+      "answer": 2,
+      "explanation": "يتحول كربون الألدهيد المستقبِل إلى الكربون الحامل للهيدروكسيل في الموضع بيتا. (المحاضرة 5، الشريحة 23)",
+      "figure": "m52"
+    },
+    {
+      "q": "Which product preserves conjugation after dehydration of this aldol?",
+      "options": [
+        "Butanoic acid",
+        "But-3-enal",
+        "But-2-enal",
+        "Butan-2-one"
+      ],
+      "answer": 2,
+      "explanation": "تفقد ذرتا ألفا وبيتا عناصر الماء فتتكون رابطة C2=C3 المترافقة مع الألدهيد. (المحاضرة 5، الشريحة 24)",
+      "figure": "m52"
+    },
+    {
+      "q": "Which single carbonyl compound could supply both halves of the displayed self-aldol adduct?",
+      "options": [
+        "Butan-2-one",
+        "Propanone",
+        "Ethanal",
+        "Propanal"
+      ],
+      "answer": 1,
+      "explanation": "يعطي قطع الرابطة بين ألفا وبيتا وحدتين ثلاثيتي الكربون مشتقتين من الأسيتون. (المحاضرة 5، الشريحة 24)",
+      "figure": "m53"
+    },
+    {
+      "q": "Both compounds lack α-H. Which distinction matters in concentrated base?",
+      "options": [
+        "Only I has the formyl H required for ordinary Cannizzaro",
+        "Both can self-condense by aldol addition",
+        "Only II can donate a formyl hydride",
+        "Both are aldehydes"
+      ],
+      "answer": 0,
+      "explanation": "انعدام هيدروجين ألفا يمنع الألدول الذاتي في الاثنين، لكن البنزالدهيد وحده يحمل هيدروجيناً فورميلياً. (المحاضرة 5، الشريحة 25)",
+      "figure": "m16 m18"
+    },
+    {
+      "q": "Which role can I play in a crossed aldol reaction despite its lack of α-H?",
+      "options": [
+        "Electrophilic carbonyl acceptor",
+        "Base that removes the α-H of II",
+        "Source of an α-carbanion",
+        "Enolate donor"
+      ],
+      "answer": 0,
+      "explanation": "غياب هيدروجين ألفا يمنع تكوين الإينولات من الأول لكنه لا يمنع هجوم إينولات الثاني عليه. (المحاضرة 5، الشريحة 25)",
+      "figure": "m16 m36"
+    },
+    {
+      "q": "Reaction with Ph₃P=CH₂ replaces the ring carbonyl. Which alkene results?",
+      "options": [
+        "Methylenecyclohexane",
+        "1-Methylcyclohexene",
+        "Cyclohexene",
+        "Cycloheptene"
+      ],
+      "answer": 0,
+      "explanation": "ترتبط ذرة CH₂ الجديدة بكربون الكربونيل السابق برابطة مزدوجة خارج الحلقة. (المحاضرة 5، الشريحة 26)",
+      "figure": "m44"
+    },
+    {
+      "q": "Which product follows olefination with Ph₃P=CHCH₃, ignoring E/Z geometry?",
+      "options": [
+        "PhCH₂C(CH₃)=CH₂",
+        "PhC(OH)(CH₃)CH₂CH₃",
+        "PhC(CH₃)=CHCH₃",
+        "PhCH=CHCH₃"
+      ],
+      "answer": 2,
+      "explanation": "يحتفظ كربون الكيتون بالفينيل والميثيل، ويقدم الإيليد الطرف CHCH₃. (المحاضرة 5، الشريحة 26)",
+      "figure": "m17"
+    },
+    {
+      "q": "In a Wittig reaction with an ¹⁸O-labeled aldehyde, which isolated product contains the label if no exchange occurs?",
+      "options": [
+        "Triphenylphosphine oxide",
+        "The starting ylide carbon",
+        "The alkene",
+        "Triphenylphosphine"
+      ],
+      "answer": 0,
+      "explanation": "ينتقل أكسجين الكربونيل إلى الفوسفور ويخرج على هيئة أكسيد ثلاثي فينيل الفوسفين. (المحاضرة 5، الشريحة 27)",
+      "figure": "m16"
+    },
+    {
+      "q": "Which connectivity in the four-membered Wittig intermediate permits formation of C=C and P=O?",
+      "options": [
+        "O–P and a new C–C bond",
+        "Only C–O and no P–O bond",
+        "O–O and P–P bonds",
+        "A ring containing two P atoms"
+      ],
+      "answer": 0,
+      "explanation": "تجمع حلقة الأوكسافوسفيتان الأكسجين والفوسفور والكربونين، ثم تتفكك إلى ألكين وأكسيد الفوسفين. (المحاضرة 5، الشريحة 27)",
+      "figure": "m35"
+    },
+    {
+      "q": "Which alcohol results from adding EtMgBr to methanal, followed by aqueous workup?",
+      "options": [
+        "Propan-1-ol",
+        "Butan-1-ol",
+        "Ethanol",
+        "Propan-2-ol"
+      ],
+      "answer": 0,
+      "explanation": "يضيف الفورمالدهيد كربوناً واحداً إلى الإيثيل ويعطي كحولاً أولياً. (المحاضرة 5، الشريحة 20–21)",
+      "figure": "m15"
+    },
+    {
+      "q": "EtMgBr adds to the aldehyde shown. After aqueous workup, which product and stereochemical description are both correct?",
+      "options": [
+        "Butan-2-ol, achiral",
+        "Pentan-2-ol, racemic",
+        "Pentan-3-ol, achiral",
+        "Pentan-3-ol, racemic"
+      ],
+      "answer": 2,
+      "explanation": "تضيف مجموعة الإيثيل كربونين إلى البروبانال. يرتبط كربون الكحول بمجموعتَي إيثيل متماثلتين، لذلك لا يصبح مركزاً فراغياً. (المحاضرة 5، الشريحة 20–21)",
+      "figure": "m20"
+    },
+    {
+      "q": "This aldehyde reacts with MeMgBr in an achiral medium. Which product distribution is expected after aqueous workup?",
+      "options": [
+        "Only (R)-1-phenylethanol",
+        "Only (S)-1-phenylethanol",
+        "An achiral sample of 2-phenylethanol",
+        "Equal amounts of (R)- and (S)-1-phenylethanol"
+      ],
+      "answer": 3,
+      "explanation": "يمكن الإضافة إلى وجهَي الكربونيل المستوي بالاحتمال نفسه في وسط غير كيرالي. يرتبط الكربون الناتج بأربع مجموعات مختلفة، فيتكون مزيج راسيمي من المتماكبين المرآتيين. (المحاضرة 5، الشريحة 20–21)",
+      "figure": "m16"
+    },
+    {
+      "q": "Which alcohol results from adding MeMgBr to cyclopentanone, followed by aqueous workup?",
+      "options": [
+        "1-Methylcyclopentanol",
+        "2-Methylcyclopentanol",
+        "Cyclopentylmethanol",
+        "Cyclohexanol"
+      ],
+      "answer": 0,
+      "explanation": "يضاف الميثيل إلى نفس ذرة الكربون التي تحمل OH من دون توسيع الحلقة. (المحاضرة 5، الشريحة 20–21)",
+      "figure": "m41"
+    },
+    {
+      "q": "A chemist adds ¹³CH₃MgBr to this ketone and performs an aqueous workup. Where is the ¹³C label in the product?",
+      "options": [
+        "On the carbon bearing OH",
+        "At the terminal carbon of the ethyl group",
+        "On the CH₂ of the ethyl group",
+        "On a methyl directly bonded to the carbon bearing OH"
+      ],
+      "answer": 3,
+      "explanation": "كربون الكربونيل الأصلي هو الذي يحمل OH بعد التحلل المائي. أما الكربون الموسوم فيبقى ضمن مجموعة الميثيل الجديدة المرتبطة به مباشرةً. (المحاضرة 5، الشريحة 20–21)",
+      "figure": "m37"
+    },
+    {
+      "q": "Which alcohol results from adding MeMgBr to benzophenone, followed by aqueous workup?",
+      "options": [
+        "Triphenylmethanol",
+        "2-Phenylethanol",
+        "1,1-Diphenylethanol",
+        "Diphenylmethanol"
+      ],
+      "answer": 2,
+      "explanation": "تظل مجموعتا الفينيل على كربون الكيتون نفسه وتضاف مجموعة ميثيل. (المحاضرة 5، الشريحة 20–21)",
+      "figure": "m18"
+    },
+    {
+      "q": "Two routes start from I and II respectively. Which pair of Grignard reagents gives the same secondary alcohol from both after aqueous workup?",
+      "options": [
+        "MeMgBr for I and PhMgBr for II",
+        "PhMgBr for I and MeMgBr for II",
+        "EtMgBr for I and MeMgBr for II",
+        "PhMgBr for I and EtMgBr for II"
+      ],
+      "answer": 1,
+      "explanation": "إضافة الفينيل إلى الإيثانال أو الميثيل إلى البنزالدهيد تربط كربون الكحول بميثيل وفينيل وهيدروجين في الحالتين. الناتج هو 1-فينيل إيثانول. (المحاضرة 5، الشريحة 20–21)",
+      "figure": "m36 m16"
+    },
+    {
+      "q": "A tertiary alcohol has three identical ethyl groups bonded to the carbinol carbon. Which reagent must be added to the ketone shown, and what is the product after workup?",
+      "options": [
+        "MeMgBr, 3-methylpentan-3-ol",
+        "EtMgBr, 3-ethylpentan-3-ol",
+        "EtMgBr, heptan-4-ol",
+        "n-PrMgBr, 3-ethylhexan-3-ol"
+      ],
+      "answer": 1,
+      "explanation": "يحمل كربون الكربونيل مجموعتَي إيثيل. يجب أن يضيف الكاشف إيثيلاً ثالثاً. أطول سلسلة تشمل الكربون الحامل للهيدروكسيل خماسية ويقع الفرع عند الكربون الثالث. (المحاضرة 5، الشريحة 20–21)",
+      "figure": "m38"
+    }
+  ]
+}

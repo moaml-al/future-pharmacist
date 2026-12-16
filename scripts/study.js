@@ -29,6 +29,13 @@ const synonyms = [
   [/carboxylic/i, 'احماض حوامض كربوكسيلية'],
   [/reactions of acids/i, 'احماض حوامض تحضير تفاعلات'],
   [/amines/i, 'امينات الامينات'],
+  [/aldehydes/i, 'الديهايدات الدهيدات الديهايد كيتونات كيتون'],
+  [/heterocyclic|five-membered|furan|pyridine/i, 'المركبات الحلقية غير المتجانسة حلقات متغايرة هتروسايكلك'],
+  [/nomenclature/i, 'تسمية تسميات الجزء الاول'],
+  [/pyrrole/i, 'بايرول بيرول الجزء الثاني خماسية'],
+  [/furan/i, 'فوران ثيوفين خماسية'],
+  [/pyridine/i, 'بيريدين بايريدين سداسية'],
+  [/clinical cases/i, 'سريري سريرية حالات تطبيقات ادوية'],
   [/bacter/i, 'بكتيريا البكتيريا'],
   [/cell wall/i, 'جدار الخلية'],
   [/growth/i, 'نمو النمو'],
@@ -187,7 +194,7 @@ function fetchQuiz(entry) {
 async function checkShell() {
   if (!('serviceWorker' in navigator)) return false;
   const sw = navigator.serviceWorker;
-  const workerUrl = new URL('./sw.js?v=4', document.baseURI).href;
+  const workerUrl = new URL('./sw.js?v=5', document.baseURI).href;
   const registration = await sw.register(workerUrl, { updateViaCache:'none' })
     .catch(() => sw.getRegistration());
   const worker = registration?.installing || registration?.waiting || registration?.active;
@@ -373,7 +380,7 @@ function renderResults() {
     const rows = s.files.map((f,i) => {
       const number = f.title.match(/^Lec (\d+)/i)?.[1] || '';
       const aliases = synonyms.filter(([pattern]) => pattern.test(f.title)).map(([,text]) => text).join(' ');
-      const order = ['', 'الاولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة'][number] || '';
+      const order = ['', 'الاولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'الثامنة'][number] || '';
       return matches(`${subjectName} ${f.title} ${aliases} ${number ? 'محاضرة ' + number + ' ' + order : ''}`) ? lectureRow(f,i) : '';
     }).join('');
     if (rows) groups.push(`<div class="result-group" data-subject="${esc(s.id)}">
@@ -436,6 +443,7 @@ function prepareBalancedQuestions(pool) {
       options: finalOpts,
       correctIndex: targetIdx,
       exp: qObj.explanation || qObj.exp || '',
+      figure: qObj.figure,
       lecTag: qObj.lecTag
     };
   });
@@ -462,7 +470,9 @@ async function openExam(button, id, index) {
     const quizzes = await Promise.all(files.map(fetchQuiz));
     if (request !== loadId) return;
     drawer.close();
-    const pool = quizzes.flatMap((quiz,i) => quiz.questions.map(q => ({...q, lecTag: files[i].title})));
+    const pool = quizzes.flatMap((quiz,i) => quiz.questions.map((q,j) => ({
+      ...q, lecTag: files[i].title, figure: q.figure || immuneFigures[files[i].file]?.[j]
+    })));
     const title = combined ? 'امتحان شامل — ' + s.name : quizzes[0].title || files[0].title;
     exam = { id, combined, title, pool };
     if (currentView === 'home') history.pushState({ level: 1, id }, '', '#subject');
@@ -561,6 +571,7 @@ function questionCard(q) {
       ${exam.combined ? `<bdi class="source">${esc(q.lecTag)}</bdi>` : ''}
     </div>
     <h3 class="q-text" dir="auto" id="q${q.id}">${esc(q.q)}</h3>
+    ${questionIllustration(q)}
     <div class="opts-grid" role="group" aria-labelledby="q${q.id}" dir="ltr">
       ${q.options.map((option,i) => {
         const mark = !done ? '' : i === q.correctIndex ? 'correct' : i === chosen ? 'wrong' : 'faded';
@@ -651,6 +662,7 @@ window.addEventListener('popstate', e => {
   cancelLoad();
   drawer.close();
   confirmReset.close();
+  figureDialog.close();
   if (e.state?.level === 2 && exam && subject(exam.id)) showExam();
   else if (e.state?.level === 1 && subject(currentSubId || e.state.id)) {
     const id = currentSubId || e.state.id;
@@ -720,6 +732,7 @@ document.addEventListener('click', event => {
       window.scrollTo(0,0);
       break;
     case 'more': drawBatch(); break;
+    case 'figure': reactions.dismiss(); enlargeFigure(button); break;
     case 'answer': answer(button); break;
     case 'top': window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'}); break;
   }

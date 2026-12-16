@@ -1,0 +1,437 @@
+{
+  "title": "Clinical Cases: Organic Chemistry (Lec 5–8)",
+  "questions": [
+    {
+      "q": "A patient with diabetic ketoacidosis has three ketone bodies in the metabolic panel. Which one lacks a ketone functional group despite its clinical classification?",
+      "options": [
+        "I only",
+        "III only",
+        "I and II",
+        "II only"
+      ],
+      "answer": 1,
+      "explanation": "بيتا هيدروكسي بيوتيرات يحمل كحولاً وكربوكسيلات، وتصنيفه ضمن الأجسام الكيتونية استقلابي. الآخران يحويان كيتوناً. (تطبيق سريري على 5، شريحة 12)",
+      "figure": "m35 m187 m188"
+    },
+    {
+      "q": "In a severely ketotic patient, a rise in NADH favors conversion of I into II. Which functional-group change accounts for the shift?",
+      "options": [
+        "Carboxylate to aldehyde",
+        "Ketone to primary alcohol",
+        "Carboxylate to ester",
+        "Ketone to secondary alcohol"
+      ],
+      "answer": 3,
+      "explanation": "يختزل كربونيل الأسيتوأسيتات الكيتوني فيتحول إلى كحول ثانوي وتبقى الكربوكسيلات. (تطبيق سريري على 5، شريحة 13)",
+      "figure": "m187 m188"
+    },
+    {
+      "q": "A patient has fruity breath during ketosis. Which property of I, compared with II, helps it enter exhaled air?",
+      "options": [
+        "It is small, neutral and relatively volatile",
+        "It is a permanently charged carboxylate",
+        "It has more hydrogen-bond donors than II",
+        "It forms an extended ionic lattice in blood"
+      ],
+      "answer": 0,
+      "explanation": "الأسيتون جزيء صغير متعادل متطاير، أما بيتا هيدروكسي بيوتيرات فمشحون في الظروف الفيزيولوجية. (تطبيق سريري على 5، شريحة 4)",
+      "figure": "m35 m188"
+    },
+    {
+      "q": "During severe tissue hypoxia, the metabolite I is converted into II. Which carbon changes oxidation state most directly?",
+      "options": [
+        "All carbons equally",
+        "The carboxylate carbon at C-1",
+        "The keto carbon at C-2",
+        "The methyl carbon at C-3"
+      ],
+      "answer": 2,
+      "explanation": "اختزال البيروفات إلى لاكتات يحول كربون الكيتون الثاني إلى كربون كحول ثانوي. (تطبيق سريري على 5، شريحة 13)",
+      "figure": "m189 m190"
+    },
+    {
+      "q": "A person develops flushing after alcohol exposure because aldehyde dehydrogenase activity is reduced. Which molecule accumulates immediately upstream of the impaired step?",
+      "options": [
+        "III",
+        "I only",
+        "I and III exclusively",
+        "II"
+      ],
+      "answer": 3,
+      "explanation": "يتحول الإيثانول إلى أسيتالدهيد ثم يتأكسد إلى أسيتات. يرفع ضعف الخطوة الثانية تركيز الألدهيد الوسيط. (تطبيق سريري على 5، شريحة 12)",
+      "figure": "m191 m36 m192"
+    },
+    {
+      "q": "Clinical toxicology links visual symptoms after methanol poisoning to accumulation of II. Which change converts I into II?",
+      "options": [
+        "Aldol condensation",
+        "Oxidation of a one-carbon aldehyde",
+        "Reduction of a one-carbon aldehyde",
+        "Decarboxylation of a two-carbon acid"
+      ],
+      "answer": 1,
+      "explanation": "يتأكسد الفورمالدهيد إلى حمض الفورميك الذي يوجد أساساً كفورمات في الدم، مع ثبات عدد الكربونات. (تطبيق سريري على 5، شريحة 12)",
+      "figure": "m15 m193"
+    },
+    {
+      "q": "A patient has elevated HbA1c. Before the stable Amadori product forms, which linkage arises from open-chain glucose and a hemoglobin amino group?",
+      "options": [
+        "A peptide bond from a glucose acid",
+        "A disulfide bridge",
+        "A ketal involving two amino groups",
+        "A reversible Schiff base"
+      ],
+      "answer": 3,
+      "explanation": "يتكاثف ألدهيد الغلوكوز المفتوح مع أمين البروتين ليكوّن إيميناً عكوساً ثم يحدث ترتيب أمادوري. الرسم يبين الاتصال دون التصاوغ. (تطبيق سريري على 5، شريحة 17)",
+      "figure": "m194"
+    },
+    {
+      "q": "In a model of early hemoglobin glycation, which group on the open-chain sugar is attacked by the protein amine?",
+      "options": [
+        "The terminal aldehyde carbonyl",
+        "An internal ketone at C-2",
+        "The terminal primary alcohol carbon",
+        "A secondary alcohol oxygen"
+      ],
+      "answer": 0,
+      "explanation": "يوفر الشكل المفتوح للغلوكوز كربون ألدهيد إلكتروفيلياً تتحد معه المجموعة الأمينية. (تطبيق سريري على 5، شريحة 17)",
+      "figure": "m194"
+    },
+    {
+      "q": "A nutrition laboratory compares the open-chain connectivities of glucose I and fructose II. Which pair describes the initial cyclic products of internal OH addition?",
+      "options": [
+        "Ketal and ester",
+        "Acetal and imine",
+        "Hemiacetal and hemiketal",
+        "Hemiketal and hemiacetal"
+      ],
+      "answer": 2,
+      "explanation": "يُنتج ألدهيد الغلوكوز نصف أسيتال، بينما يعطي كيتون الفركتوز نصف كيتال. أهمل الرسم التشكيل الفراغي. (تطبيق سريري على 5، شريحة 16)",
+      "figure": "m194 m195"
+    },
+    {
+      "q": "An old alkaline reducing-sugar test responds to both glucose and fructose. Why can the ketose also give a positive result?",
+      "options": [
+        "Every ketone oxidizes as readily as an aldehyde",
+        "The test converts all OH groups into methyl ketones",
+        "Base-catalyzed tautomerization can produce aldoses",
+        "Fructose contains a hidden carboxylic acid"
+      ],
+      "answer": 2,
+      "explanation": "يستطيع الكيتوز في الوسط القاعدي التحول عبر وسيط إينيديول إلى ألدوزات مختزلة، لذلك لا يكون الاختبار نوعياً للغلوكوز. (تطبيق سريري على 5، شريحة 12)",
+      "figure": "m194 m195"
+    },
+    {
+      "q": "A patient with vitamin B₆ deficiency has impaired amino acid metabolism. Which group in the illustrated coenzyme forms an aldimine with an amino group?",
+      "options": [
+        "The ring-bound aldehyde",
+        "The pyridine nitrogen",
+        "The phenolic OH",
+        "The phosphate ester"
+      ],
+      "answer": 0,
+      "explanation": "يستعمل فوسفات البيريدوكسال مجموعة الفورميل لبناء قاعدة شيف مع الأمين. (تطبيق سريري على 5، شريحة 17)",
+      "figure": "m196"
+    },
+    {
+      "q": "During isoniazid therapy, a hydrazone can form with pyridoxal phosphate. Which reacting sites best explain this interaction?",
+      "options": [
+        "Amide O of I and methyl C of II",
+        "Two pyridine nitrogens",
+        "Terminal hydrazide N of I and aldehyde C of II",
+        "Ring N of I and phosphate P of II"
+      ],
+      "answer": 2,
+      "explanation": "يتكاثف النيتروجين الطرفي للهيدرازيد مع ألدهيد المرافق بتكوين رابطة C=N وفقد ماء. (تطبيق سريري على 5، شريحة 18)",
+      "figure": "m197 m196"
+    },
+    {
+      "q": "A visual-cycle diagram compares retinal I and retinol II with alkene geometry omitted. What selective change converts I to II?",
+      "options": [
+        "Reduce CHO to CH₂OH and retain the polyene",
+        "Replace CHO with a methyl ketone",
+        "Oxidize CHO to COOH",
+        "Reduce every C=C but leave CHO"
+      ],
+      "answer": 0,
+      "explanation": "يختلف الريتينال عن الريتينول في أكسدة المجموعة الطرفية، ويُبقي التحول الانتقائي الروابط المزدوجة. (تطبيق سريري على 5، شريحة 13)",
+      "figure": "m198 m199"
+    },
+    {
+      "q": "In the visual pigment of a retinal photoreceptor, the terminal carbonyl of retinal binds a lysine side-chain amine. Which covalent linkage is expected?",
+      "options": [
+        "A Schiff base that can be protonated",
+        "An acetal with two alkoxy groups",
+        "An amide made by direct acyl substitution",
+        "A disulfide"
+      ],
+      "answer": 0,
+      "explanation": "اتحاد الألدهيد والأمين الأولي يعطي إيميناً يمكن أن يتبرتن كما في الرودوبسين. لا يعتمد السؤال على هندسة الروابط المزدوجة. (تطبيق سريري على 5، شريحة 17)",
+      "figure": "m198"
+    },
+    {
+      "q": "A pharmacy record lists chloral hydrate II. How does the tetrahedral center differ from a true acetal derived from I?",
+      "options": [
+        "It has two OH groups instead of two OR groups",
+        "It contains a retained C=O bond",
+        "It is a carboxylate",
+        "It carries two nitrogen atoms"
+      ],
+      "answer": 0,
+      "explanation": "ينشأ الهيدرات من إضافة الماء للكربونيل فتظهر مجموعتا هيدروكسيل على الكربون ذاته، بخلاف الأسيتال. (تطبيق سريري على 5، شريحة 16)",
+      "figure": "m200 m201"
+    },
+    {
+      "q": "A patient medication review compares ketoprofen and ibuprofen. Which structure contains a ketone in addition to a carboxylic acid?",
+      "options": [
+        "Neither",
+        "I only",
+        "II only",
+        "Both"
+      ],
+      "answer": 1,
+      "explanation": "يحتوي الكيتوبروفين على كربونيل محصور بين حلقتي فينيل، بينما كربونيل الإيبوبروفين جزء من الحمض فقط. (تطبيق سريري على 5، شريحة 3)",
+      "figure": "m202 m203"
+    },
+    {
+      "q": "A student predicts the same haloform behavior for paracetamol I and acetophenone II just because both contain CH₃CO. Which compound actually has a methyl ketone?",
+      "options": [
+        "I only",
+        "Both",
+        "II only",
+        "Neither"
+      ],
+      "answer": 2,
+      "explanation": "في الباراسيتامول يرتبط كربون الأسيتيل بنيتروجين أميد، أما الثاني فيرتبط بفينيل وميثيل فيحقق تعريف الكيتون الميثيلي. (تطبيق سريري على 5، شريحة 12)",
+      "figure": "m204 m17"
+    },
+    {
+      "q": "A formulation study shows interconversion of the depicted open side-chain form of warfarin with a cyclic hemiketal. Which group accepts the internal oxygen attack?",
+      "options": [
+        "A ring nitrogen",
+        "The terminal methyl group",
+        "The aromatic phenyl ring",
+        "The side-chain ketone"
+      ],
+      "answer": 3,
+      "explanation": "تضيف مجموعة OH الداخلية إلى كربونيل الكيتون الجانبي فتتكون بنية نصف كيتال حلقية. (تطبيق سريري على 5، شريحة 16)",
+      "figure": "m205"
+    },
+    {
+      "q": "A nutrition team compares two amino acids in a patient with poor dietary intake. Which contains a benzene-fused pyrrole system?",
+      "options": [
+        "Neither",
+        "Both",
+        "II only",
+        "I only"
+      ],
+      "answer": 3,
+      "explanation": "يضم التريبتوفان حلقة إندول، أما الهستيدين فيحوي إيميدازول غير مندمج. (تطبيق سريري على 6، الجزء الأول، شريحة 13)",
+      "figure": "m206 m207"
+    },
+    {
+      "q": "A patient has rapid allergy symptoms mediated by II. Which ring survives decarboxylation of its precursor I?",
+      "options": [
+        "Indole",
+        "Pyrimidine",
+        "Imidazole",
+        "Pyrazole"
+      ],
+      "answer": 2,
+      "explanation": "تُزال الكربوكسيل من الهستيدين لتكوين الهستامين من دون تغيير الحلقة ذات النيتروجينين عند 1 و3. (تطبيق سريري على 6، الجزء الأول، شريحة 5)",
+      "figure": "m207 m208"
+    },
+    {
+      "q": "A pharmacology case concerns serotonin. Which nitrogen is more readily protonated in its free base, and why?",
+      "options": [
+        "Both equally, because both have N–H bonds",
+        "Indole N, its pair is localized",
+        "Indole N, it is already tetrahedral",
+        "Side-chain N, its pair is localized"
+      ],
+      "answer": 3,
+      "explanation": "أمين السلسلة الجانبية أيسر بروتنة لأن زوج نيتروجين الإندول يشارك في أروماتية الحلقة الخماسية. (تطبيق سريري على 6، الجزء الثاني، شريحة 6)",
+      "figure": "m209"
+    },
+    {
+      "q": "A metabolic case compares levodopa I and tryptophan II. Which criterion makes only II heterocyclic?",
+      "options": [
+        "A nitrogen is attached to the α-carbon",
+        "A nitrogen lies on a closed ring path",
+        "A carboxyl group is present",
+        "The molecule contains an aromatic ring"
+      ],
+      "answer": 1,
+      "explanation": "ذرات الأكسجين والأمين في ليفودوبا خارج الحلقة، بينما يدخل نيتروجين الإندول في الحلقة الثانية. (تطبيق سريري على 6، الجزء الأول، شريحة 2)",
+      "figure": "m210 m206"
+    },
+    {
+      "q": "A patient receives lidocaine for local anesthesia. Why does the presence of two nitrogens not make its aromatic ring a heterocycle?",
+      "options": [
+        "Both are ring nitrogens but protonated",
+        "Its oxygen is inside the ring instead",
+        "Both nitrogens are outside the ring",
+        "The ring is a saturated amine"
+      ],
+      "answer": 2,
+      "explanation": "تتكون حلقة الليدوكائين من كربونات فقط، ويقع نيتروجينا الأميد والأمين في السلسلة الخارجية. (تطبيق سريري على 6، الجزء الأول، شريحة 2)",
+      "figure": "m211"
+    },
+    {
+      "q": "During a medication review, which ring description correctly identifies the core of metronidazole, excluding the external nitro N?",
+      "options": [
+        "A five-membered 1,2-diazole",
+        "A five-membered 1,3-diazole",
+        "A six-membered 1,3-diazine",
+        "A ring with three nitrogens"
+      ],
+      "answer": 1,
+      "explanation": "حلقة الميترونيدازول إيميدازول بها نيتروجينان يفصل بينهما كربون، ونيتروجين النيترو خارجي. (تطبيق سريري على 6، الجزء الأول، شريحة 5)",
+      "figure": "m212"
+    },
+    {
+      "q": "A urinary drug is drawn with two separate five-membered rings. Which description applies to nitrofurantoin?",
+      "options": [
+        "One aromatic oxygen ring and one nonaromatic N-containing ring",
+        "One benzene and one pyridine",
+        "Two fused aromatic rings",
+        "Two saturated oxygen rings"
+      ],
+      "answer": 0,
+      "explanation": "توجد حلقة فوران عطرية وحلقة هيدانتوين غير عطرية، وتتصلان بجسر ولا تشتركان بحافة. (تطبيق سريري على 6، الجزء الأول، شريحة 3)",
+      "figure": "m213"
+    },
+    {
+      "q": "A patient is prescribed nitrofurantoin. Relative to furan oxygen, how are the nitro and carbon-based substituents positioned?",
+      "options": [
+        "Both are α, occupying 2 and 5",
+        "One is on oxygen and one is β",
+        "Both share C-2",
+        "Both are β, occupying 3 and 4"
+      ],
+      "answer": 0,
+      "explanation": "يحمل كل من الكربونين المجاورين لأكسجين الفوران بديلاً، أحدهما نيترو والآخر السلسلة الواصلة. (تطبيق سريري على 7، شريحة 9)",
+      "figure": "m213"
+    },
+    {
+      "q": "Which connection distinguishes the furosemide side chain from a furoyl amide in a patient drug chart?",
+      "options": [
+        "Furan–CH₂–NH–aryl",
+        "Furan–NH–CO–aryl",
+        "Furan–O–aryl",
+        "Furan–CO–NH–aryl"
+      ],
+      "answer": 0,
+      "explanation": "توجد وحدة ميثيلين بين حلقة الفوران والنيتروجين، لذلك يكون الجزء فورفوريلاً لا فورويلاً. (تطبيق سريري على 7، شريحة 12)",
+      "figure": "m214"
+    },
+    {
+      "q": "A patient after coronary stenting is taking clopidogrel. Which heteroatom belongs to the aromatic five-membered part of its fused system?",
+      "options": [
+        "Nitrogen",
+        "Ester oxygen",
+        "Sulfur",
+        "Chlorine"
+      ],
+      "answer": 2,
+      "explanation": "يدخل الكبريت في حلقة الثيوفين، بينما يقع النيتروجين في الحلقة السداسية المجاورة والكلور بديل خارجي. (تطبيق سريري على 7، شريحة 2)",
+      "figure": "m215"
+    },
+    {
+      "q": "How do these drug structures differ in the relationship of their heterocycle to neighboring rings?",
+      "options": [
+        "Both share an edge with benzene",
+        "II is fused and I has no fused ring",
+        "Both are spiro compounds",
+        "I shares a ring edge, II uses a side-chain linker"
+      ],
+      "answer": 3,
+      "explanation": "يتشارك الثيوفين في الأول بحافة مع حلقة أخرى، أما الفوران في الثاني فيرتبط بالبنزين بسلسلة. (تطبيق سريري على 6، الجزء الأول، شريحة 13)",
+      "figure": "m215 m214"
+    },
+    {
+      "q": "A patient with pellagra is being discussed in a vitamin B₃ seminar. Which structural change relates nicotinic acid I to nicotinamide II?",
+      "options": [
+        "Replace pyridine N with NH₂",
+        "Replace carboxyl OH with NH₂ at the same C-3 substituent",
+        "Fully hydrogenate the ring",
+        "Move COOH from C-3 to C-4"
+      ],
+      "answer": 1,
+      "explanation": "يحافظ الشكلان على بيريدين مستبدل عند 3 ويتحول الحمض إلى أميد بتبديل OH بمجموعة أمين. (تطبيق سريري على 8، شريحة 16)",
+      "figure": "m216 m217"
+    },
+    {
+      "q": "Isoniazid I and nicotinamide II both have pyridine rings. Which pair gives their carbonyl substituent locants?",
+      "options": [
+        "2 and 3",
+        "4 and 3",
+        "3 and 4",
+        "4 and 2"
+      ],
+      "answer": 1,
+      "explanation": "الهيدرازيد في الإيزونيازيد مقابل للنيتروجين عند 4، أما أميد النيكوتيناميد فعند 3. (تطبيق سريري على 8، شريحة 16)",
+      "figure": "m197 m217"
+    },
+    {
+      "q": "A toxicology report describes the first protonation of nicotine in water. Which site is generally favored?",
+      "options": [
+        "A β-carbon of pyridine",
+        "The carbon connecting the two rings",
+        "The saturated N-methyl ring nitrogen",
+        "The pyridine nitrogen"
+      ],
+      "answer": 2,
+      "explanation": "النيتروجين الأليفاتي المشبع أقدر على منح زوجه للبروتون من نيتروجين البيريدين sp². (تطبيق سريري على 8، شريحة 5)",
+      "figure": "m218"
+    },
+    {
+      "q": "Use a one-site model for nicotine with pKa 8.0 for its main conjugate acid. At pH 7.0, what is the approximate charged-to-neutral ratio?",
+      "options": [
+        "1:10",
+        "10:1",
+        "1:1",
+        "100:1"
+      ],
+      "answer": 1,
+      "explanation": "في التقريب أحادي الموقع نسبة المبرتن للمتعادل هي 10 مرفوعة إلى فرق pKa وpH، أي عشرة. (تطبيق سريري على 8، شريحة 4)",
+      "figure": "m218"
+    },
+    {
+      "q": "A pharmacist checks the nifedipine scaffold. Which pair of ring atoms identifies the partially reduced pyridine core relative to an aromatic pyridine?",
+      "options": [
+        "N-1 and C-2",
+        "C-3 and C-5",
+        "N-1 and C-4",
+        "C-2 and C-3"
+      ],
+      "answer": 2,
+      "explanation": "نواة النيفيديبين من نوع 1 و4 ثنائي هيدروبيريدين، وتحمل NH وكربوناً مقابلاً مشبعاً. (تطبيق سريري على 8، شريحة 18)",
+      "figure": "m219"
+    },
+    {
+      "q": "In a stability study, a nifedipine analogue undergoes only aromatization of its dihydropyridine ring. How does its nominal molecular mass change?",
+      "options": [
+        "Increases by 16 Da",
+        "Decreases by 16 Da",
+        "Decreases by 2 Da",
+        "Increases by 2 Da"
+      ],
+      "answer": 2,
+      "explanation": "إذا اقتصر التغير على الأرومة تُفقد ذرتا هيدروجين، أي وحدتا كتلة تقريباً، مع بقاء بقية المجموعات. (تطبيق سريري على 8، شريحة 18)",
+      "figure": "m219"
+    },
+    {
+      "q": "A medicinal chemistry team plans the Hantzsch disconnection of this scaffold. Which aldehyde supplies the C-4 aryl substituent?",
+      "options": [
+        "3-Nitrobenzaldehyde",
+        "2-Nitrobenzaldehyde",
+        "Formaldehyde",
+        "4-Nitrobenzaldehyde"
+      ],
+      "answer": 1,
+      "explanation": "يأتي كربون 4 وبديله من الألدهيد، ومجموعة النيترو مجاورة لموضع اتصال الفينيل أي أورثو. (تطبيق سريري على 8، شريحة 18)",
+      "figure": "m219"
+    }
+  ]
+}

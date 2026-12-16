@@ -1,0 +1,629 @@
+{
+  "title": "Lec 6 (Part 1): Heterocyclic Nomenclature",
+  "questions": [
+    {
+      "q": "Which diazine has the adjacent nitrogens shown?",
+      "options": [
+        "Pyrimidine",
+        "Pyridazine",
+        "Pyrazine",
+        "Pyridine"
+      ],
+      "answer": 1,
+      "explanation": "يتجاور النيتروجينان في الموضعين 1 و2، وهي بنية البيريدازين. (المحاضرة 6، الجزء الأول، الشريحة 4)",
+      "figure": "m54"
+    },
+    {
+      "q": "A nucleobase scaffold has this nitrogen arrangement. Which parent ring is retained?",
+      "options": [
+        "Piperazine",
+        "Pyrimidine",
+        "Pyrazine",
+        "Pyridazine"
+      ],
+      "answer": 1,
+      "explanation": "يفصل بين ذرتي النيتروجين كربون واحد، أي ترتيب 1 و3. (المحاضرة 6، الجزء الأول، الشريحة 4)",
+      "figure": "m55"
+    },
+    {
+      "q": "The two nitrogen atoms lie opposite each other in this aromatic ring. Which name is correct?",
+      "options": [
+        "Pyrazole",
+        "Pyrimidine",
+        "Pyridazine",
+        "Pyrazine"
+      ],
+      "answer": 3,
+      "explanation": "الموضعان 1 و4 في الحلقة السداسية العطرية يحددان البيرازين. (المحاضرة 6، الجزء الأول، الشريحة 4)",
+      "figure": "m56"
+    },
+    {
+      "q": "Which aromatic cation is isoelectronic with benzene in the drawing?",
+      "options": [
+        "Oxirane",
+        "Pyrylium",
+        "Pyran",
+        "Pyridinium"
+      ],
+      "answer": 1,
+      "explanation": "استبدلت وحدة CH بأكسجين موجب ضمن حلقة سداسية مترافقة. (المحاضرة 6، الجزء الأول، الشريحة 4)",
+      "figure": "m57"
+    },
+    {
+      "q": "Which order assigns the benzopyridines I and II?",
+      "options": [
+        "Quinoline then isoquinoline",
+        "Isoquinoline then quinoline",
+        "Indole then isoindole",
+        "Quinoline then quinazoline"
+      ],
+      "answer": 0,
+      "explanation": "في الأول يجاور N ذرة الاندماج، وفي الثاني يفصله عنها كربون. (المحاضرة 6، الجزء الأول، الشريحة 4)",
+      "figure": "m58 m59"
+    },
+    {
+      "q": "What change in nitrogen locants converts the skeleton of I to II?",
+      "options": [
+        "1,2 to 1,3",
+        "1,4 to 1,2",
+        "1,3 to 1,2",
+        "1,3 to 1,4"
+      ],
+      "answer": 2,
+      "explanation": "الإيميدازول حلقة 1 و3، أما البيرازول فيحمل نيتروجينين متجاورين. (المحاضرة 6، الجزء الأول، الشريحة 5)",
+      "figure": "m60 m61"
+    },
+    {
+      "q": "Which trivial name distinguishes the 1,3 arrangement shown from its adjacent-atom isomer?",
+      "options": [
+        "Oxazole",
+        "Isoxazole",
+        "Imidazole",
+        "Thiazole"
+      ],
+      "answer": 0,
+      "explanation": "يفصل كربون بين O وN، أما الإيزوأوكسازول فذرتاه متجاورتان. (المحاضرة 6، الجزء الأول، الشريحة 5)",
+      "figure": "m62"
+    },
+    {
+      "q": "Which pair results when O in I is replaced by S in II without moving N?",
+      "options": [
+        "Isoxazole and isothiazole",
+        "Isoxazole and thiazole",
+        "Oxazole and isothiazole",
+        "Oxazole and thiazole"
+      ],
+      "answer": 0,
+      "explanation": "يبقى الترتيب 1 و2 في الحلقتين، ويتغير اسم الذرة من أوكسا إلى ثيا. (المحاضرة 6، الجزء الأول، الشريحة 5)",
+      "figure": "m63 m64"
+    },
+    {
+      "q": "Which name fits the sulfur heterocycle with one carbon between S and N?",
+      "options": [
+        "Isothiazole",
+        "Thiophene",
+        "Thiadiazole",
+        "Thiazole"
+      ],
+      "answer": 3,
+      "explanation": "توجد ذرة كبريت ونيتروجين واحد في ترتيب 1 و3. (المحاضرة 6، الجزء الأول، الشريحة 5)",
+      "figure": "m65"
+    },
+    {
+      "q": "Which parent system retains the five-membered N–H ring upon removal of the benzene portion?",
+      "options": [
+        "Quinoline",
+        "Benzofuran",
+        "Indole",
+        "Isoquinoline"
+      ],
+      "answer": 2,
+      "explanation": "الإندول بيرول مندمج مع البنزين، لذلك يحوي حلقة خماسية ذات NH. (المحاضرة 6، الجزء الأول، الشريحة 5)",
+      "figure": "m66"
+    },
+    {
+      "q": "Which sequence gives ring size followed by the number of ring oxygens for I, II and III?",
+      "options": [
+        "3–1, 5–1, 6–2",
+        "3–1, 5–2, 6–1",
+        "2–1, 4–1, 4–2",
+        "3–1, 4–1, 6–2"
+      ],
+      "answer": 0,
+      "explanation": "يدخل الأكسجين في عدّ حجم الحلقة ويحتوي الديوكسان على ذرتي أكسجين. (المحاضرة 6، الجزء الأول، الشريحة 6)",
+      "figure": "m67 m68 m69"
+    },
+    {
+      "q": "Which classification separates these oxygen rings?",
+      "options": [
+        "Both saturated",
+        "Both aromatic",
+        "I aromatic, II saturated",
+        "I saturated, II partly unsaturated"
+      ],
+      "answer": 3,
+      "explanation": "في الثانية رابطة مزدوجة واحدة ولا يوجد مسار مترافق مستمر، والأولى مشبعة. (المحاضرة 6، الجزء الأول، الشريحة 6)",
+      "figure": "m68 m70"
+    },
+    {
+      "q": "How are the two representations related when H moves between O and N?",
+      "options": [
+        "Enantiomers",
+        "Prototropic tautomers",
+        "Resonance structures",
+        "Identical conformers"
+      ],
+      "answer": 1,
+      "explanation": "تغيّر مكان نواة الهيدروجين مع انتقال رابطة مزدوجة، بخلاف الرنين الذي يحرك إلكترونات فقط. (المحاضرة 6، الجزء الأول، الشريحة 6)",
+      "figure": "m71 m72"
+    },
+    {
+      "q": "Which pair uses the saturated three-membered suffixes correctly?",
+      "options": [
+        "Oxirane and aziridine",
+        "Oxirene and azirine",
+        "Oxetane and azetidine",
+        "Oxirane and azirine"
+      ],
+      "answer": 0,
+      "explanation": "تختلف نهاية الحلقة الثلاثية المشبعة تبعاً لوجود النيتروجين، فهي irane للأكسجين وiridine للنيتروجين. (المحاضرة 6، الجزء الأول، الشريحة 7)",
+      "figure": "m67 m73"
+    },
+    {
+      "q": "Which systematic name is consistent with the drawn ring and its saturation?",
+      "options": [
+        "Azetidine",
+        "Azete",
+        "Azepane",
+        "Aziridine"
+      ],
+      "answer": 0,
+      "explanation": "أربع ذرات إحداها N وجميع الروابط أحادية، فتكون النهاية etidine. (المحاضرة 6، الجزء الأول، الشريحة 7)",
+      "figure": "m74"
+    },
+    {
+      "q": "What survives replacement of oxygen by sulfur in these two structures?",
+      "options": [
+        "The suffix -etane",
+        "The prefix oxa-",
+        "The suffix -olane",
+        "The prefix aza-"
+      ],
+      "answer": 0,
+      "explanation": "كلاهما رباعي مشبع بلا نيتروجين، فيتبدل الجزء الخاص بالذرة ويبقى المقطع الدال على الحجم. (المحاضرة 6، الجزء الأول، الشريحة 7)",
+      "figure": "m75 m76"
+    },
+    {
+      "q": "Which systematic endings apply to I and II in that order?",
+      "options": [
+        "-olane and -olidine",
+        "-olidine and -olane",
+        "-etane and -etidine",
+        "-ole and -ole"
+      ],
+      "answer": 0,
+      "explanation": "الحلقتان خماسيتان مشبعتان، وتدل النهاية olidine على وجود النيتروجين في الثانية. (المحاضرة 6، الجزء الأول، الشريحة 7)",
+      "figure": "m68 m77"
+    },
+    {
+      "q": "Which names correctly assign the saturated seven-membered rings?",
+      "options": [
+        "Oxepin and azepine",
+        "Oxocane and azocane",
+        "Oxetane and azetidine",
+        "Oxepane and azepane"
+      ],
+      "answer": 3,
+      "explanation": "نعدّ سبع ذرات مع الذرة المتغايرة، والنهاية epane تدل على التشبع. (المحاضرة 6، الجزء الأول، الشريحة 7)",
+      "figure": "m78 m79"
+    },
+    {
+      "q": "A sulfur-containing saturated monocycle is drawn. Which name follows its ring size?",
+      "options": [
+        "Thiolane",
+        "Thiepane",
+        "Thietane",
+        "Thiocane"
+      ],
+      "answer": 3,
+      "explanation": "تضم الحلقة سبع ذرات كربون وكبريتاً واحداً، فتأخذ نهاية الحلقة الثمانية المشبعة. (المحاضرة 6، الجزء الأول، الشريحة 7)",
+      "figure": "m80"
+    },
+    {
+      "q": "Which ring name encodes one nitrogen and the double bond shown?",
+      "options": [
+        "Azetidine",
+        "Aziridine",
+        "Azirine",
+        "Azole"
+      ],
+      "answer": 2,
+      "explanation": "حلقة ثلاثية غير مشبعة بذرّة N، فتستعمل نهاية irine. (المحاضرة 6، الجزء الأول، الشريحة 8)",
+      "figure": "m81"
+    },
+    {
+      "q": "Which numbering is correct when both methyl groups flank the sulfur atom?",
+      "options": [
+        "2,4-Dimethylthiolane",
+        "2,3-Dimethylthietane",
+        "2,4-Dimethylthietane",
+        "1,3-Dimethylthietane"
+      ],
+      "answer": 2,
+      "explanation": "الكبريت رقم 1 ويليه في الاتجاهين الكربونان 2 و4، والحلقة رباعية مشبعة. (المحاضرة 6، الجزء الأول، الشريحة 9)",
+      "figure": "m82"
+    },
+    {
+      "q": "With oxygen fixed at 1, which locants give the lower substituent set?",
+      "options": [
+        "Ethyl 4, methyl 3",
+        "Ethyl 2, methyl 3",
+        "Ethyl 3, methyl 4",
+        "Ethyl 5, methyl 4"
+      ],
+      "answer": 2,
+      "explanation": "أول اختلاف في التسلسل هو 3 بدلاً من 5، فالإيثيل عند 3 والميثيل عند 4. (المحاضرة 6، الجزء الأول، الشريحة 9)",
+      "figure": "m83"
+    },
+    {
+      "q": "Which name combines priority, saturation and ring size correctly?",
+      "options": [
+        "Oxaziridine",
+        "Oxazolidine",
+        "Aziridine",
+        "Oxazole"
+      ],
+      "answer": 0,
+      "explanation": "الأكسجين يسبق النيتروجين في ذكر المقاطع، والحلقة ثلاثية مشبعة. (المحاضرة 6، الجزء الأول، الشريحة 10)",
+      "figure": "m84"
+    },
+    {
+      "q": "Which name fits this unsaturated ring with two identical heteroatoms?",
+      "options": [
+        "1,3-Dithiin",
+        "1,4-Dithiin",
+        "1,2-Dithiin",
+        "1,4-Dithiane"
+      ],
+      "answer": 1,
+      "explanation": "يوجد كبريتان متقابلان ورابطتان مزدوجتان في حلقة سداسية. (المحاضرة 6، الجزء الأول، الشريحة 10)",
+      "figure": "m85"
+    },
+    {
+      "q": "What locant set and suffix describe the three nitrogen atoms shown?",
+      "options": [
+        "1,3,4-Triazole",
+        "1,2,3-Triazolidine",
+        "1,2,4-Triazolidine",
+        "1,2,4-Triazine"
+      ],
+      "answer": 2,
+      "explanation": "يختار الترقيم أقل سلسلة وهي 1 و2 و4 مع نهاية الحلقة الخماسية المشبعة المحتوية على N. (المحاضرة 6، الجزء الأول، الشريحة 10)",
+      "figure": "m86"
+    },
+    {
+      "q": "Which name records the two saturated carbons of this furan derivative?",
+      "options": [
+        "3,4-Dihydrofuran",
+        "2,3-Dihydrofuran",
+        "Tetrahydrofuran",
+        "2,5-Dihydrofuran"
+      ],
+      "answer": 1,
+      "explanation": "بعد الأكسجين نبدأ باتجاه الكربون المشبع فنجد الكربونين المشبعين متجاورين عند 2 و3. (المحاضرة 6، الجزء الأول، الشريحة 11)",
+      "figure": "m87"
+    },
+    {
+      "q": "Which description accounts for one remaining double bond and opposite oxygens?",
+      "options": [
+        "2,3-Dihydro-1,3-dioxine",
+        "1,4-Dioxane",
+        "1,3-Dioxolane",
+        "2,3-Dihydro-1,4-dioxine"
+      ],
+      "answer": 3,
+      "explanation": "يقع الأكسجينان عند 1 و4، وتشبعت إحدى الرابطتين بين 2 و3. (المحاضرة 6، الجزء الأول، الشريحة 11)",
+      "figure": "m88"
+    },
+    {
+      "q": "Which indicated-hydrogen name assigns the lowest possible locant?",
+      "options": [
+        "2H-Oxole",
+        "3H-Oxete",
+        "2H-Oxete",
+        "4H-Oxete"
+      ],
+      "answer": 2,
+      "explanation": "تعطى ذرة الكربون المشبعة المجاورة للأكسجين أصغر رقم ممكن وهو 2 في الحلقة الرباعية. (المحاضرة 6، الجزء الأول، الشريحة 12)",
+      "figure": "m89"
+    },
+    {
+      "q": "Which fusion labels distinguish the two oxygen-containing frameworks?",
+      "options": [
+        "Benzo[b]furan then benzo[c]furan",
+        "Benzo[c]furan then benzo[b]furan",
+        "Benzo[b]pyrrole then benzo[c]furan",
+        "Two conformers of benzo[b]furan"
+      ],
+      "answer": 0,
+      "explanation": "يتصل البنزين بحافة 2 و3 في الأول وبحافة 3 و4 في الثاني، فتختلف صلة الأكسجين بموضع الاندماج. (المحاضرة 6، الجزء الأول، الشريحة 13)",
+      "figure": "m90 m91"
+    },
+    {
+      "q": "Which bicyclic parent is present in this drawing?",
+      "options": [
+        "1-Benzothiophene",
+        "Thiochromane",
+        "Benzothiazole",
+        "Isobenzothiophene"
+      ],
+      "answer": 0,
+      "explanation": "الكبريت مجاور لذرة اندماج في حلقة ثيوفين خماسية مندمجة. (المحاضرة 6، الجزء الأول، الشريحة 14)",
+      "figure": "m92"
+    },
+    {
+      "q": "Which parent and hydrogenation pattern are consistent with the remaining C=N bond?",
+      "options": [
+        "1,2-Dihydroquinoline",
+        "1,2,3,4-Tetrahydroisoquinoline",
+        "Quinoline",
+        "3,4-Dihydroisoquinoline"
+      ],
+      "answer": 3,
+      "explanation": "النيتروجين عند 2 وتبقى رابطة 1 و2 مزدوجة، بينما تشبع الموضعان 3 و4. (المحاضرة 6، الجزء الأول، الشريحة 14)",
+      "figure": "m93"
+    },
+    {
+      "q": "Which substituent inventory fits the numbered quinoline system?",
+      "options": [
+        "3-Bromo-2-ethyl-7-methylquinoline",
+        "2-Bromo-3-ethyl-6-methylquinoline",
+        "3-Bromo-2-ethyl-6-methylquinoline",
+        "3-Bromo-4-ethyl-6-methylquinoline"
+      ],
+      "answer": 2,
+      "explanation": "نبدأ من نيتروجين الكينولين فتقع مجموعة الإيثيل عند 2 والبروم 3 والميثيل 6. (المحاضرة 6، الجزء الأول، الشريحة 15)",
+      "figure": "m94"
+    },
+    {
+      "q": "Which set gives the correct substituent positions on this indole?",
+      "options": [
+        "3-Fluoro, 2-ethyl, 7-chloro",
+        "2-Fluoro, 4-ethyl, 6-chloro",
+        "2-Fluoro, 3-ethyl, 7-chloro",
+        "2-Fluoro, 3-ethyl, 4-chloro"
+      ],
+      "answer": 2,
+      "explanation": "يأتي الفلور مباشرة بعد NH ثم الإيثيل، والكلور عند الطرف البنزيني القريب من N أي 7. (المحاضرة 6، الجزء الأول، الشريحة 15)",
+      "figure": "m95"
+    },
+    {
+      "q": "Both molecules contain one nitrogen. Why is only II classified as a heterocycle?",
+      "options": [
+        "Only its N bears hydrogen",
+        "Only its N has a lone pair",
+        "Only its ring is aromatic",
+        "Only its N is a ring vertex"
+      ],
+      "answer": 3,
+      "explanation": "المعيار موقع النيتروجين داخل مسار الحلقة، أما أمين الأنيلين فخارجها. (المحاضرة 6، الجزء الأول، الشريحة 2)",
+      "figure": "m96 m97"
+    },
+    {
+      "q": "Both contain oxygen. Which replacement converts the ring of I into a heterocycle while preserving its six-membered size?",
+      "options": [
+        "Oxidize the alcohol to a ketone",
+        "Esterify the external OH",
+        "Add a second external OH",
+        "Replace a ring CH₂ by O"
+      ],
+      "answer": 3,
+      "explanation": "استبدال ذرة من هيكل الحلقة يغير نوعها، أما تعديل مجموعة خارجية فلا يغيّر عضوية الحلقة. (المحاضرة 6، الجزء الأول، الشريحة 2)",
+      "figure": "m26 m68"
+    },
+    {
+      "q": "A drug contains this fused group. How many heteroatoms are actually part of its ring skeleton?",
+      "options": [
+        "One",
+        "Zero",
+        "Three",
+        "Two"
+      ],
+      "answer": 0,
+      "explanation": "تدمج البنية حلقتين تتشاركان حافة واحدة وفيهما ذرة نيتروجين حلقية واحدة. (المحاضرة 6، الجزء الأول، الشريحة 2)",
+      "figure": "m66"
+    },
+    {
+      "q": "Which change in classification occurs from I to II and then III?",
+      "options": [
+        "Saturated bicycle → aromatic bicycle → saturated monocycle",
+        "Saturated monocycle → aromatic monocycle → fused aromatic",
+        "Saturated monocycle → fused aromatic → aromatic monocycle",
+        "Aromatic monocycle → saturated monocycle → fused aromatic"
+      ],
+      "answer": 1,
+      "explanation": "تتغير درجة التشبع أولاً ثم يزداد عدد الحلقات بالاندماج مع البنزين. (المحاضرة 6، الجزء الأول، الشريحة 3)",
+      "figure": "m77 m98 m66"
+    },
+    {
+      "q": "Why does the presence of a double bond in I fail to establish aromaticity?",
+      "options": [
+        "A six-membered ring cannot be aromatic",
+        "Aromaticity requires a positive charge",
+        "Several ring atoms interrupt cyclic conjugation",
+        "Any oxygen prevents delocalization"
+      ],
+      "answer": 2,
+      "explanation": "تقطع المراكز المشبعة تراكب مدارات p حول الحلقة، فلا تكفي رابطة منفردة لتحقيق الأروماتية. (المحاضرة 6، الجزء الأول، الشريحة 3)",
+      "figure": "m70 m97"
+    },
+    {
+      "q": "All three diazines have identical formulas. What type of isomerism distinguishes them?",
+      "options": [
+        "Resonance alone",
+        "Constitutional positional isomerism",
+        "Conformational isomerism",
+        "Optical isomerism"
+      ],
+      "answer": 1,
+      "explanation": "تختلف مواضع النيتروجين واتصالاته، فلا يكفي تغيير طريقة رسم الإلكترونات للتحويل بينها. (المحاضرة 6، الجزء الأول، الشريحة 4)",
+      "figure": "m54 m55 m56"
+    },
+    {
+      "q": "What makes both five-membered rings formally six-π-electron systems?",
+      "options": [
+        "Five π bonds plus one σ bond",
+        "Two π bonds plus one available electron pair",
+        "Three localized π bonds in each",
+        "A positive charge on both heteroatoms"
+      ],
+      "answer": 1,
+      "explanation": "يساهم زوج الكربون السالب في الأول وزوج نيتروجين البيرول في الثاني بإلكترونين إضافيين. (المحاضرة 6، الجزء الأول، الشريحة 5)",
+      "figure": "m99 m98"
+    },
+    {
+      "q": "In an isoelectronic comparison, which fragment of I corresponds to the N–H unit in II?",
+      "options": [
+        "A neutral CH₂",
+        "A negatively charged CH",
+        "A carbonyl group",
+        "A positively charged CH"
+      ],
+      "answer": 1,
+      "explanation": "الوحدة CH⁻ تملك زوجاً إلكترونياً يوازي زوج NH في الإندول. (المحاضرة 6، الجزء الأول، الشريحة 5)",
+      "figure": "m100 m66"
+    },
+    {
+      "q": "One charge-separated contributor places the negative charge on the exocyclic oxygen. Where is the compensating positive charge in the pyrylium-like contributor?",
+      "options": [
+        "An added proton",
+        "Exocyclic oxygen",
+        "Ring oxygen",
+        "Every ring carbon equally"
+      ],
+      "answer": 2,
+      "explanation": "عند انتقال الكثافة إلى أكسجين الكربونيل يمكن رسم حلقة شبيهة بالبيرليوم يحمل أكسجينها شحنة موجبة. (المحاضرة 6، الجزء الأول، الشريحة 6)",
+      "figure": "m101"
+    },
+    {
+      "q": "Which part changes when the same unsaturated five-membered skeleton exchanges oxygen for sulfur?",
+      "options": [
+        "The heteroatom prefix",
+        "The degree of saturation",
+        "The number of ring vertices",
+        "The ring-size suffix"
+      ],
+      "answer": 0,
+      "explanation": "الاختلاف هو استبدال المقطع الدال على الأكسجين بمقطع الكبريت مع ثبات الحجم والتشبع. (المحاضرة 6، الجزء الأول، الشريحة 7)",
+      "figure": "m102 m103"
+    },
+    {
+      "q": "A database confuses azepane and azetidine. Which change separates their ring sizes?",
+      "options": [
+        "One extra double bond in II",
+        "One additional N in I",
+        "Three additional CH₂ units in I",
+        "Two additional CH₂ units in I"
+      ],
+      "answer": 2,
+      "explanation": "الأولى سباعية والثانية رباعية وكلتاهما تحوي نيتروجيناً واحداً. (المحاضرة 6، الجزء الأول، الشريحة 7)",
+      "figure": "m79 m74"
+    },
+    {
+      "q": "Why do the identical methyl groups receive different locants in I and II?",
+      "options": [
+        "Methyl always starts ring numbering",
+        "N is position 2 in I only",
+        "The second ring is saturated",
+        "They are α and β to N, respectively"
+      ],
+      "answer": 3,
+      "explanation": "نرقم N بالواحد دائماً في البيرول، فالميثيل مجاور له عند 2 في الأول وأبعد بذرة عند 3 في الثاني. (المحاضرة 6، الجزء الأول، الشريحة 9)",
+      "figure": "m104 m105"
+    },
+    {
+      "q": "Which sequence gives the lecture priority for naming a ring that combines all three heteroatoms represented here?",
+      "options": [
+        "O, N, S",
+        "S, O, N",
+        "N, O, S",
+        "O, S, N"
+      ],
+      "answer": 3,
+      "explanation": "في نظام المقاطع المذكور يسبق الأكسجين الكبريت ثم النيتروجين، بغض النظر عن الترتيب الأبجدي للأسماء الشائعة. (المحاضرة 6، الجزء الأول، الشريحة 10)",
+      "figure": "m62 m65"
+    },
+    {
+      "q": "How many additional H atoms must be added to I to reach II without ring opening?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "تبقى في الأول رابطة مزدوجة واحدة وتحتاج ذرتي هيدروجين للإشباع الكامل. (المحاضرة 6، الجزء الأول، الشريحة 11)",
+      "figure": "m106 m77"
+    },
+    {
+      "q": "Which descriptor belongs to an indicated H rather than an actual substituent at atom 1?",
+      "options": [
+        "1H in the first parent",
+        "The prefix dihydro in both",
+        "The fusion descriptor [b]",
+        "1-Methyl in the second"
+      ],
+      "answer": 0,
+      "explanation": "يرمز 1H إلى مكان الهيدروجين في البنية الأم، أما الميثيل المرتبط بالنيتروجين فهو بديل حقيقي. (المحاضرة 6، الجزء الأول، الشريحة 12)",
+      "figure": "m98 m107"
+    },
+    {
+      "q": "How many distinct ring atoms result from fusing two six-membered rings along an edge?",
+      "options": [
+        "10",
+        "9",
+        "11",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "نطرح ذرتي الحافة المشتركة من مجموع ست وست لنحصل على عشر ذرات مختلفة. (المحاضرة 6، الجزء الأول، الشريحة 13)",
+      "figure": "m58"
+    },
+    {
+      "q": "Why would counting all vertices of benzene and pyrrole separately overestimate the atoms in this bicyclic skeleton?",
+      "options": [
+        "Two nitrogens are lost on fusion",
+        "Two adjacent atoms belong to both rings",
+        "One isolated atom belongs to both rings",
+        "Benzene contributes only three atoms"
+      ],
+      "answer": 1,
+      "explanation": "تشترك الحلقتان بذرتين متجاورتين، فعدد الذرات المختلفة 6 زائد 5 ناقص 2. (المحاضرة 6، الجزء الأول، الشريحة 13)",
+      "figure": "m66"
+    },
+    {
+      "q": "What information does the bracketed b convey in the fused name of this structure?",
+      "options": [
+        "The position of a hydrogen isotope",
+        "The number of ring oxygens",
+        "The saturation state of the benzene ring",
+        "The edge of the parent ring used for fusion"
+      ],
+      "answer": 3,
+      "explanation": "ترمز الحروف إلى حواف الحلقة الأم بالتتابع، وتشير b إلى الحافة بين 2 و3. (المحاضرة 6، الجزء الأول، الشريحة 14)",
+      "figure": "m90"
+    },
+    {
+      "q": "When conventional numbering is used, which pair gives the locant of N in I then II?",
+      "options": [
+        "1 and 2",
+        "2 and 3",
+        "2 and 1",
+        "1 and 1"
+      ],
+      "answer": 0,
+      "explanation": "يبدأ ترقيم الكينولين من N أما في الإيزوكينولين فيسبق النيتروجين كربون عند 1. (المحاضرة 6، الجزء الأول، الشريحة 15)",
+      "figure": "m58 m59"
+    }
+  ]
+}

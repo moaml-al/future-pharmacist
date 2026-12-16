@@ -1,0 +1,797 @@
+{
+  "title": "Lec 6 (Part 2): Five-Membered Rings & Pyrrole",
+  "questions": [
+    {
+      "q": "Which sequence assigns the normal boiling points in °C to I, II and III?",
+      "options": [
+        "32, 126, 84",
+        "126, 84, 32",
+        "126, 32, 84",
+        "84, 32, 126"
+      ],
+      "answer": 2,
+      "explanation": "البيرول أعلى غلياناً لقدرته على الترابط الهيدروجيني، والفوران أدناها ثم الثيوفين. (المحاضرة 6، الجزء الثاني، الشريحة 2)",
+      "figure": "m98 m102 m103"
+    },
+    {
+      "q": "Why does the lighter molecule I boil at a higher temperature than II?",
+      "options": [
+        "I has ionic N–H bonds",
+        "Sulfur is less polarizable than nitrogen",
+        "II is nonaromatic",
+        "Intermolecular hydrogen bonding involving N–H"
+      ],
+      "answer": 3,
+      "explanation": "تزيد تجاذبات مجموعة NH بين جزيئات البيرول من طاقة الفصل رغم صغر كتلته. (المحاضرة 6، الجزء الثاني، الشريحة 2)",
+      "figure": "m98 m103"
+    },
+    {
+      "q": "Which interaction is specifically lost when I becomes II?",
+      "options": [
+        "All dispersion interactions",
+        "Donation of an intermolecular N–H hydrogen bond",
+        "Participation of N in the ring π system",
+        "All molecular dipole interactions"
+      ],
+      "answer": 1,
+      "explanation": "يستبدل الميثيل هيدروجين النيتروجين، فتزول قدرة المنح من NH مع بقاء الأروماتية. (المحاضرة 6، الجزء الثاني، الشريحة 2)",
+      "figure": "m98 m107"
+    },
+    {
+      "q": "Using the lecture aromaticity scale, which order runs from least to most aromatic?",
+      "options": [
+        "I < II < III",
+        "I < III < II",
+        "III < II < I",
+        "II < I < III"
+      ],
+      "answer": 0,
+      "explanation": "الترتيب المعتمد للفوران ثم البيرول ثم الثيوفين، ولا يساوي ترتيب سرعة الاستبدال. (المحاضرة 6، الجزء الثاني، الشريحة 3)",
+      "figure": "m102 m98 m103"
+    },
+    {
+      "q": "Which sequence assigns electronegativities to the three heteroatoms in the drawing?",
+      "options": [
+        "2.56, 3.04, 3.44",
+        "3.04, 3.44, 2.56",
+        "3.44, 2.56, 3.04",
+        "3.44, 3.04, 2.56"
+      ],
+      "answer": 3,
+      "explanation": "الأكسجين أعلى كهرسلبية من النيتروجين ثم الكبريت، فيمسك بزوج الإلكترونات بقوة أكبر. (المحاضرة 6، الجزء الثاني، الشريحة 3)",
+      "figure": "m102 m98 m103"
+    },
+    {
+      "q": "Which feature is shared despite the difference in aromatic stabilization?",
+      "options": [
+        "A cyclic array of six π electrons",
+        "Six ring carbons",
+        "A lone pair from two ring atoms",
+        "A required anionic charge"
+      ],
+      "answer": 0,
+      "explanation": "للفوران أربعة إلكترونات من رابطتين واثنان من الأكسجين، وللبنزين ستة من ثلاث روابط. (المحاضرة 6، الجزء الثاني، الشريحة 3)",
+      "figure": "m102 m29"
+    },
+    {
+      "q": "Which assignment accounts for both oxygen lone pairs without exceeding the aromatic sextet?",
+      "options": [
+        "One perpendicular p pair and one in-plane pair",
+        "Two perpendicular pairs contributing four electrons",
+        "No oxygen contribution to the π system",
+        "Both pairs contribute only to σ bonds"
+      ],
+      "answer": 0,
+      "explanation": "يدخل الزوج الموجود في المدار p في الترافق ويبقى الزوج الواقع في مستوى الحلقة خارجه. (المحاضرة 6، الجزء الثاني، الشريحة 4)",
+      "figure": "m102"
+    },
+    {
+      "q": "If ring nitrogen became tetrahedral on N-protonation, which electronic feature would be lost?",
+      "options": [
+        "Continuous overlap of five p orbitals",
+        "The ability of carbon to form π bonds anywhere",
+        "The four C–C σ bonds of a carbocycle",
+        "All carbon–nitrogen σ bonds"
+      ],
+      "answer": 0,
+      "explanation": "يفقد النيتروجين رباعي التناسق مداره المتاح للترافق وينقطع المسار الحلقي للأروماتية. (المحاضرة 6، الجزء الثاني، الشريحة 4)",
+      "figure": "m98"
+    },
+    {
+      "q": "How many electrons does sulfur supply to the aromatic π system, and how many come from carbon?",
+      "options": [
+        "4 and 4",
+        "2 and 6",
+        "1 and 5",
+        "2 and 4"
+      ],
+      "answer": 3,
+      "explanation": "تساهم ذرات الكربون الأربع بإلكترون لكل منها ويشارك الكبريت بزوج واحد. (المحاضرة 6، الجزء الثاني، الشريحة 4)",
+      "figure": "m103"
+    },
+    {
+      "q": "In a charge-separated contributor produced by donation from N, which charge distribution is possible?",
+      "options": [
+        "N⁺ with every carbon positive",
+        "N⁺ with a negatively charged ring carbon",
+        "N⁻ with two positive carbons",
+        "Negative charges on N and C with no countercharge"
+      ],
+      "answer": 1,
+      "explanation": "عندما يكون النيتروجين رابطة π تتحرك الإلكترونات نحو كربون فيحمل N شحنة موجبة والكربون سالبة مع بقاء التعادل. (المحاضرة 6، الجزء الثاني، الشريحة 5)",
+      "figure": "m98"
+    },
+    {
+      "q": "What behavior follows from contributors that place excess electron density at ring carbons of both systems?",
+      "options": [
+        "Loss of aromaticity in the ground state",
+        "Compulsory reaction only at the heteroatom",
+        "Carbon attack on electrophiles",
+        "Preferential capture of hydride by ring carbon"
+      ],
+      "answer": 2,
+      "explanation": "تعمل الحلقة الغنية بالإلكترونات نوكليوفيلاً وتهاجم الإلكتروفيل عبر الكربون. (المحاضرة 6، الجزء الثاني، الشريحة 5)",
+      "figure": "m102 m103"
+    },
+    {
+      "q": "Which modification makes the lone pair more available for binding a proton?",
+      "options": [
+        "Removing the lone pair from II",
+        "Protonating the nitrogen of II first",
+        "Hydrogenating the two C=C bonds of I",
+        "Introducing more aromatic conjugation into I"
+      ],
+      "answer": 2,
+      "explanation": "الإشباع يعطي بيروليديناً لا يحتاج إلى الزوج الحر للحفاظ على الأروماتية فتزداد القاعدية. (المحاضرة 6، الجزء الثاني، الشريحة 6)",
+      "figure": "m98 m77"
+    },
+    {
+      "q": "What structural measurement best challenges a model with fully localized single and double bonds?",
+      "options": [
+        "All five bonds have the length of isolated C=C",
+        "Ring bond lengths intermediate between formal single and double values",
+        "The nitrogen has four permanent σ bonds",
+        "Every carbon is tetrahedral"
+      ],
+      "answer": 1,
+      "explanation": "يعطي عدم تمركز الإلكترونات رتب روابط جزئية، من دون اشتراط تساوي جميع الأطوال. (المحاضرة 6، الجزء الثاني، الشريحة 6)",
+      "figure": "m98"
+    },
+    {
+      "q": "What best explains the reversed polarity emphasized for this pair?",
+      "options": [
+        "Formation of a permanent pyrrolidinium salt in II",
+        "The loss of all N–C bonds in I",
+        "Sulfur substitution in I",
+        "Donation of the N pair into the aromatic ring in I"
+      ],
+      "answer": 3,
+      "explanation": "ينقل الرنين الكثافة من N إلى كربونات البيرول، أما الأمين المشبع فتغلب فيه قطبية الروابط نحو N. (المحاضرة 6، الجزء الثاني، الشريحة 6)",
+      "figure": "m98 m77"
+    },
+    {
+      "q": "The quoted pKa of about 17.5 describes which equilibrium?",
+      "options": [
+        "Loss of H⁺ from pyridinium",
+        "Cleavage of the C2–C3 bond",
+        "Protonation of the aromatic π system",
+        "Removal of the neutral ring N–H proton"
+      ],
+      "answer": 3,
+      "explanation": "تخص القيمة حموضة رابطة NH في البيرول المتعادل، وليست قيمة حمضه المرافق. (المحاضرة 6، الجزء الثاني، الشريحة 7)",
+      "figure": "m98"
+    },
+    {
+      "q": "Use pKa 17.5 for the ring N–H and 25 for the conjugate acid of a base on the same scale. What is the approximate equilibrium constant for deprotonation of the ring by that base?",
+      "options": [
+        "3.16 × 10⁷",
+        "3.16 × 10⁻¹⁸",
+        "3.16 × 10⁻⁸",
+        "3.16 × 10⁴²"
+      ],
+      "answer": 0,
+      "explanation": "نطرح 17.5 من 25، فيكون لوغاريتم ثابت الاتزان نحو 7.5 لصالح نزع البروتون. (المحاضرة 6، الجزء الثاني، الشريحة 7)",
+      "figure": "m98"
+    },
+    {
+      "q": "Why does N-deprotonation preserve the aromatic sextet?",
+      "options": [
+        "Both double bonds disappear",
+        "The original p pair remains and the additional pair lies in plane",
+        "All four N electrons enter the π system",
+        "The ring becomes a saturated amine"
+      ],
+      "answer": 1,
+      "explanation": "يتحول زوج رابطة NH إلى زوج في مستوى الحلقة مع بقاء الزوج المشارك في النظام π. (المحاضرة 6، الجزء الثاني، الشريحة 7)",
+      "figure": "m98 m108"
+    },
+    {
+      "q": "What hydrocarbon accompanies N-metallation by ethylmagnesium bromide?",
+      "options": [
+        "Propane",
+        "Ethene",
+        "Methane",
+        "Ethane"
+      ],
+      "answer": 3,
+      "explanation": "تلتقط مجموعة الإيثيل بروتون NH لتعطي الإيثان، ولذلك يستهلك الكاشف في تفاعل حمض وقاعدة. (المحاضرة 6، الجزء الثاني، الشريحة 7)",
+      "figure": "m98"
+    },
+    {
+      "q": "An attempted substitution in strongly acidic solution gives oligomers. Which event initiates the lecture pathway?",
+      "options": [
+        "Loss of nitrogen as ammonia",
+        "Complete hydrogenation followed by hydrolysis",
+        "Ring protonation followed by attack by a second pyrrole",
+        "Simple deprotonation at N by acid"
+      ],
+      "answer": 2,
+      "explanation": "تنشأ وحدة موجبة بالبروتنة يستطيع جزيء بيرول آخر مهاجمتها ويتكرر الارتباط. (المحاضرة 6، الجزء الثاني، الشريحة 8)",
+      "figure": "m98"
+    },
+    {
+      "q": "Which aspect distinguishes acid-induced trimer formation from clean electrophilic substitution?",
+      "options": [
+        "The ring reacts only as a base at N",
+        "Intermolecular C–C addition continues before simple rearomatization can dominate",
+        "Three ring nitrogens are replaced by oxygen",
+        "The product is a single substituted monomer"
+      ],
+      "answer": 1,
+      "explanation": "يهاجم البيرول غير المبرتن وحدة مبرتنة فتنشأ روابط بين الحلقات بدلاً من الاكتفاء باستعادة الأروماتية. (المحاضرة 6، الجزء الثاني، الشريحة 8)",
+      "figure": "m98"
+    },
+    {
+      "q": "Which pair is classified as giving ionic pyrrolides in the lecture scheme?",
+      "options": [
+        "Acetyl chloride and benzoyl chloride",
+        "MeI and EtI",
+        "NaNH₂ and KNH₂",
+        "EtMgBr and RLi"
+      ],
+      "answer": 2,
+      "explanation": "تمثل أملاح الصوديوم والبوتاسيوم بصيغة أيونية في المخطط بخلاف مشتقات المغنيسيوم والليثيوم المرسومة. (المحاضرة 6، الجزء الثاني، الشريحة 9)",
+      "figure": "m98 m108"
+    },
+    {
+      "q": "In the metallation scheme, which product contains an N–MgBr unit rather than N–Et?",
+      "options": [
+        "The product of sodium amide with pyrrole",
+        "The product of methylation of pyrrolide",
+        "The product of acetylation at C-2",
+        "The product of EtMgBr with N–H pyrrole"
+      ],
+      "answer": 3,
+      "explanation": "تستهلك مجموعة الإيثيل بروتون NH ويرتبط جزء MgBr بالنيتروجين. (المحاضرة 6، الجزء الثاني، الشريحة 9)",
+      "figure": "m98"
+    },
+    {
+      "q": "Which bond is newly formed in conversion of I into II with methyl iodide?",
+      "options": [
+        "C3–CH₃",
+        "N–CH₃",
+        "N–I",
+        "C2–CH₃"
+      ],
+      "answer": 1,
+      "explanation": "يهاجم نيتروجين أنيون البيرول كربون الميثيل ويغادر اليوديد. (المحاضرة 6، الجزء الثاني، الشريحة 10)",
+      "figure": "m108 m107"
+    },
+    {
+      "q": "Which observation distinguishes I from II without changing their molecular formulas?",
+      "options": [
+        "Only I is aromatic",
+        "Only II contains five carbons",
+        "Only II retains N–H",
+        "Only I has a methyl group"
+      ],
+      "answer": 2,
+      "explanation": "في الأول يرتبط الميثيل بالنيتروجين، وفي الثاني يرتبط بكربون الحلقة ويبقى NH. (المحاضرة 6، الجزء الثاني، الشريحة 10)",
+      "figure": "m107 m104"
+    },
+    {
+      "q": "Which assignment distinguishes these positional isomers after acylation?",
+      "options": [
+        "I is C-acetylated and II is N-acetylated",
+        "I is N-acetylated and II is C-acetylated",
+        "Both are N-acetylated",
+        "Both are C-acetylated"
+      ],
+      "answer": 1,
+      "explanation": "الرابطة إلى كربون الأسيل تنطلق من N في الأول ومن الكربون المجاور له في الثاني. (المحاضرة 6، الجزء الثاني، الشريحة 10)",
+      "figure": "m109 m110"
+    },
+    {
+      "q": "Two routes to the product are reported at 95% and 98%. For 2.00 mol of starting material, how much more product does the second yield?",
+      "options": [
+        "0.030 mol",
+        "0.060 mol",
+        "0.006 mol",
+        "0.60 mol"
+      ],
+      "answer": 1,
+      "explanation": "فرق المردود ثلاث نقاط مئوية، أي 2 مضروبة في 0.03. (المحاضرة 6، الجزء الثاني، الشريحة 10)",
+      "figure": "m107"
+    },
+    {
+      "q": "After initial C–E bond formation in electrophilic substitution, which event restores aromaticity?",
+      "options": [
+        "Protonation of every carbon",
+        "Loss of the electrophile as E⁻",
+        "Loss of H⁺ from the attacked carbon",
+        "Hydride addition to nitrogen"
+      ],
+      "answer": 2,
+      "explanation": "يزيل فقد البروتون من موقع الهجوم التشبع المؤقت ويستعيد النظام π. (المحاضرة 6، الجزء الثاني، الشريحة 11)",
+      "figure": "m98"
+    },
+    {
+      "q": "Why are conventional strongly acidic nitrating mixtures modified for this ring?",
+      "options": [
+        "To limit protonation and polymerization",
+        "To force permanent saturation",
+        "To make the ring more electron deficient",
+        "To oxidize nitrogen before every substitution"
+      ],
+      "answer": 0,
+      "explanation": "الأحماض القوية تفتح مسار تجمع البيرول، لذا تستخدم بدائل ألطف تسمح بالاستبدال. (المحاضرة 6، الجزء الثاني، الشريحة 11)",
+      "figure": "m98"
+    },
+    {
+      "q": "Why can I undergo halogenation without the Lewis acid usually needed for II?",
+      "options": [
+        "I contains a permanent bromide ion",
+        "I has higher ring electron density",
+        "II is a stronger ring nucleophile than I",
+        "I lacks a π system"
+      ],
+      "answer": 1,
+      "explanation": "يدعم زوج نيتروجين البيرول الكثافة على الكربون فيسهل هجوم الحلقة على الهالوجين. (المحاضرة 6، الجزء الثاني، الشريحة 11)",
+      "figure": "m98 m29"
+    },
+    {
+      "q": "Which order predicts increasing reactivity toward electrophilic ring substitution?",
+      "options": [
+        "I < II < III",
+        "II < I < III",
+        "I < III < II",
+        "III < II < I"
+      ],
+      "answer": 0,
+      "explanation": "يسحب نيتروجين البيريدين الكثافة من الحلقة ويمنحها نيتروجين البيرول، ويتوسطهما البنزين. (المحاضرة 6، الجزء الثاني، الشريحة 12)",
+      "figure": "m111 m29 m98"
+    },
+    {
+      "q": "How can a positively charged nitrogen stabilize a σ-complex contributor?",
+      "options": [
+        "It has an empty valence shell",
+        "It carries two additional lone pairs",
+        "It forms a fifth covalent bond",
+        "It has four shared electron pairs and a complete octet"
+      ],
+      "answer": 3,
+      "explanation": "يبقى للنيتروجين الموجب ثمانية إلكترونات حوله في صيغة الرنين ذات الروابط الأربع. (المحاضرة 6، الجزء الثاني، الشريحة 12)",
+      "figure": "m98"
+    },
+    {
+      "q": "Which limitation applies to the conventional arenium ion from I but is relieved in one contributor from II?",
+      "options": [
+        "A nitrogen atom cannot share electrons",
+        "The electrophile cannot form a σ bond",
+        "A positively charged carbon lacks an octet",
+        "The positive charge can never move"
+      ],
+      "answer": 2,
+      "explanation": "يبقى العجز الإلكتروني على كربون سداسي الإلكترونات في البنزين، بينما يتوفر في البيرول مساهم يحقق الثمانية. (المحاضرة 6، الجزء الثاني، الشريحة 13)",
+      "figure": "m29 m98"
+    },
+    {
+      "q": "With both α positions available, what best predicts C-2 rather than C-3 attack?",
+      "options": [
+        "More stabilization of the C-2 σ complex",
+        "Only C-2 initially has an sp³ orbital",
+        "C-3 has no hydrogen",
+        "A stronger N–H bond is broken at C-2"
+      ],
+      "answer": 0,
+      "explanation": "يتوزع العجز الإلكتروني على عدد أكبر من المواقع في معقد الهجوم عند 2. (المحاضرة 6، الجزء الثاني، الشريحة 14)",
+      "figure": "m98"
+    },
+    {
+      "q": "How many principal σ-complex contributors are depicted for C-2 and C-3 attack, respectively?",
+      "options": [
+        "4 and 1",
+        "3 and 2",
+        "2 and 3",
+        "3 and 3"
+      ],
+      "answer": 1,
+      "explanation": "يعرض مخطط المحاضرة ثلاث صيغ لهجوم ألفا وصيغتين لهجوم بيتا. (المحاضرة 6، الجزء الثاني، الشريحة 15)",
+      "figure": "m98"
+    },
+    {
+      "q": "Which regiochemical assignment is correct for the two substitution products?",
+      "options": [
+        "I is β and II is α",
+        "Both are N-substituted",
+        "I is α and II is β",
+        "Both are α"
+      ],
+      "answer": 2,
+      "explanation": "البروم في الأول على الكربون المجاور للنيتروجين وفي الثاني على الكربون التالي. (المحاضرة 6، الجزء الثاني، الشريحة 15)",
+      "figure": "m112 m113"
+    },
+    {
+      "q": "A nitration gives the lecture 80:20 distribution. If 15 mmol of II is isolated with equal recovery, how much I is expected?",
+      "options": [
+        "75 mmol",
+        "12 mmol",
+        "60 mmol",
+        "3.75 mmol"
+      ],
+      "answer": 2,
+      "explanation": "المتماكب عند 2 هو الغالب بنسبة أربعة إلى واحد، فكمية الأول أربعة أمثال الثاني. (المحاضرة 6، الجزء الثاني، الشريحة 16)",
+      "figure": "m114 m115"
+    },
+    {
+      "q": "Which change most directly favors the single substitution shown over extensive halogenation?",
+      "options": [
+        "Excess iodine in iodide",
+        "Excess elemental bromine",
+        "Strongly acidic nitration",
+        "Controlled NBS bromination"
+      ],
+      "answer": 3,
+      "explanation": "يوضح المخطط إدخال بروم واحد بكاشف NBS، بينما قد تتعدد الاستبدالات مع الهالوجين الحر. (المحاضرة 6، الجزء الثاني، الشريحة 16)",
+      "figure": "m98 m112"
+    },
+    {
+      "q": "Which named reaction exploits condensation of these two components to give a colored conjugated product?",
+      "options": [
+        "Cannizzaro reaction",
+        "Knorr synthesis",
+        "Wittig reaction",
+        "Ehrlich reaction"
+      ],
+      "answer": 3,
+      "explanation": "يتكاثف بارا ثنائي ميثيل أمينو بنزالدهيد مع حلقة البيرول الغنية بالإلكترونات في اختبار إرليخ. (المحاضرة 6، الجزء الثاني، الشريحة 16)",
+      "figure": "m116 m98"
+    },
+    {
+      "q": "Which pair supplies a nitrating system and a sulfonating system that avoid ordinary strongly acidic mixtures?",
+      "options": [
+        "HNO₃ with Ac₂O and SO₃ with pyridine",
+        "Ac₂O alone and methyl iodide",
+        "NaNO₂ alone and Na₂SO₄",
+        "NBS and sulfur powder"
+      ],
+      "answer": 0,
+      "explanation": "يولّد الأول كاشف نترتة ألطف ويوفر الثاني معقداً للسلفنة يناسب حساسية البيرول. (المحاضرة 6، الجزء الثاني، الشريحة 16)",
+      "figure": "m98"
+    },
+    {
+      "q": "Which electrophile supplies both nitrogens in the bridge between the two rings?",
+      "options": [
+        "Nitronium ion",
+        "Benzenediazonium ion",
+        "Anilinium ion",
+        "Acetyl cation"
+      ],
+      "answer": 1,
+      "explanation": "يوفر ملح الديازونيوم الجزء Ar–N₂ الذي يتحول إلى جسر آزو بين الحلقتين. (المحاضرة 6، الجزء الثاني، الشريحة 16)",
+      "figure": "m117"
+    },
+    {
+      "q": "In the directing model given for this substituted pyrrole, which position best avoids the withdrawing effect of the substituent?",
+      "options": [
+        "C-5",
+        "C-3",
+        "N-1",
+        "C-4"
+      ],
+      "answer": 3,
+      "explanation": "توجه المجموعة الساحبة عند 2 إلى الموقع الشبيه بميتا وهو 4 بحسب المخطط. (المحاضرة 6، الجزء الثاني، الشريحة 17)",
+      "figure": "m114"
+    },
+    {
+      "q": "Which pair of sites is emphasized for a second substitution under the donor model shown in the lecture?",
+      "options": [
+        "C-3 and C-5",
+        "C-2 and C-4",
+        "C-3 and C-4",
+        "N-1 and C-4"
+      ],
+      "answer": 0,
+      "explanation": "المجموعة المانحة عند 2 تنشط الموقعين الشبيهين بأورثو وبارا، وهما 3 و5. (المحاضرة 6، الجزء الثاني، الشريحة 17)",
+      "figure": "m104"
+    },
+    {
+      "q": "Which modification is expected to accelerate a second electrophilic substitution relative to the parent?",
+      "options": [
+        "The methyl group of II",
+        "Neither changes ring electron density",
+        "Both equally activate the ring",
+        "The cyano group of I"
+      ],
+      "answer": 0,
+      "explanation": "يزيد الميثيل الكثافة الإلكترونية بينما يسحبها السيانو فيضعف نشاط الحلقة. (المحاضرة 6، الجزء الثاني، الشريحة 17)",
+      "figure": "m118 m104"
+    },
+    {
+      "q": "For the two C-3 substituents shown, which ordered pair gives the predicted incoming positions in the lecture model?",
+      "options": [
+        "C-2 then C-5",
+        "C-5 then C-2",
+        "C-4 then C-4",
+        "N-1 then C-5"
+      ],
+      "answer": 1,
+      "explanation": "السيانو ساحب فيوجه إلى 5، والميثيل مانح فيوجه إلى 2. (المحاضرة 6، الجزء الثاني، الشريحة 18)",
+      "figure": "m119 m105"
+    },
+    {
+      "q": "If the group shown at C-3 is treated as a resonance donor, which neighboring α position is favored?",
+      "options": [
+        "N-1",
+        "C-2",
+        "C-5",
+        "C-4"
+      ],
+      "answer": 1,
+      "explanation": "يوجّه الميثوكسي المانح إلى الموقع المجاور الذي يجمع تنشيطه مع أفضلية ألفا. (المحاضرة 6، الجزء الثاني، الشريحة 18)",
+      "figure": "m120"
+    },
+    {
+      "q": "The bulky N substituent shown changes the usual regioselectivity. Where does the lecture place bromine after NBS reaction?",
+      "options": [
+        "C-2",
+        "On N after loss of the sulfonyl group",
+        "C-3",
+        "On the sulfonyl oxygen"
+      ],
+      "answer": 2,
+      "explanation": "تعيق مجموعة السلفونيل الكبيرة مواقع ألفا وتسحب الإلكترونات، ويوضح المثال الاستبدال عند بيتا. (المحاضرة 6، الجزء الثاني، الشريحة 19)",
+      "figure": "m121"
+    },
+    {
+      "q": "What distinguishes the N substituent of I from that of II in predicting ring reactivity?",
+      "options": [
+        "Only I has an N–H bond",
+        "I has a bulky electron-withdrawing sulfonyl group",
+        "II contains a strongly withdrawing carbonyl",
+        "I has lost both ring double bonds"
+      ],
+      "answer": 1,
+      "explanation": "ترتبط SO₂Ph مباشرة بالنيتروجين في الأول ولا يعادل تأثيرها تأثير الميثيل الصغير. (المحاضرة 6، الجزء الثاني، الشريحة 19)",
+      "figure": "m121 m107"
+    },
+    {
+      "q": "Which substrate places four consecutive carbons correctly for Paal–Knorr pyrrole construction?",
+      "options": [
+        "III",
+        "II",
+        "I",
+        "I and III"
+      ],
+      "answer": 1,
+      "explanation": "يلزم كربونيلان في 1 و4 لتقديم أربع ذرات كربون وتكملها ذرة النيتروجين. (المحاضرة 6، الجزء الثاني، الشريحة 20)",
+      "figure": "m122 m123 m124"
+    },
+    {
+      "q": "Cyclization with ammonia gives a pyrrole. Where do the two terminal methyl groups appear?",
+      "options": [
+        "C-2 and C-4",
+        "C-2 and C-5",
+        "N-1 and C-3",
+        "C-3 and C-4"
+      ],
+      "answer": 1,
+      "explanation": "يصبح كربونا الكربونيل مجاورين للنيتروجين وتبقى مجموعتا الميثيل متصلتين بهما. (المحاضرة 6، الجزء الثاني، الشريحة 20)",
+      "figure": "m123"
+    },
+    {
+      "q": "Which product is predicted when the primary arylamine supplies nitrogen in this condensation?",
+      "options": [
+        "2-Phenyl-3,4-dimethylpyrrole",
+        "N-Phenyl-2,5-dimethylpyrrole",
+        "N-Benzyl-2,5-dimethylpyrrole",
+        "2,5-Diphenylpyrrole"
+      ],
+      "answer": 1,
+      "explanation": "يبقى الفينيل مرتبطاً بالنيتروجين وتأتي مجموعتا الميثيل من طرفي ثنائي الكيتون. (المحاضرة 6، الجزء الثاني، الشريحة 20)",
+      "figure": "m123 m96"
+    },
+    {
+      "q": "Which nitrogen source accounts for the N substituent in this Paal–Knorr product?",
+      "options": [
+        "Ammonia",
+        "Aniline",
+        "Methylamine",
+        "Ethylamine"
+      ],
+      "answer": 2,
+      "explanation": "تنتقل مجموعة R في الأمين الأولي إلى نيتروجين الحلقة، وهنا R ميثيل. (المحاضرة 6، الجزء الثاني، الشريحة 20)",
+      "figure": "m125"
+    },
+    {
+      "q": "If 12 mmol undergoes complete Paal–Knorr condensation with excess primary amine, how much water is lost?",
+      "options": [
+        "24 mmol",
+        "6 mmol",
+        "36 mmol",
+        "12 mmol"
+      ],
+      "answer": 0,
+      "explanation": "يخرج جزيئان من الماء لكل حلقة بيرول تتكون، أي ضعف كمية المتفاعل. (المحاضرة 6، الجزء الثاني، الشريحة 20)",
+      "figure": "m123"
+    },
+    {
+      "q": "Which additional component steers these partners toward a Hantzsch pyrrole?",
+      "options": [
+        "A carboxylate salt only",
+        "An alcohol only",
+        "A primary amine or ammonia",
+        "A second α-haloketone only"
+      ],
+      "answer": 2,
+      "explanation": "مصدر النيتروجين ضروري لتكوين الإينامين ثم بناء حلقة البيرول. (المحاضرة 6، الجزء الثاني، الشريحة 21)",
+      "figure": "m126 m127"
+    },
+    {
+      "q": "A nitrogen-free heteroaromatic impurity appears when these two partners react directly. Which competing pathway fits?",
+      "options": [
+        "Knorr pyrrole synthesis",
+        "Bönnemann cyclization",
+        "Feist–Bénary furan synthesis",
+        "Chichibabin amination"
+      ],
+      "answer": 2,
+      "explanation": "التفاعل المباشر بين بيتا كيتو إستر وألفا هالوكيتون يمكن أن يغلق حلقة فوران بدلاً من البيرول. (المحاضرة 6، الجزء الثاني، الشريحة 21)",
+      "figure": "m126 m127"
+    },
+    {
+      "q": "With methylamine, which set of occupied pyrrole positions is expected if the ester is retained?",
+      "options": [
+        "2,5 only",
+        "2,3,5 with N–H",
+        "1,2,3,4",
+        "1,2,3,5"
+      ],
+      "answer": 3,
+      "explanation": "يشغل الميثيل موضع النيتروجين ويبقى الإستر عند 3 والمجموعتان الطرفيتان عند 2 و5. (المحاضرة 6، الجزء الثاني، الشريحة 22)",
+      "figure": "m126 m127"
+    },
+    {
+      "q": "When the amine partner is changed from RNH₂ to NH₃, which structural element of the final pyrrole is directly altered?",
+      "options": [
+        "The substituent on N-1",
+        "The oxidation state of the ester oxygen",
+        "The number of ring carbons",
+        "The number of ring nitrogens"
+      ],
+      "answer": 0,
+      "explanation": "تقدم الأمونيا NH بينما يقدم الأمين الأولي NR من دون تغيير عدد ذرات الحلقة. (المحاضرة 6، الجزء الثاني، الشريحة 22)",
+      "figure": "m126"
+    },
+    {
+      "q": "Which carbon nucleophile is highlighted before the C–C coupling step in the illustrated Hantzsch mechanism?",
+      "options": [
+        "A terminal carboxylate oxygen",
+        "A benzene ring",
+        "A pyridinium cation",
+        "An enamine derived from the β-ketoester"
+      ],
+      "answer": 3,
+      "explanation": "يعمل كربون الإينامين كنيوكليوفيل لتكوين رابطة مع الكربون الحامل للهالوجين. (المحاضرة 6، الجزء الثاني، الشريحة 23)",
+      "figure": "m126 m127"
+    },
+    {
+      "q": "What happens to the C–Cl bond as the enamine first forms a C–C bond to this partner?",
+      "options": [
+        "The C–Cl bond becomes a π bond",
+        "Cl migrates to the carbonyl oxygen",
+        "Cl adds to the enamine nitrogen",
+        "Chloride departs from the α-carbon"
+      ],
+      "answer": 3,
+      "explanation": "يهاجم الكربون النوكليوفيلي موضع ألفا ويغادر الكلوريد، مما يربط الهيكلين. (المحاضرة 6، الجزء الثاني، الشريحة 23)",
+      "figure": "m127"
+    },
+    {
+      "q": "Which named condensation is identified by an α-aminoketone plus an activated methylene partner?",
+      "options": [
+        "Hantzsch pyridine synthesis",
+        "Knorr pyrrole synthesis",
+        "Paal–Knorr synthesis",
+        "Feist–Bénary synthesis"
+      ],
+      "answer": 1,
+      "explanation": "يميز كنور وجود أمين على كربون ألفا في أحد الشريكين وميثيلين نشط قرب الكربونيل في الآخر. (المحاضرة 6، الجزء الثاني، الشريحة 24)",
+      "figure": "m128 m126"
+    },
+    {
+      "q": "Why is the CH₂ between the carbonyl groups a useful reaction site in the Knorr route?",
+      "options": [
+        "Its conjugate base is stabilized by both carbonyl groups",
+        "It is an aromatic carbon",
+        "Both carbonyls prevent any enolization",
+        "It is the only methyl carbon"
+      ],
+      "answer": 0,
+      "explanation": "يتوزع الشحن السالب بعد نزع البروتون على نظامي الكربونيل فيستقر الأنيون. (المحاضرة 6، الجزء الثاني، الشريحة 24)",
+      "figure": "m126"
+    },
+    {
+      "q": "Which functional-group change connects the isolated intermediate I to the required partner II?",
+      "options": [
+        "C=NOH becomes CH–NH₂",
+        "The ester becomes an alcohol",
+        "The carbon skeleton gains a methyl",
+        "A ketone becomes a nitrile"
+      ],
+      "answer": 0,
+      "explanation": "تختزل مجموعة الأوكسيم إلى الأمين الموافق مع بقاء الكيتون والإستر. (المحاضرة 6، الجزء الثاني، الشريحة 25)",
+      "figure": "m129 m130"
+    },
+    {
+      "q": "In the original Knorr example two equivalents of I are used. Why convert only one to II?",
+      "options": [
+        "To retain a separate activated methylene partner",
+        "To prevent C–C bond formation",
+        "To remove both ester groups",
+        "To introduce two ring nitrogens"
+      ],
+      "answer": 0,
+      "explanation": "يقدم المكافئ المعدل الأمين اللازم ويبقى الآخر مصدراً للميثيلين النشط. (المحاضرة 6، الجزء الثاني، الشريحة 25)",
+      "figure": "m126 m130"
+    },
+    {
+      "q": "How does the displayed Knorr product differ from a simple 2,5-disubstituted N–H pyrrole?",
+      "options": [
+        "All four ring carbons bear substituents",
+        "N bears an additional alkyl group",
+        "One ester oxygen has entered the ring",
+        "It has lost aromaticity"
+      ],
+      "answer": 0,
+      "explanation": "ترتبط مجموعتا ميثيل ومجموعتا إستر بكربونات الحلقة الأربعة ويبقى N حاملاً للهيدروجين. (المحاضرة 6، الجزء الثاني، الشريحة 25)",
+      "figure": "m131"
+    },
+    {
+      "q": "When I is converted to II in the zinc-dust example, which atoms are removed from the molecular formula without changing C or N counts?",
+      "options": [
+        "Both amide carbons",
+        "Both oxygen atoms",
+        "A carbon and an oxygen",
+        "The ring nitrogen"
+      ],
+      "answer": 1,
+      "explanation": "يبقى الهيكل C₄N وتحذف ذرتا أكسجين الإيميد للوصول إلى البيرول. (المحاضرة 6، الجزء الثاني، الشريحة 26)",
+      "figure": "m132 m98"
+    },
+    {
+      "q": "In the conversion of I to II using ammonia, which atom is formally exchanged in the ring?",
+      "options": [
+        "C for S",
+        "Two carbons for two nitrogens",
+        "N for O",
+        "O for NH"
+      ],
+      "answer": 3,
+      "explanation": "تبقى ذرات الكربون الأربع ويحل NH محل أكسجين الفوران. (المحاضرة 6، الجزء الثاني، الشريحة 26)",
+      "figure": "m102 m98"
+    },
+    {
+      "q": "How many molecules of I supply the four carbons of one molecule of II in the ammonia route?",
+      "options": [
+        "Four",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "explanation": "تحتوي جزيئة الأسيتيلين على ذرتي كربون وتحتاج حلقة البيرول إلى أربع. (المحاضرة 6، الجزء الثاني، الشريحة 26)",
+      "figure": "m133 m98"
+    }
+  ]
+}

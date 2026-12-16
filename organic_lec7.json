@@ -1,0 +1,593 @@
+{
+  "title": "Lec 7: Furan & Thiophene",
+  "questions": [
+    {
+      "q": "A contributor shows a positively charged heteroatom and a negative carbon. What has moved?",
+      "options": [
+        "A lone pair into the ring π system",
+        "A proton from a ring carbon",
+        "A carbon atom into the heteroatom site",
+        "The entire σ framework"
+      ],
+      "answer": 0,
+      "explanation": "ينتقل زوج إلكتروني إلى النظام المترافق فتتوزع الكثافة على الكربونات من دون انتقال الذرات. (المحاضرة 7، الشريحة 2)",
+      "figure": "m102 m103"
+    },
+    {
+      "q": "Which property can account for carbon electrophilic substitution in both rings despite different heteroatom sizes?",
+      "options": [
+        "Both carry a permanent negative charge",
+        "Neither has a lone pair",
+        "Both can donate an occupied orbital into cyclic conjugation",
+        "Both behave as saturated ethers"
+      ],
+      "answer": 2,
+      "explanation": "يسهم أحد الأزواج الحرة للأكسجين أو الكبريت في السداسي العطري فتزداد الكثافة على الكربون. (المحاضرة 7، الشريحة 2)",
+      "figure": "m102 m103"
+    },
+    {
+      "q": "Which ordering predicts decreasing susceptibility to electrophilic substitution?",
+      "options": [
+        "I > II > III",
+        "III > II > I",
+        "II > I > III",
+        "I > III > II"
+      ],
+      "answer": 0,
+      "explanation": "الفوران أنشط من الثيوفين تجاه الإلكتروفيلات وكلاهما أنشط من البنزين. (المحاضرة 7، الشريحة 3)",
+      "figure": "m102 m103 m29"
+    },
+    {
+      "q": "Which ring is the most aromatic of these three on the lecture scale yet the least reactive toward electrophilic substitution?",
+      "options": [
+        "I",
+        "III",
+        "I and II equally",
+        "II"
+      ],
+      "answer": 1,
+      "explanation": "تكون أروماتية الثيوفين أكبر في المقارنة المعتمدة، لكن سرعته في الاستبدال الإلكتروفيلي أقل من الاثنين الآخرين. (المحاضرة 7، الشريحة 3)",
+      "figure": "m98 m102 m103"
+    },
+    {
+      "q": "Which isomer is favored in controlled bromination of unsubstituted thiophene and why?",
+      "options": [
+        "II, loss of sulfur from I",
+        "Both, because C-2 and C-3 are equivalent",
+        "I, greater σ-complex delocalization",
+        "II, greater σ-complex delocalization"
+      ],
+      "answer": 2,
+      "explanation": "الهجوم عند الكربون المجاور للكبريت يتيح صيغ رنين أكثر للوسيط من هجوم بيتا. (المحاضرة 7، الشريحة 3)",
+      "figure": "m134 m135"
+    },
+    {
+      "q": "Why does substitution at C-5 of the unsubstituted substrate give no new constitutional isomer relative to C-2?",
+      "options": [
+        "C-5 is the oxygen atom",
+        "Reflection symmetry exchanges C-2 and C-5",
+        "Rotation about a single bond opens the ring",
+        "Both positions lack hydrogen"
+      ],
+      "answer": 1,
+      "explanation": "الموضعان المجاوران للأكسجين متناظران قبل الاستبدال ولذلك يعطيان الناتج نفسه. (المحاضرة 7، الشريحة 3)",
+      "figure": "m102"
+    },
+    {
+      "q": "Which bond is newly formed in the transformation I → II?",
+      "options": [
+        "Ring C–C",
+        "Ring C–O–S",
+        "Ring O–S",
+        "Ring C–S"
+      ],
+      "answer": 3,
+      "explanation": "ترتبط مجموعة السلفونيك عبر الكبريت مباشرة بكربون ألفا، ولا تتكون رابطة كبريت بأكسجين الحلقة. (المحاضرة 7، الشريحة 4)",
+      "figure": "m102 m136"
+    },
+    {
+      "q": "Which prediction fits exposure to aqueous mineral acid under the comparison described?",
+      "options": [
+        "II undergoes faster opening than I in every acid",
+        "I is more prone to ring damage than II",
+        "Both tolerate neat strong acid equally",
+        "Both require AlCl₃ to remain intact"
+      ],
+      "answer": 1,
+      "explanation": "الفوران أكثر حساسية للحمض ويميل إلى الفتح أو البلمرة، وثبات الثيوفين النسبي لا يعني تحمله لكل وسط. (المحاضرة 7، الشريحة 5)",
+      "figure": "m102 m103"
+    },
+    {
+      "q": "What division of roles explains sulfonation with the pyridine–SO₃ complex?",
+      "options": [
+        "Ring base and nucleophilic oxygen transfer",
+        "Ring radical and pyridine radical",
+        "Ring nucleophile and electrophilic sulfur",
+        "Ring electrophile and nucleophilic sulfur"
+      ],
+      "answer": 2,
+      "explanation": "تمنح الحلقة الكثافة إلى كبريت SO₃ الإلكتروفيلي ويتيح المعقد وسطاً ألطف. (المحاضرة 7، الشريحة 5)",
+      "figure": "m102"
+    },
+    {
+      "q": "Why is it unsafe to infer universal acid stability from the behavior in aqueous mineral acid?",
+      "options": [
+        "Concentrated acid or a strong Lewis acid can still cause side reactions",
+        "Sulfur always prevents complex formation",
+        "Water permanently converts the ring to benzene",
+        "Its π system is completely inert"
+      ],
+      "answer": 0,
+      "explanation": "تتغير قابلية التفاعل بتغير نوع الحمض وتركيزه، وذكرت المحاضرة حدوداً لتحمل الثيوفين. (المحاضرة 7، الشريحة 5)",
+      "figure": "m103"
+    },
+    {
+      "q": "What is the carbon electrophile in the illustrated acetylation?",
+      "options": [
+        "CH₃CO⁺",
+        "HCO⁺",
+        "CH₃COO⁻",
+        "CH₃⁺"
+      ],
+      "answer": 0,
+      "explanation": "الأسيليوم يضيف وحدة من كربونين ويحافظ على رابطة الكربونيل في الناتج. (المحاضرة 7، الشريحة 6)",
+      "figure": "m102 m137"
+    },
+    {
+      "q": "What is the function of BF₃ etherate in the low-temperature acetic anhydride reaction?",
+      "options": [
+        "Activate the anhydride toward acyl transfer",
+        "Supply the methyl substituent",
+        "Remove a ring oxygen",
+        "Serve as a hydride donor"
+      ],
+      "answer": 0,
+      "explanation": "يستقبل حمض لويس زوجاً إلكترونياً من الأنهيدريد فيعزز إلكتروفيلية كربون الأسيل. (المحاضرة 7، الشريحة 6)",
+      "figure": "m102"
+    },
+    {
+      "q": "A team proposes heating furan with excess AlCl₃ to raise the yield of the target shown. Which objection is most relevant?",
+      "options": [
+        "Harsher activation can favor polymerization and ring damage",
+        "Furan cannot undergo substitution at C-2",
+        "The target contains no acyl group",
+        "AlCl₃ must be an oxidizing agent"
+      ],
+      "answer": 0,
+      "explanation": "قد تضر الحموضة القوية والتسخين بالحلقة، ولذلك يفضّل التنشيط المضبوط في المثال. (المحاضرة 7، الشريحة 6)",
+      "figure": "m137"
+    },
+    {
+      "q": "Which positive test is predicted by the side chain even though the ring itself has no aldehyde?",
+      "options": [
+        "Acid–carbonate effervescence",
+        "Silver mirror from a formyl group",
+        "Cannizzaro disproportionation",
+        "Iodoform test"
+      ],
+      "answer": 3,
+      "explanation": "السلسلة الجانبية هي كيتون ميثيلي وتحتوي على CH₃CO اللازمة لاختبار اليودوفورم. (المحاضرة 7، الشريحة 6)",
+      "figure": "m137"
+    },
+    {
+      "q": "Which combination accounts for the carbonyl carbon and the phenyl group of II?",
+      "options": [
+        "Acetyl chloride with pyridine",
+        "Benzyl chloride with SnCl₄",
+        "Benzenediazonium chloride alone",
+        "Benzoyl chloride with SnCl₄"
+      ],
+      "answer": 3,
+      "explanation": "يوفر كلوريد البنزويل جزء PhCO كاملاً وينشطه حمض لويس المذكور. (المحاضرة 7، الشريحة 7)",
+      "figure": "m103 m138"
+    },
+    {
+      "q": "Which description distinguishes a benzoyl substituent from a benzyl substituent on this ring?",
+      "options": [
+        "The ring is bonded to CH₂Ph",
+        "The ring is bonded to C(=O)Ph",
+        "The ring is bonded to OCH₂Ph",
+        "The ring is bonded directly to Ph"
+      ],
+      "answer": 1,
+      "explanation": "في البنزويل يفصل كربونيل الحلقة عن الفينيل، بينما يفصلهما ميثيلين في البنزيل. (المحاضرة 7، الشريحة 7)",
+      "figure": "m138"
+    },
+    {
+      "q": "A diazonium electrophile couples readily with just one member under the cited conditions. Which one?",
+      "options": [
+        "I",
+        "III",
+        "II",
+        "II and III"
+      ],
+      "answer": 0,
+      "explanation": "يتفوق البيرول في النشاط الإلكتروفيلي ويسمح بالاقتران الآزوي في ظروف لا تكفي للفوران والثيوفين. (المحاضرة 7، الشريحة 7)",
+      "figure": "m98 m102 m103"
+    },
+    {
+      "q": "Which observation distinguishes the product from a simple biaryl coupling product?",
+      "options": [
+        "The two rings share a fused edge",
+        "A conjugated N=N linker is retained",
+        "The pyrrole N is lost",
+        "A carbonyl joins the two rings"
+      ],
+      "answer": 1,
+      "explanation": "تحتفظ الصبغة بجسر آزو بين الكربونين العطريين ولا تتصل الحلقتان برابطة كربون مباشرة. (المحاضرة 7، الشريحة 7)",
+      "figure": "m117"
+    },
+    {
+      "q": "Which reactive intermediate accounts for the one-carbon formylation route illustrated?",
+      "options": [
+        "Nitronium ion",
+        "Dichlorocarbene",
+        "Methyl radical",
+        "Acetyl cation"
+      ],
+      "answer": 1,
+      "explanation": "تشير الآلية إلى ثنائي كلوروكربين مصدراً لذرة الكربون الإضافية التي تظهر في مجموعة الفورميل. (المحاضرة 7، الشريحة 8)",
+      "figure": "m98 m139"
+    },
+    {
+      "q": "In a carbon-tracing study of the depicted formylation pathway, where would the carbon from labeled chloroform appear in the isolated aldehyde?",
+      "options": [
+        "The exocyclic CHO carbon",
+        "Ring C-3",
+        "Ring C-2",
+        "The pyrrole nitrogen"
+      ],
+      "answer": 0,
+      "explanation": "توفر مادة الكربون الواحد كربون مجموعة الفورميل الجديدة وليس أحد كربونات الهيكل الأصلي. (المحاضرة 7، الشريحة 8)",
+      "figure": "m98"
+    },
+    {
+      "q": "Which change would give the analogous furan aldehyde without changing the attachment site of CHO?",
+      "options": [
+        "Replace the ring NH unit with O",
+        "Replace the aldehyde oxygen with NH",
+        "Move CHO to C-3 only",
+        "Replace CHO with COCH₃"
+      ],
+      "answer": 0,
+      "explanation": "يحافظ الاستبدال الشكلي لوحدة NH بالأكسجين على اتصال الفورميل بالكربون المجاور. (المحاضرة 7، الشريحة 8)",
+      "figure": "m139"
+    },
+    {
+      "q": "What do the two products of acetyl nitrate substitution have in common?",
+      "options": [
+        "A nitro group α to the heteroatom",
+        "An acetyl substituent at C-3",
+        "Oxidation of the ring heteroatom only",
+        "A nitrate ester linked through oxygen"
+      ],
+      "answer": 0,
+      "explanation": "يرتبط النيترو مباشرة بكربون 2 في كلتا الحلقتين، رغم اسم كاشف النترتة. (المحاضرة 7، الشريحة 9)",
+      "figure": "m140 m141"
+    },
+    {
+      "q": "Which pair of media is assigned to acetyl nitrate in the schemes for I then II?",
+      "options": [
+        "Pyridine, then AcOH with Ac₂O",
+        "Concentrated H₂SO₄ for both",
+        "AcOH with Ac₂O, then pyridine",
+        "AlCl₃, then aqueous NaOH"
+      ],
+      "answer": 0,
+      "explanation": "خُصّ الفوران بوسط البيريدين الألطف، بينما يظهر للثيوفين مزيج حمض الخليك وأنهيدريده. (المحاضرة 7، الشريحة 9)",
+      "figure": "m102 m103"
+    },
+    {
+      "q": "Which pair of ring positions is occupied after the second sulfonation illustrated in II?",
+      "options": [
+        "2 and 3",
+        "2 and 5",
+        "3 and 4",
+        "2 and 4"
+      ],
+      "answer": 1,
+      "explanation": "يبيّن المثال مجموعتي سلفونيك على الكربونين المجاورين لأكسجين الفوران. (المحاضرة 7، الشريحة 9)",
+      "figure": "m136 m142"
+    },
+    {
+      "q": "Which condition is specifically paired with the sulfur ring in this sulfonation example?",
+      "options": [
+        "Acetyl nitrate alone",
+        "Hydrogen with nickel",
+        "Anhydrous ammonia",
+        "95% sulfuric acid"
+      ],
+      "answer": 3,
+      "explanation": "يورد المخطط حمض الكبريتيك بتركيز 95% لهذا المثال على الثيوفين، ولا يعمم على الفوران. (المحاضرة 7، الشريحة 9)",
+      "figure": "m143"
+    },
+    {
+      "q": "Which role of NBS matches the product shown?",
+      "options": [
+        "Sulfur replacement by bromine",
+        "Oxidative cleavage of the ring",
+        "Controlled electrophilic bromination at C-2",
+        "Radical bromination of an alkyl side chain"
+      ],
+      "answer": 2,
+      "explanation": "لا توجد سلسلة ألكيلية في الركيزة والمثال يوضح استبدال هيدروجين ألفا ببروم. (المحاضرة 7، الشريحة 10)",
+      "figure": "m103 m134"
+    },
+    {
+      "q": "How many aromatic C–H bonds remain after the illustrated exhaustive substitution?",
+      "options": [
+        "One",
+        "Four",
+        "Zero",
+        "Two"
+      ],
+      "answer": 2,
+      "explanation": "حلّت أربع ذرات كلور محل الهيدروجينات الأربع المرتبطة بكربون الفوران. (المحاضرة 7، الشريحة 10)",
+      "figure": "m144"
+    },
+    {
+      "q": "What carbon balance distinguishes this indirect iodination from simple replacement of a ring H?",
+      "options": [
+        "Two ring carbons are lost",
+        "All five carbons are retained",
+        "One carbon is added by iodide",
+        "One carbon is lost on decarboxylation"
+      ],
+      "answer": 3,
+      "explanation": "تزول الكربوكسيل ويأخذ اليود مكانها، فيقل عدد ذرات الكربون من خمس إلى أربع. (المحاضرة 7، الشريحة 10)",
+      "figure": "m145 m146"
+    },
+    {
+      "q": "Which feature is preserved when comparing the two monobrominated products?",
+      "options": [
+        "Br is α to the heteroatom in each",
+        "Both rings carry identical heteroatoms",
+        "Both have three C=C bonds",
+        "Br is bound to O or S directly"
+      ],
+      "answer": 0,
+      "explanation": "الموضع 2 هو الكربون المجاور للأكسجين أو الكبريت في كلتا البنيتين. (المحاضرة 7، الشريحة 10)",
+      "figure": "m147 m134"
+    },
+    {
+      "q": "Which reagent is the common acyl donor in the two acetylations illustrated on slide 10?",
+      "options": [
+        "Acetic anhydride",
+        "Tin tetrachloride",
+        "Benzoyl chloride",
+        "Phosphoric acid"
+      ],
+      "answer": 0,
+      "explanation": "يأتي الأسيتيل من أنهيدريد الخليك في المثالين، وتختلف المادة المساعدة. (المحاضرة 7، الشريحة 10)",
+      "figure": "m148 m137"
+    },
+    {
+      "q": "Why can direct alkylation give poor selectivity for a monoalkylated furan?",
+      "options": [
+        "A second alkylation would require changing oxygen to nitrogen",
+        "A monoalkylated ring has no remaining C–H bonds",
+        "The first alkyl group irreversibly removes aromaticity",
+        "An installed alkyl group can activate the remaining ring toward further reaction"
+      ],
+      "answer": 3,
+      "explanation": "تنشط الألكيلات الحلقة فيحدث الاستبدال المتكرر كما يظهر في الناتج ثنائي الاستبدال. (المحاضرة 7، الشريحة 11)",
+      "figure": "m149"
+    },
+    {
+      "q": "After selective α-lithiation, what type of partner introduces the methyl group in II?",
+      "options": [
+        "Water as the carbon donor",
+        "An electrophilic methyl halide",
+        "A second equivalent of butyllithium alone",
+        "A chloride ion without carbon"
+      ],
+      "answer": 1,
+      "explanation": "الكربون المرتبط بالليثيوم نوكليوفيلي، فيلتقط الميثيل من هاليد ميثيل إلكتروفيلي. (المحاضرة 7، الشريحة 11)",
+      "figure": "m102 m150"
+    },
+    {
+      "q": "At the same α-carbon, how does the role of the ring change between electrophilic substitution and trapping a lithiated intermediate with RX?",
+      "options": [
+        "It donates electrons in both, with a localized organolithium site in the second",
+        "It accepts electrons in both processes",
+        "It acts as a radical only in the second",
+        "It becomes a leaving group in both"
+      ],
+      "answer": 0,
+      "explanation": "في الاستبدال تمنح منظومة π الإلكترونات، وبعد الليثية يتركز الطابع النوكليوفيلي عند رابطة الكربون والليثيوم. (المحاضرة 7، الشريحة 11)",
+      "figure": "m103"
+    },
+    {
+      "q": "Failure of these rings to couple with a particular diazonium salt is consistent with what comparison?",
+      "options": [
+        "Both lack aromaticity",
+        "Both lack α-hydrogens",
+        "They are less reactive toward that electrophile than pyrrole",
+        "They are both less reactive than benzene toward all electrophiles"
+      ],
+      "answer": 2,
+      "explanation": "يختبر الاقتران مدى غنى الحلقة بالإلكترونات تجاه إلكتروفيل محدد ولا ينفي نشاطها في تفاعلات أخرى. (المحاضرة 7، الشريحة 11)",
+      "figure": "m102 m103"
+    },
+    {
+      "q": "Why might a conventional distillate of II still contain I from coal tar?",
+      "options": [
+        "II quantitatively converts to I on cooling",
+        "Their boiling points differ by only about 4 °C",
+        "Both have exactly the same formula",
+        "I is a nonvolatile salt"
+      ],
+      "answer": 1,
+      "explanation": "يغلي الثيوفين قرب 84 والبنزين قرب 80 درجة، فيصعب الفصل التام بالتقطير المعتاد. (المحاضرة 7، الشريحة 12)",
+      "figure": "m103 m29"
+    },
+    {
+      "q": "A 600 g benzene sample contains 0.5% thiophene by mass. How much of II is present?",
+      "options": [
+        "3.0 g",
+        "0.03 g",
+        "0.30 g",
+        "30 g"
+      ],
+      "answer": 0,
+      "explanation": "النسبة الكتلية تساوي 0.005، وبضربها في 600 نحصل على 3 غرامات. (المحاضرة 7، الشريحة 12)",
+      "figure": "m29 m103"
+    },
+    {
+      "q": "What skeletal change is required to convert I into II in the industrial example?",
+      "options": [
+        "Add two carbons to complete an aromatic hexagon",
+        "Insert nitrogen into the chain",
+        "Remove one carbon and add two S atoms",
+        "Retain four carbons, close a ring with S and remove hydrogen"
+      ],
+      "answer": 3,
+      "explanation": "تحتفظ الحلقة بكربونات البيوتان الأربع وتضم ذرة كبريت وتفقد هيدروجيناً عند تكوين النظام العطري. (المحاضرة 7، الشريحة 12)",
+      "figure": "m151 m103"
+    },
+    {
+      "q": "How many water molecules account for the formula difference between a pentose and furfural?",
+      "options": [
+        "Four",
+        "One",
+        "Three",
+        "Two"
+      ],
+      "answer": 2,
+      "explanation": "الفرق بين C₅H₁₀O₅ وC₅H₄O₂ هو H₆O₃ أي ثلاث جزيئات ماء. (المحاضرة 7، الشريحة 12)",
+      "figure": "m152 m153"
+    },
+    {
+      "q": "Which gas accounts for the loss of one carbon and one oxygen during this conversion?",
+      "options": [
+        "CO₂",
+        "CH₄",
+        "H₂O",
+        "CO"
+      ],
+      "answer": 3,
+      "explanation": "تحدث إزالة كربونيل من الفورفورال فيخرج CO، وتختلف عن نزع كربوكسيل حمض الفورويك. (المحاضرة 7، الشريحة 12)",
+      "figure": "m153 m102"
+    },
+    {
+      "q": "Which sequence correctly connects plant pentosans with the compound shown?",
+      "options": [
+        "Hydrogenation to hexoses, then direct nitration",
+        "Decarboxylation to benzene, then oxidation",
+        "Hydrolysis to pentoses, then dehydration and cyclization",
+        "Amination followed by loss of sulfur"
+      ],
+      "answer": 2,
+      "explanation": "تتحلل البنتوزانات إلى بنتوزات ثم تفقد الماء وتغلق الحلقة لتكوين الفورفورال. (المحاضرة 7، الشريحة 12)",
+      "figure": "m153"
+    },
+    {
+      "q": "One mole of pentose becomes furfural and then furan with no carbon-containing coproduct other than CO. What fraction of the original carbon reaches furan?",
+      "options": [
+        "75%",
+        "100%",
+        "80%",
+        "60%"
+      ],
+      "answer": 2,
+      "explanation": "يحتفظ الفوران بأربع ذرات من أصل خمس وتغادر الخامسة مع CO. (المحاضرة 7، الشريحة 12)",
+      "figure": "m153"
+    },
+    {
+      "q": "Which transformation best accounts for formation of the oxygen ring shown?",
+      "options": [
+        "Replacement of carbonyl oxygen by sulfur",
+        "Amination of both carbonyls",
+        "Cyclodehydration of a 1,4-diketone",
+        "Hydrogenation of both carbonyls only"
+      ],
+      "answer": 2,
+      "explanation": "ينغلق ثنائي الكيتون 1 و4 بنزع الماء لتكوين فوران ويظل الميثيلان عند 2 و5. (المحاضرة 7، الشريحة 13)",
+      "figure": "m123 m154"
+    },
+    {
+      "q": "Which reagent class changes the identity of the ring atom to give II?",
+      "options": [
+        "A dehydrating oxide without sulfur",
+        "A hydride donor",
+        "A sulfurizing reagent such as P₂S₅",
+        "An ammonia source"
+      ],
+      "answer": 2,
+      "explanation": "تستدعي حلقة الثيوفين مصدراً للكبريت، بينما يعطي نزع الماء وحده نظير الفوران. (المحاضرة 7، الشريحة 13)",
+      "figure": "m123 m155"
+    },
+    {
+      "q": "Which single starting material explains the identical carbon substitution pattern across all three products?",
+      "options": [
+        "Butane-2,3-dione",
+        "Pentane-2,4-dione",
+        "Hexane-2,4-dione",
+        "Hexane-2,5-dione"
+      ],
+      "answer": 3,
+      "explanation": "يوفر الهكسان-2 و5-ديون أربع ذرات للحلقة وميثيلين عند طرفيها، ويتغير نوع الذرة الخامسة حسب الكاشف. (المحاضرة 7، الشريحة 13)",
+      "figure": "m154 m156 m155"
+    },
+    {
+      "q": "What role does ammonium carbonate serve in the illustrated cyclization?",
+      "options": [
+        "A carbon source for both methyl groups",
+        "A nitrogen source for the N–H ring",
+        "An oxygen donor retained as an ether",
+        "A source of N-methyl substituents"
+      ],
+      "answer": 1,
+      "explanation": "يتحرر مصدر للأمونيا فيدخل النيتروجين الحلقة وتبقى مجموعتا الميثيل من ثنائي الكيتون. (المحاضرة 7، الشريحة 13)",
+      "figure": "m123 m156"
+    },
+    {
+      "q": "Why can this ring survive conditions that damage unsubstituted furan while still reacting at C-5?",
+      "options": [
+        "The acid turns the five-membered ring into benzene",
+        "COOH supplies a new aromatic nitrogen",
+        "COOH lowers ring electron density and the other α site remains available",
+        "COOH eliminates all conjugation"
+      ],
+      "answer": 2,
+      "explanation": "تسحب الكربوكسيل الكثافة فتهدئ فرط نشاط الفوران ويبقى موضع ألفا الآخر متاحاً للاستبدال. (المحاضرة 7، الشريحة 14)",
+      "figure": "m145"
+    },
+    {
+      "q": "Two molecules of the drawn C₉H₁₃NO₂ derivative react with one formaldehyde to give C₁₉H₂₆N₂O₄. Which linkage accounts for the formula and the free α sites?",
+      "options": [
+        "A CH₂CH₂ bridge between two N atoms",
+        "A direct C–C link with no added carbon",
+        "A CH₂ bridge between the two C-5 sites",
+        "An O–O bridge between two esters"
+      ],
+      "answer": 2,
+      "explanation": "المجموع يساوي جزيئتين مع CH₂O بعد طرح ماء واحد، فيبقى جسر ميثيلين يصل موقعي 5 الحرين. (المحاضرة 7، الشريحة 14)",
+      "figure": "m157"
+    },
+    {
+      "q": "Which organic pair is expected after disproportionation of this aldehyde in concentrated aqueous base?",
+      "options": [
+        "Two equivalents of furoic acid",
+        "Furfuryl alcohol and furan-2-carboxylate",
+        "Furan and methanol",
+        "2-Acetylfuran and formate"
+      ],
+      "answer": 1,
+      "explanation": "لا يحمل الكربون الحلقي المرتبط بالفورميل هيدروجين ألفا، فيحدث كانيزارو ويعطي كحولاً وملحاً. (المحاضرة 7، الشريحة 14)",
+      "figure": "m153"
+    },
+    {
+      "q": "In the SO₃–pyridine adduct, which formal charge assignment follows donation of the nitrogen lone pair to sulfur?",
+      "options": [
+        "Positive N and a negative oxygen in the sulfonate unit",
+        "A negatively charged ring carbon only",
+        "Negative N and positive O",
+        "Positive N and no balancing negative charge"
+      ],
+      "answer": 0,
+      "explanation": "تكوّن رابطة N–S يعطي النيتروجين أربع روابط وشحنة موجبة، ويوازنها سالب على جزء السلفونات. (المحاضرة 7، الشريحة 14)",
+      "figure": "m111"
+    }
+  ]
+}

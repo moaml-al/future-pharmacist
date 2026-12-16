@@ -20,6 +20,7 @@
   <link rel="preload" href="./assets/study.svg" as="image">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./assets/reactions.css">
+  <link rel="stylesheet" href="./assets/figures.css">
   <style>
     #offlineStatus,#offlineStatus span { display:flex; align-items:center; justify-content:center; gap:7px; }
     #offlineStatus { margin-top:16px; min-height:22px; flex-wrap:wrap; color:var(--muted); font-size:12px; }
@@ -33,7 +34,8 @@
   </style>
   <script defer src="./scripts/mascots.js"></script>
   <script defer src="./scripts/reactions.js"></script>
-  <script defer src="./scripts/study.js"></script>
+  <script defer src="./scripts/figures.js"></script>
+  <script defer src="./scripts/study.js?v=5"></script>
 </head>
 <body>
   <header class="topbar">
@@ -83,6 +85,13 @@
       <h2>المواد الدراسية</h2>
       <nav id="drawerMenu" aria-label="المواد والمحاضرات"></nav>
     </div>
+  </dialog>
+  <dialog id="figureDialog" aria-labelledby="figureTitle">
+    <form method="dialog" class="row">
+      <h2 id="figureTitle">رسم السؤال</h2>
+      <button type="submit" class="icon-btn" aria-label="إغلاق الرسم" data-icon="close" autofocus></button>
+    </form>
+    <div class="diagram-set" dir="ltr"></div>
   </dialog>
   <dialog id="confirmReset" aria-labelledby="resetTitle">
     <h2 id="resetTitle">إعادة خلط الأسئلة؟</h2>
