@@ -40,11 +40,14 @@ function questionIllustration(question) {
   if (!question.figure) return '';
   const ids = question.figure.split(' ');
   const molecules = ids.every(id => /^m\d+$/.test(id));
-  if (!molecules && (ids.length !== 1 || !/^[a-z]+$/.test(ids[0]))) return '';
-  const atlas = molecules ? 'molecules' : 'immunity';
+  const reproductive = ids.length === 1 && /^r-[a-z]+$/.test(ids[0]);
+  if (!molecules && !reproductive && (ids.length !== 1 || !/^[a-z]+$/.test(ids[0]))) return '';
+  const atlas = molecules ? 'molecules' : reproductive ? 'reproduction' : 'immunity';
+  const description = molecules ? 'Chemical structure' : reproductive
+    ? 'Reproductive physiology diagram' : 'Immune system illustration';
   const diagrams = ids.map((id,i) => `
     <span class="diagram">
-      <svg role="img" aria-label="${molecules ? 'Chemical structure' : 'Immune system illustration'} ${i+1}" stroke-linecap="round" stroke-linejoin="round">
+      <svg role="img" aria-label="${description} ${i+1}" stroke-linecap="round" stroke-linejoin="round">
         <use href="./assets/${atlas}.svg#${id}" width="100%" height="100%"></use>
       </svg>
       ${ids.length > 1 ? '<b>' + ['I','II','III'][i] + '</b>' : ''}

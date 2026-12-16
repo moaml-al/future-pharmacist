@@ -1,0 +1,1445 @@
+{
+  "title": "Lec 6: Reproductive Physiology",
+  "questions": [
+    {
+      "q": "Which two cells normally meet at human fertilization?",
+      "options": [
+        "Sperm and primary oocyte",
+        "Sperm and secondary oocyte",
+        "Secondary spermatocyte and ovum",
+        "Spermatid and primary oocyte"
+      ],
+      "answer": 1,
+      "explanation": "المشيج الذكري هو الحيوان المنوي، وتكون الخلية الأنثوية عند اللقاء بويضة ثانوية تُكمل انقسامها المنصف الثاني بعد دخول الحيوان المنوي. (المحاضرة 6، الشرائح 2، 4)",
+      "figure": "r-gametes"
+    },
+    {
+      "q": "Before the first mitosis of a normal zygote, how is its diploid chromosome complement established?",
+      "options": [
+        "Fusion of two diploid germ cells",
+        "Two maternal sets and one paternal set",
+        "One haploid set from each parent",
+        "Replication of the paternal set alone"
+      ],
+      "answer": 2,
+      "explanation": "يقدّم كل والد مجموعة من 23 صبغياً، فيستعاد العدد الثنائي 46 عند تكوّن اللاقحة. (المحاضرة 6، الشريحة 4)",
+      "figure": "r-gametes"
+    },
+    {
+      "q": "Which two organs combine gamete production with endocrine secretion in the two systems?",
+      "options": [
+        "Testis and ovary",
+        "Epididymis and ovary",
+        "Prostate and uterus",
+        "Testis and uterine tube"
+      ],
+      "answer": 0,
+      "explanation": "الخصية والمبيض هما الغدتان التناسليتان. ينتجان الخلايا الجنسية ويفرزان الهرمونات التي تنظم الوظائف التناسلية. (المحاضرة 6، الشرائح 2، 3)",
+      "figure": "r-gonads"
+    },
+    {
+      "q": "Which structure supports development after implantation, rather than serving as the usual site of fertilization?",
+      "options": [
+        "Uterine tube",
+        "Ovary",
+        "Cervical canal",
+        "Uterus"
+      ],
+      "answer": 3,
+      "explanation": "يحدث الإخصاب عادةً في البوق ثم ينغرس الجنين في بطانة الرحم الذي يحتضن نموه. (المحاضرة 6، الشرائح 4، 16)",
+      "figure": "r-female"
+    },
+    {
+      "q": "Which feature of the scrotum is paired with its physiological role?",
+      "options": [
+        "A single chamber and androgen secretion",
+        "Two compartments and thermal regulation",
+        "Two compartments and sperm maturation",
+        "A coiled duct and sperm storage"
+      ],
+      "answer": 1,
+      "explanation": "يضم الصفن حجرتين لكل منهما خصية ويساعد في ضبط حرارتهما، بينما يحدث النضج الوظيفي اللاحق في البربخ. (المحاضرة 6، الشرائح 5، 28)",
+      "figure": "r-testis"
+    },
+    {
+      "q": "Which order correctly traces transport from the epididymis toward the exterior?",
+      "options": [
+        "Ductus deferens → urethra → ejaculatory duct",
+        "Urethra → ejaculatory duct → ductus deferens",
+        "Ejaculatory duct → ductus deferens → urethra",
+        "Ductus deferens → ejaculatory duct → urethra"
+      ],
+      "answer": 3,
+      "explanation": "يخرج الحيوان المنوي من البربخ إلى الأسهر ثم القناة الدافقة فالإحليل. الحويصلة المنوية تضيف إفرازها إلى المسار. (المحاضرة 6، الشرائح 5، 6)",
+      "figure": "r-ducts"
+    },
+    {
+      "q": "A tightly coiled duct lies against the testis and leads into the vas deferens. Which change occurs there over roughly ten days in the lecture model?",
+      "options": [
+        "Formation of primary spermatocytes",
+        "Acquisition of motility",
+        "Synthesis of testosterone by Leydig cells",
+        "Reduction of chromosome number"
+      ],
+      "answer": 1,
+      "explanation": "تكتسب النطاف في البربخ القدرة على الحركة خلال نحو عشرة أيام وفق تقدير المحاضرة، بعد تكوّنها في النبيبات. (المحاضرة 6، الشرائح 5، 28)",
+      "figure": "r-testis"
+    },
+    {
+      "q": "Which pairing best accounts for the two different appearances of accessory gland secretions?",
+      "options": [
+        "Epididymis — milky, prostate — mucoid",
+        "Prostate — milky, seminal vesicles — mucoid",
+        "Prostate — mucoid, seminal vesicles — milky",
+        "Seminal vesicles — milky, testis — mucoid"
+      ],
+      "answer": 1,
+      "explanation": "تفرز البروستات سائلاً حليبياً وتضيف الحويصلات المنوية إفرازاً ذا قوام مخاطي إلى السائل المنوي. (المحاضرة 6، الشرائح 5، 28)",
+      "figure": "r-glands"
+    },
+    {
+      "q": "In addition to producing fluid, what is the role of prostatic muscle during ejaculation?",
+      "options": [
+        "Move sperm into the epididymis",
+        "Open the blood–testis barrier",
+        "Regulate scrotal temperature",
+        "Propel secretion into the urethra"
+      ],
+      "answer": 3,
+      "explanation": "يساعد تقلص عضلات البروستات في دفع إفرازها إلى الإحليل أثناء القذف. (المحاضرة 6، الشريحة 5)",
+      "figure": "r-glands"
+    },
+    {
+      "q": "Which passage runs through the penis and serves both the reproductive and urinary systems at different times?",
+      "options": [
+        "Ejaculatory duct",
+        "Vas deferens",
+        "Ureter",
+        "Urethra"
+      ],
+      "answer": 3,
+      "explanation": "الإحليل هو المجرى النهائي المشترك للبول والسائل المنوي في أوقات مختلفة، بينما ينقل الحالب البول إلى المثانة. (المحاضرة 6، الشرائح 5، 6)",
+      "figure": "r-ducts"
+    },
+    {
+      "q": "Which set contains only male accessory glands?",
+      "options": [
+        "Seminal vesicles, epididymis, prostate",
+        "Testes, prostate, bulbourethral glands",
+        "Ejaculatory ducts, prostate, seminal vesicles",
+        "Seminal vesicles, prostate, bulbourethral glands"
+      ],
+      "answer": 3,
+      "explanation": "تشمل الغدد الملحقة الحويصلات المنوية والبروستات والغدتين البصليتين الإحليليتين. البربخ جزء من القنوات والخصية غدة تناسلية. (المحاضرة 6، الشريحة 6)",
+      "figure": "r-glands"
+    },
+    {
+      "q": "A tubule contains several generations of germ cells closely associated with tall supporting cells. What process defines this site?",
+      "options": [
+        "Secretion of prostatic fluid",
+        "Spermatogenesis",
+        "Androgen production by interstitial cells",
+        "Epididymal maturation"
+      ],
+      "answer": 1,
+      "explanation": "تحدث عملية تكوّن النطاف في النبيبات المنوية، حيث تجاور الخلايا المولّدة للنطاف خلايا سيرتولي الداعمة. (المحاضرة 6، الشرائح 6، 9)",
+      "figure": "r-tubule"
+    },
+    {
+      "q": "Which cellular partnership lies within the seminiferous epithelium itself?",
+      "options": [
+        "Spermatogenic cells and Sertoli cells",
+        "Leydig cells and Sertoli cells",
+        "Leydig cells and anterior pituitary cells",
+        "Spermatids and granulosa cells"
+      ],
+      "answer": 0,
+      "explanation": "تحتوي الظهارة على السلالة المنوية وخلايا سيرتولي. تقع خلايا لايديغ في النسيج الخلالي بين النبيبات. (المحاضرة 6، الشرائح 6، 9)",
+      "figure": "r-tubule"
+    },
+    {
+      "q": "Which interval describes human spermatogenesis before considering additional epididymal transit?",
+      "options": [
+        "65–75 days",
+        "90–100 days",
+        "25–35 days",
+        "9–11 days"
+      ],
+      "answer": 0,
+      "explanation": "تستغرق العملية داخل الخصية نحو 65 إلى 75 يوماً. يُحسب زمن النضج في البربخ بصورة منفصلة. (المحاضرة 6، الشرائح 7، 28)",
+      "figure": "r-duration"
+    },
+    {
+      "q": "What preserves long-term sperm production while some descendants enter meiosis?",
+      "options": [
+        "Mitotic division of secondary spermatocytes",
+        "Dedifferentiation of luminal sperm",
+        "Mitotic self-renewal of basal spermatogonia",
+        "Repeated meiosis of all spermatogonia"
+      ],
+      "answer": 2,
+      "explanation": "يبقى جزء من الخلايا المنوية الأم قرب الغشاء القاعدي غير متمايز بعد الانقسام المتساوي فيحفظ مخزوناً لدورات لاحقة. (المحاضرة 6، الشريحة 7)",
+      "figure": "r-tubule"
+    },
+    {
+      "q": "As differentiating germ cells move toward the adluminal compartment, which structure must remodel to allow passage?",
+      "options": [
+        "Endothelium of the testicular artery",
+        "Acrosomal membrane",
+        "Tight junctions between Sertoli cells",
+        "Wall of the vas deferens"
+      ],
+      "answer": 2,
+      "explanation": "يتكوّن الحاجز الدموي الخصوي من وصلات محكمة بين خلايا سيرتولي تعاد ترتيباتها مع انتقال الخلايا النامية نحو اللمعة. (المحاضرة 6، الشرائح 7، 9)",
+      "figure": "r-barrier"
+    },
+    {
+      "q": "A spermatogonium before S phase and a primary spermatocyte after DNA replication differ in which respect?",
+      "options": [
+        "Chromatid number doubles while chromosome number stays 46",
+        "Both cells contain exactly 23 chromatids",
+        "Both cells contain 92 chromosomes",
+        "Chromosome number doubles while DNA content stays fixed"
+      ],
+      "answer": 0,
+      "explanation": "تتضاعف كمية الدنا فتصبح الكروماتيدات 92 بدلاً من 46. يبقى عدد الصبغيات 46 لأن الكروماتيدين الشقيقين مرتبطان. (المحاضرة 6، الشرائح 7، 8)",
+      "figure": "r-dna"
+    },
+    {
+      "q": "Immediately after meiosis I, which chromosome and chromatid counts apply to one human secondary spermatocyte?",
+      "options": [
+        "23 chromosomes and 46 chromatids",
+        "46 chromosomes and 92 chromatids",
+        "23 chromosomes and 23 chromatids",
+        "46 chromosomes and 46 chromatids"
+      ],
+      "answer": 0,
+      "explanation": "ينفصل الصبغيان المتماثلان في الانقسام الأول، ويبقى كل صبغي مؤلفاً من كروماتيدين. لذلك يوجد 23 صبغياً و46 كروماتيداً في كل خلية. (المحاضرة 6، الشريحة 7)",
+      "figure": "r-dna"
+    },
+    {
+      "q": "At which transition does a diploid germ cell first produce haploid daughters?",
+      "options": [
+        "Spermatogonium to primary spermatocyte",
+        "Secondary spermatocyte to spermatids",
+        "Primary to secondary spermatocytes",
+        "Spermatid to spermatozoon"
+      ],
+      "answer": 2,
+      "explanation": "ينخفض عدد المجموعات الصبغية من اثنتين إلى واحدة في الانقسام المنصف الأول عند تكوّن الخليتين المنويتين الثانويتين. (المحاضرة 6، الشرائح 7، 8)",
+      "figure": "r-division"
+    },
+    {
+      "q": "Single chromosomes align at the metaphase plate of a secondary spermatocyte. What separates next?",
+      "options": [
+        "Homologous chromosome pairs",
+        "Two replicated diploid nuclei",
+        "Sister chromatids",
+        "Two acrosomal caps"
+      ],
+      "answer": 2,
+      "explanation": "تصطف الصبغيات منفردة في الطور الاستوائي الثاني ثم ينفصل الكروماتيدان الشقيقان في الطور الانفصالي الثاني. (المحاضرة 6، الشريحة 7)",
+      "figure": "r-dna"
+    },
+    {
+      "q": "Twelve primary spermatocytes complete meiosis I. If only three quarters of the resulting cells complete meiosis II, how many spermatids form?",
+      "options": [
+        "48",
+        "36",
+        "24",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "تنتج أولاً 24 خلية ثانوية. تكمل 18 منها الانقسام الثاني فتعطي كل واحدة طلائع منوية اثنتين، أي 36 بالمجموع. (المحاضرة 6، الشرائح 7، 8)",
+      "figure": "r-division"
+    },
+    {
+      "q": "If C denotes the DNA content of one unreplicated haploid genome, which sequence follows a primary spermatocyte after S phase through both meiotic divisions, per cell?",
+      "options": [
+        "2C → 2C → 1C",
+        "2C → 4C → 2C",
+        "4C → 1C → 1C",
+        "4C → 2C → 1C"
+      ],
+      "answer": 3,
+      "explanation": "تكون الخلية الأولية بعد التضاعف 4C وتتوزع المادة الوراثية على مرحلتين من دون تضاعف بينهما، فتصل الطليعة المنوية إلى 1C. (المحاضرة 6، الشرائح 7، 8)",
+      "figure": "r-dna"
+    },
+    {
+      "q": "In the spermatogenesis diagram, which event precedes the first division and increases genetic diversity?",
+      "options": [
+        "Release of sperm from Sertoli cells",
+        "Separation of sister chromatids in meiosis II",
+        "Crossing over between homologous chromosomes",
+        "Tail elongation in a spermatid"
+      ],
+      "answer": 2,
+      "explanation": "تتزاوج الصبغيات المتماثلة في الطور التمهيدي الأول ويتبادل كروماتيدان غير شقيقين أجزاء من الدنا قبل الانقسام الأول. (المحاضرة 6، الشريحة 8)",
+      "figure": "r-division"
+    },
+    {
+      "q": "Moving from the basal side of the seminiferous epithelium toward its lumen, which sequence is expected?",
+      "options": [
+        "Sperm → spermatid → secondary spermatocyte",
+        "Primary spermatocyte → spermatogonium → sperm",
+        "Spermatid → secondary spermatocyte → spermatogonium",
+        "Spermatogonium → primary spermatocyte → spermatid"
+      ],
+      "answer": 3,
+      "explanation": "توجد الخلايا الأم قرب القاعدة ثم الخلايا المنوية الأولية والثانوية، وتقترب الطلائع والنطاف من اللمعة كلما تقدم النضج. (المحاضرة 6، الشرائح 8، 9)",
+      "figure": "r-tubule"
+    },
+    {
+      "q": "A round haploid cell develops a condensed head and a long tail without dividing. What is this transformation called?",
+      "options": [
+        "Meiosis II",
+        "Spermiogenesis",
+        "Meiosis I",
+        "Spermiation"
+      ],
+      "answer": 1,
+      "explanation": "التحول المنوي هو إعادة تشكيل الطليعة المنوية إلى حيوان منوي ممدود من دون انقسام أو تغيير في الصيغة الصبغية. (المحاضرة 6، الشريحة 9)",
+      "figure": "r-shape"
+    },
+    {
+      "q": "Which event defines spermiation rather than spermiogenesis?",
+      "options": [
+        "Release of sperm from Sertoli cells",
+        "Separation of homologous chromosomes",
+        "Acquisition of motility in the epididymis",
+        "Development of a tail in a round spermatid"
+      ],
+      "answer": 0,
+      "explanation": "يشير مصطلح spermiation إلى انفصال النطاف المتشكلة عن خلايا سيرتولي وتحررها إلى لمعة النبيب. (المحاضرة 6، الشريحة 9)",
+      "figure": "r-release"
+    },
+    {
+      "q": "What provides the initial fluid current carrying newly released sperm toward the testicular ducts?",
+      "options": [
+        "Sertoli cell secretion",
+        "Seminal vesicle secretion",
+        "Prostatic contraction",
+        "Leydig cell secretion of testosterone"
+      ],
+      "answer": 0,
+      "explanation": "تفرز خلايا سيرتولي سائلاً في النبيبات يدفع النطاف المحررة باتجاه قنوات الخصية قبل اكتمال نضج حركتها. (المحاضرة 6، الشريحة 9)",
+      "figure": "r-release"
+    },
+    {
+      "q": "Of 160 round spermatids, 15% fail to complete differentiation. With no other losses, how many sperm form?",
+      "options": [
+        "136",
+        "544",
+        "40",
+        "272"
+      ],
+      "answer": 0,
+      "explanation": "تتحول كل طليعة ناجحة إلى نطفة واحدة من دون انقسام. تنجح 85% من 160، أي 136 نطفة. (المحاضرة 6، الشرائح 8، 9)",
+      "figure": "r-shape"
+    },
+    {
+      "q": "At the daily completion rate quoted in the lecture, how many sperm would finish spermatogenesis in six hours if production were uniform?",
+      "options": [
+        "75 million",
+        "150 million",
+        "1.8 billion",
+        "12.5 million"
+      ],
+      "answer": 0,
+      "explanation": "يقابل معدل 300 مليون يومياً نحو 12.5 مليون في الساعة، فيكتمل خلال ربع اليوم نحو 75 مليوناً. هذا معدل إنتاج وليس عدداً في عينة واحدة. (المحاضرة 6، الشرائح 10، 28)",
+      "figure": "r-duration"
+    },
+    {
+      "q": "A sperm measures 60 µm and its head measures 4.5 µm. Approximately what fraction of its total length is occupied by the head?",
+      "options": [
+        "7.5%",
+        "75%",
+        "13.3%",
+        "4.5%"
+      ],
+      "answer": 0,
+      "explanation": "طول الرأس المذكور 4 إلى 5 ميكرومتر. بقسمة 4.5 على 60 ثم الضرب في 100 نحصل على 7.5%. (المحاضرة 6، الشريحة 10)",
+      "figure": "r-sperm"
+    },
+    {
+      "q": "Which description fits the flattened, pointed sperm head?",
+      "options": [
+        "Diploid nucleus surrounded by a mitochondrial helix",
+        "Centrioles enclosed by a digestive cap and no nucleus",
+        "Highly condensed haploid nucleus partly covered by an enzyme-rich cap",
+        "Haploid nucleus with all 23 chromosomes still duplicated"
+      ],
+      "answer": 2,
+      "explanation": "يحتوي الرأس على نواة ذات 23 صبغياً مكثفاً تغطي القلنسوة الأكروسومية الثلثين الأماميين منها تقريباً. (المحاضرة 6، الشريحة 10)",
+      "figure": "r-head"
+    },
+    {
+      "q": "Which structure forms a cap over the anterior two thirds of the sperm nucleus?",
+      "options": [
+        "Centriole",
+        "End piece",
+        "Acrosome",
+        "Mitochondrial sheath"
+      ],
+      "answer": 2,
+      "explanation": "الأكروسوم حويصلة تغطي الجزء الأمامي من النواة وتحتوي إنزيمات تسهم في اجتياز الأغلفة المحيطة بالبويضة. (المحاضرة 6، الشريحة 10)",
+      "figure": "r-head"
+    },
+    {
+      "q": "Which pair of substances facilitates penetration of the oocyte coverings rather than ATP generation?",
+      "options": [
+        "Progesterone and hyaluronidase",
+        "Hyaluronidase and proteases",
+        "Androgen-binding protein and testosterone",
+        "ATP synthase and inhibin"
+      ],
+      "answer": 1,
+      "explanation": "يحتوي الأكروسوم على الهيالورونيداز وإنزيمات حالّة للبروتين تساعد في اجتياز محيط البويضة الثانوية. (المحاضرة 6، الشريحة 10)",
+      "figure": "r-head"
+    },
+    {
+      "q": "Which order follows the four subdivisions of the tail from head to tip?",
+      "options": [
+        "Neck → principal piece → middle piece → end piece",
+        "Neck → middle piece → end piece → principal piece",
+        "Neck → middle piece → principal piece → end piece",
+        "Middle piece → neck → principal piece → end piece"
+      ],
+      "answer": 2,
+      "explanation": "يبدأ الذيل بالعنق ثم القطعة الوسطى الغنية بالميتوكندريا فالقطعة الرئيسية الطويلة وينتهي بالقطعة الطرفية المستدقة. (المحاضرة 6، الشريحة 10)",
+      "figure": "r-sperm"
+    },
+    {
+      "q": "Which region contains the centriolar apparatus associated with organization of the tail microtubules?",
+      "options": [
+        "Anterior nuclear cap",
+        "Tapering end piece",
+        "Principal piece",
+        "Constricted neck"
+      ],
+      "answer": 3,
+      "explanation": "يقع العنق المتضيّق خلف الرأس مباشرة ويحوي المريكزات المرتبطة بتنظيم الأنابيب الدقيقة للذيل. (المحاضرة 6، الشريحة 10)",
+      "figure": "r-sperm"
+    },
+    {
+      "q": "Which structural specialization supplies ATP for locomotion and other metabolic work?",
+      "options": [
+        "Centrioles in the neck",
+        "Mitochondria in the middle piece",
+        "Condensed chromatin in the head",
+        "Enzymes under the acrosomal cap"
+      ],
+      "answer": 1,
+      "explanation": "تلتف الميتوكندريا حول محور القطعة الوسطى وتساهم في توفير الطاقة للحركة والاستقلاب. (المحاضرة 6، الشريحة 10)",
+      "figure": "r-mid"
+    },
+    {
+      "q": "A defect affects the longest region of the tail but spares the terminal taper. Which region is affected?",
+      "options": [
+        "Principal piece",
+        "Neck",
+        "Middle piece",
+        "End piece"
+      ],
+      "answer": 0,
+      "explanation": "القطعة الرئيسية هي الأطول بين أجزاء الذيل، بينما تمثل القطعة النهائية الطرف الدقيق المستدق. (المحاضرة 6، الشريحة 10)",
+      "figure": "r-sperm"
+    },
+    {
+      "q": "At puberty, which signal increases upstream of both pituitary gonadotropins?",
+      "options": [
+        "Hypothalamic GnRH",
+        "Testicular FSH",
+        "Pituitary GnRH",
+        "Hypothalamic LH"
+      ],
+      "answer": 0,
+      "explanation": "يزداد إفراز الهرمون المطلق لموجّهات الغدد التناسلية من الخلايا العصبية الإفرازية في الوطاء فينشط النخامى الأمامية. (المحاضرة 6، الشريحة 11)",
+      "figure": "r-axis"
+    },
+    {
+      "q": "Which cells convert GnRH arriving in portal blood into systemic LH and FSH signals?",
+      "options": [
+        "Posterior pituitary nerve endings",
+        "Anterior pituitary gonadotrophs",
+        "Testicular Leydig cells",
+        "Hypothalamic neurosecretory cells"
+      ],
+      "answer": 1,
+      "explanation": "تستقبل الخلايا الموجّهة للغدد التناسلية في الفص الأمامي للنخامى إشارة GnRH وتفرز LH وFSH إلى الدوران العام. (المحاضرة 6، الشرائح 11، 13)",
+      "figure": "r-axis"
+    },
+    {
+      "q": "A steroid-producing cell sits between two seminiferous tubules. Which input and product fit its location?",
+      "options": [
+        "LH and androgen-binding protein",
+        "FSH and inhibin",
+        "LH and testosterone",
+        "GnRH and FSH"
+      ],
+      "answer": 2,
+      "explanation": "توجد خلايا لايديغ في النسيج الخلالي بين النبيبات وتستجيب للهرمون اللوتيني بإفراز التستوستيرون. (المحاضرة 6، الشريحة 11)",
+      "figure": "r-interstitial"
+    },
+    {
+      "q": "Which property explains how the principal testicular androgen reaches interstitial fluid after synthesis?",
+      "options": [
+        "It is a cholesterol-derived lipid-soluble steroid",
+        "It requires ABP to cross the Leydig cell membrane",
+        "It is a gonadotropin stored in secretory granules",
+        "It is a peptide released only by exocytosis"
+      ],
+      "answer": 0,
+      "explanation": "يُصنّع التستوستيرون من الكوليسترول وتسمح ذوبانيته الدهنية بانتشاره عبر الغشاء إلى السائل الخلالي ثم الدم. (المحاضرة 6، الشريحة 11)",
+      "figure": "r-diffusion"
+    },
+    {
+      "q": "Rising testosterone acts directly at which two regulatory sites in the lecture model?",
+      "options": [
+        "GnRH neurons and pituitary gonadotrophs",
+        "Leydig cells and sperm heads only",
+        "Posterior pituitary and adrenal medulla",
+        "Sertoli cells and epididymal cells only"
+      ],
+      "answer": 0,
+      "explanation": "يثبط التستوستيرون إطلاق GnRH من الوطاء وإفراز LH من النخامى الأمامية، فيضعف تحفيز الخصية على إنتاج المزيد. (المحاضرة 6، الشرائح 11، 13)",
+      "figure": "r-feedback"
+    },
+    {
+      "q": "Why is the effect of FSH on spermatogenesis described as indirect?",
+      "options": [
+        "It is converted to testosterone inside germ cells",
+        "It activates Sertoli cells that support germ cells",
+        "It binds the sperm head to initiate meiosis",
+        "It directly stimulates interstitial Leydig cells"
+      ],
+      "answer": 1,
+      "explanation": "يتوسط تأثير FSH تنشيط خلايا سيرتولي التي تهيئ البيئة المناسبة لنمو الخلايا المنوية. (المحاضرة 6، الشرائح 12، 13)",
+      "figure": "r-support"
+    },
+    {
+      "q": "Which pair acts synergistically on Sertoli cells to increase ABP secretion?",
+      "options": [
+        "FSH and testosterone",
+        "GnRH and LH",
+        "LH and inhibin",
+        "Testosterone and inhibin"
+      ],
+      "answer": 0,
+      "explanation": "يعمل FSH والتستوستيرون معاً على سيرتولي لتحفيز إفراز البروتين الرابط للأندروجين الذي يساعد في إبقاء تركيز الأندروجين موضعياً مرتفعاً. (المحاضرة 6، الشريحة 12)",
+      "figure": "r-support"
+    },
+    {
+      "q": "Which Sertoli product is described as entering the tubular lumen and fluid around developing germ cells to bind androgen?",
+      "options": [
+        "DHT",
+        "Inhibin",
+        "ABP",
+        "LH"
+      ],
+      "answer": 2,
+      "explanation": "يرتبط ABP بالأندروجين في السائل النبيبي وحول الخلايا المنوية. أما الإنهيبين فوظيفته الصماوية الأساسية كبح FSH. (المحاضرة 6، الشريحة 12)",
+      "figure": "r-tubule"
+    },
+    {
+      "q": "Which testicular signal selectively restrains pituitary FSH in the feedback diagram?",
+      "options": [
+        "LH from Leydig cells",
+        "Inhibin from Leydig cells",
+        "Inhibin from Sertoli cells",
+        "ABP from Sertoli cells"
+      ],
+      "answer": 2,
+      "explanation": "الإنهيبين هرمون بروتيني تفرزه خلايا سيرتولي ويثبط خصوصاً إفراز FSH من النخامى الأمامية. (المحاضرة 6، الشرائح 12، 13)",
+      "figure": "r-feedback"
+    },
+    {
+      "q": "Why can a defect in a single intracellular receptor impair responses to both testosterone and dihydrotestosterone?",
+      "options": [
+        "Both require the FSH receptor on the cell surface",
+        "Both act through the GnRH receptor",
+        "Both must bind circulating inhibin first",
+        "Both activate the same androgen receptor"
+      ],
+      "answer": 3,
+      "explanation": "يرتبط الهرمونان بالمستقبل الأندروجيني نفسه، ويؤثر المركّب المنشط في التعبير الجيني داخل النواة. (المحاضرة 6، الشريحة 12)",
+      "figure": "r-receptor"
+    },
+    {
+      "q": "Which prenatal assignment best distinguishes testosterone from DHT?",
+      "options": [
+        "DHT promotes neither duct nor external development",
+        "FSH supports male ducts, inhibin supports external genitalia",
+        "Testosterone supports male internal ducts, DHT supports external genital development",
+        "DHT supports internal ducts, testosterone alone forms external genitalia"
+      ],
+      "answer": 2,
+      "explanation": "يسهم التستوستيرون في تطور القنوات التناسلية الذكرية ونزول الخصيتين، ويؤدي ثنائي هيدروتستوستيرون دوراً رئيسياً في تطور الأعضاء الخارجية. (المحاضرة 6، الشريحة 12)",
+      "figure": "r-receptor"
+    },
+    {
+      "q": "Which pair of prenatal events is linked to testosterone in the lecture?",
+      "options": [
+        "External differentiation alone and follicular growth",
+        "Implantation and formation of the corpus luteum",
+        "Male duct development and testicular descent",
+        "Ovulation and testicular descent"
+      ],
+      "answer": 2,
+      "explanation": "تربط الشريحة التستوستيرون بتمايز القنوات الذكرية والمساهمة في نزول الخصيتين، مع مشاركة عوامل أخرى في النزول. (المحاضرة 6، الشريحة 12)",
+      "figure": "r-receptor"
+    },
+    {
+      "q": "Which pubertal change meets the definition of a secondary sex characteristic?",
+      "options": [
+        "Production of haploid germ cells",
+        "Transport of sperm through ducts",
+        "Enlargement of the testes themselves",
+        "Deepening of the voice"
+      ],
+      "answer": 3,
+      "explanation": "تتطور الصفات الثانوية مثل غلظة الصوت مع تأثير الأندروجينات عند البلوغ ولا تؤدي دوراً مباشراً في إنتاج الأمشاج أو نقلها. (المحاضرة 6، الشرائح 12، 29)",
+      "figure": "r-effects"
+    },
+    {
+      "q": "Which statement links the sexual and metabolic actions of androgens correctly?",
+      "options": [
+        "They act only on reproductive ducts after puberty",
+        "They affect libido only in men and inhibit protein synthesis",
+        "They stimulate protein breakdown and block sperm formation",
+        "They contribute to libido in both sexes and stimulate protein synthesis"
+      ],
+      "answer": 3,
+      "explanation": "تسهم الأندروجينات في الرغبة الجنسية لدى الجنسين وتدعم تكوّن النطاف وبناء البروتين. وتعد قشرة الكظر مصدراً مهماً لطلائع الأندروجينات لدى الإناث. (المحاضرة 6، الشريحة 12)",
+      "figure": "r-effects"
+    },
+    {
+      "q": "Which extraovarian tissue supplies androgen precursors that contribute to androgen activity in females?",
+      "options": [
+        "Thyroid follicles",
+        "Adrenal medulla",
+        "Posterior pituitary",
+        "Adrenal cortex"
+      ],
+      "answer": 3,
+      "explanation": "تفرز قشرة الكظر طلائع أندروجينية مثل DHEA. تسهم المبايض والتحويلات المحيطية أيضاً في النشاط الأندروجيني. (المحاضرة 6، الشريحة 12)",
+      "figure": "r-effects"
+    },
+    {
+      "q": "After testosterone rises, which changes are expected in portal blood and systemic blood, respectively?",
+      "options": [
+        "Higher GnRH and higher LH",
+        "Higher GnRH and lower LH",
+        "Lower LH and higher GnRH",
+        "Lower GnRH and lower LH"
+      ],
+      "answer": 3,
+      "explanation": "ينقص GnRH في الدم البابي المتجه للنخامى ثم ينقص LH في الدم العام، فيقل تنبيه خلايا لايديغ. (المحاضرة 6، الشرائح 13، 14)",
+      "figure": "r-feedback"
+    },
+    {
+      "q": "In the testosterone homeostasis diagram, which cells are the final effectors that reduce hormone output?",
+      "options": [
+        "Leydig cells",
+        "Anterior pituitary gonadotrophs",
+        "Hypothalamic GnRH neurons",
+        "Sertoli cells"
+      ],
+      "answer": 0,
+      "explanation": "تمثل خلايا لايديغ المنفذ الأخير للحلقة، إذ تخفض إنتاج التستوستيرون عند انخفاض LH فيعود التركيز نحو مستواه المعتاد. (المحاضرة 6، الشريحة 14)",
+      "figure": "r-axis"
+    },
+    {
+      "q": "In the diagram, which site is usually reached by the ovulated cell before it enters the uterine cavity?",
+      "options": [
+        "Uterine tube",
+        "Ovarian ligament",
+        "Vagina",
+        "Cervical canal"
+      ],
+      "answer": 0,
+      "explanation": "تلتقط أهداب البوق البويضة الثانوية عادة بعد الإباضة، ويساعد البوق في نقلها باتجاه جوف الرحم. (المحاضرة 6، الشرائح 15، 16)",
+      "figure": "r-female"
+    },
+    {
+      "q": "Starting at the uterine cavity and moving outward through the body of the uterus, which sequence is correct?",
+      "options": [
+        "Perimetrium → myometrium → endometrium",
+        "Endometrium → perimetrium → myometrium",
+        "Myometrium → endometrium → perimetrium",
+        "Endometrium → myometrium → perimetrium"
+      ],
+      "answer": 3,
+      "explanation": "تبطن الرحم من الداخل البطانة الرحمية، تليها الطبقة العضلية ثم الغطاء المصلي الخارجي في المنطقة المرسومة. (المحاضرة 6، الشرائح 15، 18)",
+      "figure": "r-wall"
+    },
+    {
+      "q": "Which endometrial layer is most closely associated with cyclic changes in spiral arterioles?",
+      "options": [
+        "Myometrium",
+        "Perimetrium",
+        "Stratum functionalis",
+        "Stratum basalis"
+      ],
+      "answer": 2,
+      "explanation": "تصل الشُرينات الحلزونية إلى الطبقة الوظيفية التي تتبدل وتنسلخ، فيما تغذي الشُرينات المستقيمة الطبقة القاعدية الباقية. (المحاضرة 6، الشريحة 15)",
+      "figure": "r-lining"
+    },
+    {
+      "q": "Which vessel sequence carries blood from a uterine artery toward the endometrium before the straight and spiral arterioles branch off?",
+      "options": [
+        "Radial arteries then arcuate arteries",
+        "Arcuate arteries then radial arteries",
+        "Straight arterioles then uterine veins",
+        "Spiral arterioles then arcuate arteries"
+      ],
+      "answer": 1,
+      "explanation": "تتفرع الشرايين المقوسة من الشريان الرحمي وتعطي فروعاً شعاعية تتجه نحو البطانة وتتفرع إلى شُرينات مستقيمة وحلزونية. (المحاضرة 6، الشريحة 15)",
+      "figure": "r-wall"
+    },
+    {
+      "q": "Which pair bounds the cervical canal when traced from the uterine cavity toward the vagina?",
+      "options": [
+        "Internal os then external os",
+        "Fimbriae then isthmus of the tube",
+        "External os then internal os",
+        "Ureter then uterine artery"
+      ],
+      "answer": 0,
+      "explanation": "يمر المسار من جوف الرحم عبر الفوهة الداخلية إلى قناة عنق الرحم ومنها عبر الفوهة الخارجية إلى المهبل. (المحاضرة 6، الشرائح 16، 18)",
+      "figure": "r-cervix"
+    },
+    {
+      "q": "Which structure normally provides a narrow passage for menstrual outflow and also directs sperm into the uterus?",
+      "options": [
+        "Vaginal opening",
+        "Cervix",
+        "Broad ligament",
+        "Ovarian cortex"
+      ],
+      "answer": 1,
+      "explanation": "عنق الرحم هو الجزء السفلي الضيق من الرحم. تسمح قناته بمرور دم الحيض إلى الخارج وبصعود النطاف في الاتجاه المعاكس. (المحاضرة 6، الشريحة 16)",
+      "figure": "r-cervix"
+    },
+    {
+      "q": "Which muscular canal forms the final route for menstrual flow and also functions as the birth canal?",
+      "options": [
+        "Uterine cavity",
+        "Fallopian tube",
+        "Ureter",
+        "Vagina"
+      ],
+      "answer": 3,
+      "explanation": "يتصل المهبل بعنق الرحم ويسمح بخروج الحيض ويعمل قناةً للولادة. (المحاضرة 6، الشرائح 16، 29)",
+      "figure": "r-female"
+    },
+    {
+      "q": "Which paired, almond-shaped pelvic structures have both oocyte-related and steroid-producing functions?",
+      "options": [
+        "Ovaries",
+        "Ovarian ligaments",
+        "Uterine tubes",
+        "Uterine horns"
+      ],
+      "answer": 0,
+      "explanation": "يقع المبيضان على جانبي الرحم وتنمو فيهما الخلايا البيضية وتُفرز منهما الهرمونات المبيضية. (المحاضرة 6، الشريحة 16)",
+      "figure": "r-gonads"
+    },
+    {
+      "q": "Which pair describes the two concurrent components of a reproductive cycle in a nonpregnant adult?",
+      "options": [
+        "Endometrial maturation in the ovary and oogenesis in the uterus",
+        "Tubal implantation and cervical follicle development",
+        "Oocyte maturation in the ovary and preparation of the endometrium",
+        "Follicle maturation followed by a separate month of uterine change"
+      ],
+      "answer": 2,
+      "explanation": "تحدث تغيرات المبيض والبطانة بالتوازي خلال دورة تقارب شهراً، وتنسقها هرمونات الوطاء والنخامى والمبيض. (المحاضرة 6، الشريحة 17)",
+      "figure": "r-cycles"
+    },
+    {
+      "q": "Which observation belongs specifically to the ovarian cycle rather than to the uterine cycle?",
+      "options": [
+        "Luteinization of the ruptured follicle",
+        "Regrowth of the stratum functionalis",
+        "Shedding of superficial uterine tissue",
+        "Coiling of endometrial glands"
+      ],
+      "answer": 0,
+      "explanation": "تتحول بقايا الجريب بعد الإباضة داخل المبيض إلى جسم أصفر. أما نمو البطانة وتبدل غددها وانسلاخها فتحدث في الرحم. (المحاضرة 6، الشرائح 17، 27)",
+      "figure": "r-cycles"
+    },
+    {
+      "q": "A single hypothalamic signal coordinates the pituitary input to both ovarian and uterine cycles. Which sequence describes its route?",
+      "options": [
+        "GnRH → anterior pituitary → FSH and LH",
+        "GnRH → posterior pituitary → estrogen and LH",
+        "FSH → hypothalamus → GnRH and estrogen",
+        "LH → ovarian cortex → pituitary GnRH"
+      ],
+      "answer": 0,
+      "explanation": "يحفز GnRH الوطائي النخامى الأمامية على إفراز موجّهَي الغدد التناسلية اللذين ينظمان المبيض، وتؤثر هرموناته في الرحم. (المحاضرة 6، الشرائح 18، 21)",
+      "figure": "r-axis"
+    },
+    {
+      "q": "For a recruited follicular cohort, how are the gonadotropin roles divided in the lecture model?",
+      "options": [
+        "LH and FSH act only after ovulation",
+        "FSH maintains the corpus luteum and LH suppresses growth",
+        "FSH promotes initial growth and LH supports further development",
+        "LH recruits the cohort and FSH triggers rupture alone"
+      ],
+      "answer": 2,
+      "explanation": "يساعد FSH على نمو الجريبات المستجيبة له، ويدعم LH تطورها اللاحق ويحفز الإباضة عند حدوث الذروة. (المحاضرة 6، الشرائح 18، 19)",
+      "figure": "r-follicles"
+    },
+    {
+      "q": "Which cellular conversion explains the estrogen response of a follicle to FSH when androgen substrate is available?",
+      "options": [
+        "Theca cells convert FSH into progesterone",
+        "Granulosa cells convert estrogen to LH",
+        "The oocyte converts inhibin into estrogen",
+        "Granulosa cells convert androgens to estrogens"
+      ],
+      "answer": 3,
+      "explanation": "ينشّط FSH إنزيم الأروماتاز في الخلايا الحبيبية فتتحول الأندروجينات المتاحة إلى إستروجينات. (المحاضرة 6، الشرائح 19، 29)",
+      "figure": "r-granulosa"
+    },
+    {
+      "q": "How can both LH and FSH support follicular estrogen synthesis through complementary cell functions?",
+      "options": [
+        "FSH forms oocytes from theca cells and LH aromatizes inhibin",
+        "LH produces estrogen in the pituitary and FSH releases it",
+        "LH supports thecal androgen supply and FSH promotes granulosa aromatization",
+        "Both hormones are converted directly into estrogen"
+      ],
+      "answer": 2,
+      "explanation": "ينبه LH خلايا الغلاف الداخلي لتوفير الأندروجينات، وتحوّلها الخلايا الحبيبية إلى إستروجينات بتأثير FSH، فيتكامل عمل الخليتين. (المحاضرة 6، الشرائح 18، 19)",
+      "figure": "r-granulosa"
+    },
+    {
+      "q": "Which part of the ovary in the sectional diagram contains the sequence of developing follicles near the surface?",
+      "options": [
+        "Ovarian medulla",
+        "Broad ligament",
+        "Uterine isthmus",
+        "Ovarian cortex"
+      ],
+      "answer": 3,
+      "explanation": "تتوزع الجريبات بمراحلها في القشرة المحيطية للمبيض، في حين يشغل اللب المنطقة المركزية الغنية بالأوعية. (المحاضرة 6، الشريحة 19)",
+      "figure": "r-ovary"
+    },
+    {
+      "q": "Which hormone both triggers midcycle follicular rupture and supports the resulting endocrine tissue?",
+      "options": [
+        "LH",
+        "FSH",
+        "Relaxin",
+        "Inhibin"
+      ],
+      "answer": 0,
+      "explanation": "تطلق طفرة LH الإباضة ثم تحفز تحوّل خلايا الجريب إلى خلايا لوتينية وتدعم إفراز الجسم الأصفر. (المحاضرة 6، الشرائح 19، 21)",
+      "figure": "r-luteum"
+    },
+    {
+      "q": "Which ovarian hormone group supports the development and maintenance of reproductive structures, breast development and female secondary sex characteristics?",
+      "options": [
+        "Estrogens",
+        "Gonadotropins",
+        "Relaxins",
+        "Inhibins"
+      ],
+      "answer": 0,
+      "explanation": "تدعم الإستروجينات نمو الأعضاء التناسلية والثديين والصفات الجنسية الثانوية الأنثوية واستمرارها. (المحاضرة 6، الشريحة 20)",
+      "figure": "r-effects"
+    },
+    {
+      "q": "Which metabolic combination is attributed to estrogens in the lecture?",
+      "options": [
+        "Reduced bone strength and higher protein synthesis",
+        "Protein anabolism with hGH synergy and lower blood cholesterol",
+        "Protein catabolism with hGH synergy and lower cholesterol",
+        "Suppression of bone formation and increased cholesterol"
+      ],
+      "answer": 1,
+      "explanation": "تذكر المحاضرة تآزر الإستروجينات مع هرمون النمو في بناء البروتين ودعم العظم، وتصف أثراً خافضاً للكوليسترول إجمالاً. (المحاضرة 6، الشرائح 20، 30)",
+      "figure": "r-effects"
+    },
+    {
+      "q": "Under moderate estrogen exposure outside the preovulatory surge, which set of signals is inhibited in the lecture model?",
+      "options": [
+        "LH and hCG only",
+        "GnRH, LH and FSH",
+        "GnRH alone",
+        "FSH alone"
+      ],
+      "answer": 1,
+      "explanation": "يؤدي التركيز المعتدل من الإستروجين إلى تغذية راجعة سلبية على الوطاء والنخامى، فيقل GnRH وLH وFSH. (المحاضرة 6، الشرائح 20، 21)",
+      "figure": "r-feedback"
+    },
+    {
+      "q": "In a nonpregnant cycle after ovulation, what is the main source of progesterone?",
+      "options": [
+        "Anterior pituitary",
+        "Corpus albicans",
+        "Primordial follicle",
+        "Corpus luteum"
+      ],
+      "answer": 3,
+      "explanation": "يصبح الجسم الأصفر بعد الإباضة المصدر الرئيسي للبروجسترون خلال الطور الأصفري، ثم يضعف إفرازه عند الضمور. (المحاضرة 6، الشريحة 20)",
+      "figure": "r-luteum"
+    },
+    {
+      "q": "Which hormone cooperates with estrogens to maintain a receptive endometrium and prepare mammary tissue for milk secretion?",
+      "options": [
+        "FSH",
+        "Inhibin",
+        "Progesterone",
+        "GnRH"
+      ],
+      "answer": 2,
+      "explanation": "يشترك البروجسترون مع الإستروجين في تهيئة البطانة للانغراس والمحافظة عليها وتجهيز الغدد الثديية للإفراز لاحقاً. (المحاضرة 6، الشرائح 20، 30)",
+      "figure": "r-implant"
+    },
+    {
+      "q": "High progesterone is specifically described as suppressing which hypothalamic–pituitary pair?",
+      "options": [
+        "FSH and relaxin",
+        "GnRH and hCG",
+        "LH and inhibin",
+        "GnRH and LH"
+      ],
+      "answer": 3,
+      "explanation": "يثبط ارتفاع البروجسترون إفراز GnRH الوطائي وLH النخامي، فيحد من ظهور طفرة إباضية أخرى خلال الطور الأصفري. (المحاضرة 6، الشرائح 20، 21)",
+      "figure": "r-feedback"
+    },
+    {
+      "q": "Which luteal product is linked in the lecture to a quieter uterus through inhibition of myometrial contractions?",
+      "options": [
+        "Inhibin",
+        "Relaxin",
+        "FSH",
+        "LH"
+      ],
+      "answer": 1,
+      "explanation": "يساعد الريلاكسين الذي يفرزه الجسم الأصفر على خفض تقلص العضلة الرحمية، ما قد يساعد على تهيئة ظروف الانغراس. (المحاضرة 6، الشريحة 20)",
+      "figure": "r-muscle"
+    },
+    {
+      "q": "Which late-pregnancy combination is associated with relaxin in the lecture?",
+      "options": [
+        "A more flexible pubic symphysis and cervical softening",
+        "A rigid pubic symphysis and cervical closure",
+        "An LH surge and formation of a new corpus luteum",
+        "Loss of the uterine lining and follicle recruitment"
+      ],
+      "answer": 0,
+      "explanation": "يزيد الريلاكسين مرونة الارتفاق العاني وقد يساهم في تليين عنق الرحم وتوسّعه قرب الولادة. (المحاضرة 6، الشرائح 20، 30)",
+      "figure": "r-cervix"
+    },
+    {
+      "q": "Which hormone has a follicular granulosa source before ovulation, a luteal source afterward and a selective inhibitory effect on FSH?",
+      "options": [
+        "GnRH",
+        "Relaxin",
+        "Inhibin",
+        "LH"
+      ],
+      "answer": 2,
+      "explanation": "تفرز الخلايا الحبيبية في الجريبات النامية ثم خلايا الجسم الأصفر الإنهيبين الذي يثبط إفراز FSH من النخامى. (المحاضرة 6، الشرائح 20، 21)",
+      "figure": "r-granulosa"
+    },
+    {
+      "q": "Which source is identified in the lecture as an additional producer of relaxin during pregnancy, alongside its role in maternal–fetal exchange?",
+      "options": [
+        "Anterior pituitary",
+        "Corpus albicans",
+        "Endometrial spiral arterioles",
+        "Placenta"
+      ],
+      "answer": 3,
+      "explanation": "تذكر الشريحة المشيمة مصدراً للريلاكسين خلال الحمل. ويظل الجسم الأصفر مصدراً رئيسياً للريلاكسين في دم الأم لدى الإنسان. (المحاضرة 6، الشريحة 20)",
+      "figure": "r-implant"
+    },
+    {
+      "q": "In the illustrated 28-day cycle, which event establishes day 1 and begins the first five-day phase?",
+      "options": [
+        "Peak of progesterone",
+        "Onset of menstrual bleeding",
+        "Rupture of the Graafian follicle",
+        "Peak of the LH surge"
+      ],
+      "answer": 1,
+      "explanation": "يُعد أول يوم لنزول الحيض اليوم الأول للدورة، وتمثل الأيام الخمسة الأولى طور الحيض في النموذج المرسوم. (المحاضرة 6، الشرائح 22، 27)",
+      "figure": "r-calendar"
+    },
+    {
+      "q": "Why can the follicle that ovulates this month have begun developing several cycles earlier?",
+      "options": [
+        "Early follicular development can take several months",
+        "The luteal phase lasts several months in every cycle",
+        "Oocytes enter the uterus before follicular maturation",
+        "A mature Graafian follicle remains unchanged for a year"
+      ],
+      "answer": 0,
+      "explanation": "يمتد التطور المبكر للجريبات عدة أشهر. يدعم FSH نمو مجموعة جريبات مستجيبة في الدورة الحالية بعد مراحل مبكرة أطول. (المحاضرة 6، الشريحة 22)",
+      "figure": "r-follicles"
+    },
+    {
+      "q": "What does the 50–150 mL range given on the menstrual slide describe?",
+      "options": [
+        "Fluid from the ovarian antrum alone",
+        "Volume of the retained basal layer",
+        "Pure blood loss alone",
+        "The combined volume of menstrual discharge"
+      ],
+      "answer": 3,
+      "explanation": "يصف الرقم في الشريحة الحجم الكلي لمزيج دم الحيض والسائل النسيجي والمخاط والخلايا الظهارية المطروحة، فلا يُستعمل وحده لتقدير فقد الدم الصافي. (المحاضرة 6، الشريحة 22)",
+      "figure": "r-flow"
+    },
+    {
+      "q": "Which sequence links luteal regression to reduced oxygen delivery in the functional endometrium?",
+      "options": [
+        "Steroid rise → prostaglandin release → spiral arteriole dilation",
+        "FSH decline → straight arteriole dilation → ischemia",
+        "Steroid decline → prostaglandin release → spiral arteriole constriction",
+        "LH surge → basal layer loss → increased oxygen delivery"
+      ],
+      "answer": 2,
+      "explanation": "يحفز انخفاض الإستروجين والبروجسترون إفراز البروستاغلاندينات فتتضيق الشُرينات الحلزونية ويقل وصول الأكسجين للطبقة الوظيفية. (المحاضرة 6، الشريحة 22)",
+      "figure": "r-artery"
+    },
+    {
+      "q": "Which tissue compartment ordinarily survives menstruation to provide a regenerative source?",
+      "options": [
+        "Stratum functionalis",
+        "Stratum basalis",
+        "Entire superficial gland network",
+        "Entire premenstrual endometrium"
+      ],
+      "answer": 1,
+      "explanation": "تنسلخ الطبقة الوظيفية وتبقى القاعدة بما فيها الأجزاء العميقة للغدد لإعادة بناء البطانة. (المحاضرة 6، الشريحة 22)",
+      "figure": "r-lining"
+    },
+    {
+      "q": "Which route carries shed epithelial cells from the uterine cavity to the exterior?",
+      "options": [
+        "Vagina then cervix",
+        "Ureter then urethra",
+        "Cervix then vagina",
+        "Uterine tube then ovary"
+      ],
+      "answer": 2,
+      "explanation": "يعبر محتوى الحيض قناة عنق الرحم ثم المهبل إلى الخارج، وهو الاتجاه المعاكس لصعود النطاف عبر العنق. (المحاضرة 6، الشريحة 22)",
+      "figure": "r-flow"
+    },
+    {
+      "q": "A 3 mm endometrium at the end of menses doubles in thickness during repair. Which measurement and phase fit this example?",
+      "options": [
+        "12 mm in the menstrual phase",
+        "1.5 mm immediately before ovulation",
+        "6 mm in the secretory phase",
+        "6 mm in the proliferative phase"
+      ],
+      "answer": 3,
+      "explanation": "تتراوح السماكة بعد الانسلاخ في نموذج المحاضرة بين 2 و5 ملم. مضاعفة 3 ملم تعطي 6 ملم ضمن مجال الطور التكاثري البالغ 4 إلى 10 ملم. (المحاضرة 6، الشرائح 22، 23)",
+      "figure": "r-thickness"
+    },
+    {
+      "q": "What usually distinguishes one follicle by approximately day 6 of the illustrated cycle?",
+      "options": [
+        "It has stopped estrogen secretion",
+        "It has already released its secondary oocyte",
+        "Its granulosa cells have turned into a corpus albicans",
+        "It has outgrown the other recruited follicles"
+      ],
+      "answer": 3,
+      "explanation": "يتفوق جريب واحد عادة في النمو بحلول اليوم السادس تقريباً ويصبح الجريب المهيمن، وتبقى الإباضة حدثاً لاحقاً. (المحاضرة 6، الشريحة 23)",
+      "figure": "r-dominant"
+    },
+    {
+      "q": "Which causal chain explains why most recruited follicles do not reach ovulation in a typical single-ovulation cycle?",
+      "options": [
+        "Estrogen and inhibin raise FSH, triggering rupture",
+        "Falling inhibin suppresses FSH, causing atresia",
+        "Estrogen and inhibin lower FSH, favoring atresia",
+        "Higher progesterone raises FSH, selecting one follicle"
+      ],
+      "answer": 2,
+      "explanation": "يخفض الإستروجين والإنهيبين الصادران من الجريب المهيمن إفراز FSH فتتراجع الجريبات الأقل قدرة على الاستمرار وتدخل في الرتق. (المحاضرة 6، الشريحة 23)",
+      "figure": "r-dominant"
+    },
+    {
+      "q": "What directly creates the blister-like bulge of the mature follicle on the ovarian surface?",
+      "options": [
+        "Formation of a corpus albicans",
+        "Expansion of the fluid-filled antrum",
+        "Contraction of the myometrium",
+        "Thickening of the uterine basalis"
+      ],
+      "answer": 1,
+      "explanation": "يتسع الجوف الجريبي الممتلئ بالسائل فتبرز المنطقة التي تضم الجريب الناضج على سطح المبيض. (المحاضرة 6، الشريحة 23)",
+      "figure": "r-ovary"
+    },
+    {
+      "q": "Which combination most closely matches the preovulatory Graafian follicle in the lecture?",
+      "options": [
+        "Diameter over 20 mm with complete loss of the antrum",
+        "Diameter below 2 mm with maximal progesterone output",
+        "Diameter below 5 mm with a central luteal clot",
+        "Diameter over 20 mm with increasing estrogen output"
+      ],
+      "answer": 3,
+      "explanation": "يستمر الجريب المهيمن في النمو وزيادة إفراز الإستروجين وقد يتجاوز قطره 20 ملم عند اكتمال النضج وفق وصف الشريحة. (المحاضرة 6، الشريحة 23)",
+      "figure": "r-follicles"
+    },
+    {
+      "q": "What is the cellular basis for calling the uterine interval before ovulation the proliferative phase?",
+      "options": [
+        "Progesterone-driven meiosis replaces the basalis",
+        "Estrogen stimulates glycogen release without mitosis",
+        "Relaxin stimulates proliferation of the myometrium",
+        "Estrogen-driven mitosis restores the functionalis"
+      ],
+      "answer": 3,
+      "explanation": "ينبه الإستروجين انقسام خلايا الطبقة القاعدية انقساماً متساوياً فتعيد تكوين الطبقة الوظيفية بعد الحيض. (المحاضرة 6، الشريحة 23)",
+      "figure": "r-repair"
+    },
+    {
+      "q": "Which gland and arterial pattern fits the regenerating preovulatory endometrium?",
+      "options": [
+        "Tortuous glycogen-secreting glands with maximal thickness",
+        "Short straight glands with lengthening, coiling arterioles",
+        "A luteal clot within every gland",
+        "Absent basal glands with destroyed straight arterioles"
+      ],
+      "answer": 1,
+      "explanation": "تظهر غدد قصيرة مستقيمة في طور الإصلاح وتطول الشُرينات وتلتف مع دخولها إلى الطبقة الوظيفية المتجددة. (المحاضرة 6، الشريحة 23)",
+      "figure": "r-repair"
+    },
+    {
+      "q": "Which event defines ovulation near day 14 of the teaching cycle?",
+      "options": [
+        "Expulsion of the stratum functionalis",
+        "Rupture of a mature follicle with release of a secondary oocyte",
+        "Formation of a primary follicle from a primordial follicle",
+        "Release of an intact corpus luteum into the tube"
+      ],
+      "answer": 1,
+      "explanation": "تتمزق جدران الجريب الناضج وتتحرر البويضة الثانوية نحو جوف الحوض. اليوم الرابع عشر تقدير خاص بدورة نموذجية من 28 يوماً. (المحاضرة 6، الشريحة 24)",
+      "figure": "r-ovulate"
+    },
+    {
+      "q": "Moving outward from the ovulated secondary oocyte, which two coverings are still present?",
+      "options": [
+        "Theca interna then ovarian cortex",
+        "Stratum basalis then functionalis",
+        "Zona pellucida then corona radiata",
+        "Corona radiata then zona pellucida"
+      ],
+      "answer": 2,
+      "explanation": "تحيط المنطقة الشفافة بالبويضة مباشرةً وتوجد خارجها خلايا الإكليل المشع، ويخرجان معها عند الإباضة. (المحاضرة 6، الشريحة 24)",
+      "figure": "r-oocyte"
+    },
+    {
+      "q": "What accounts for the reversal of estrogen feedback shortly before ovulation?",
+      "options": [
+        "Loss of all hypothalamic GnRH produces an LH surge",
+        "Sustained high estrogen promotes GnRH drive and pituitary LH release",
+        "Moderate estrogen continuously suppresses pituitary responsiveness",
+        "Falling estrogen directly triggers placental hCG release"
+      ],
+      "answer": 1,
+      "explanation": "يتحول تأثير الارتفاع المستمر والكبير للإستروجين قبيل الإباضة إلى تغذية راجعة إيجابية تنشط الوطاء والخلايا المفرزة لـ LH في النخامى. (المحاضرة 6، الشريحة 24)",
+      "figure": "r-surge"
+    },
+    {
+      "q": "During preovulatory positive feedback, which effect is additional to the increased hypothalamic GnRH signal?",
+      "options": [
+        "Direct estrogen stimulation of pituitary LH release",
+        "Direct stimulation of uterine glands to release FSH",
+        "Direct inhibition of LH by the corpus albicans",
+        "Secretion of hCG by pituitary gonadotrophs"
+      ],
+      "answer": 0,
+      "explanation": "يزيد الإستروجين المرتفع تواتر GnRH ويحفّز النخامى الأمامية مباشرة لإطلاق LH. ويعزز GnRH أيضاً إفراز FSH وكمية إضافية من LH. (المحاضرة 6، الشريحة 24)",
+      "figure": "r-axis"
+    },
+    {
+      "q": "In the lecture model, the LH peak occurs at 21:00 on day 13. If follicular rupture follows the peak by about nine hours, when is it expected?",
+      "options": [
+        "21:00 on day 14",
+        "09:00 on day 15",
+        "12:00 on day 13",
+        "06:00 on day 14"
+      ],
+      "answer": 3,
+      "explanation": "من التاسعة مساءً إلى منتصف الليل ثلاث ساعات ثم ست أخرى حتى السادسة صباحاً. تُحسب المدة هنا من الذروة لا من بداية ارتفاع LH. (المحاضرة 6، الشريحة 24)",
+      "figure": "r-clock"
+    },
+    {
+      "q": "What normally happens immediately after release of the oocyte–corona complex into the pelvic cavity?",
+      "options": [
+        "It remains inside the new corpus luteum",
+        "It is swept toward the uterine tube",
+        "It is released directly into the cervical canal",
+        "It enters the uterine wall directly"
+      ],
+      "answer": 1,
+      "explanation": "توجه أهداب نهاية البوق البويضة وخلايا الإكليل نحو داخله. وقد تبقى البويضة أحياناً في الحوض وتتحلل إذا لم يلتقطها البوق. (المحاضرة 6، الشريحة 24)",
+      "figure": "r-capture"
+    },
+    {
+      "q": "What makes a home ovulation predictor useful before the oocyte is released?",
+      "options": [
+        "Inhibin becomes undetectable only at implantation",
+        "Urinary hCG rises during every preovulatory phase",
+        "Progesterone withdrawal occurs just before follicular rupture",
+        "A rise in urinary LH can precede ovulation by about a day"
+      ],
+      "answer": 3,
+      "explanation": "يقيس الاختبار ارتفاع LH الذي يسبق الإباضة عادة، فيفيد في توقع توقيتها التقريبي لكنه لا يثبت تمزق الجريب. (المحاضرة 6، الشريحة 24)",
+      "figure": "r-assay"
+    },
+    {
+      "q": "In the model cycle, which term describes ovarian activity over days 15–28?",
+      "options": [
+        "Menstrual phase",
+        "Luteal phase",
+        "Preovulatory follicular phase",
+        "Proliferative phase"
+      ],
+      "answer": 1,
+      "explanation": "يسمى الطور المبيضي التالي للإباضة بالطور الأصفري لسيطرة الجسم الأصفر، ويقابله في الرحم الطور الإفرازي. (المحاضرة 6، الشرائح 25، 27)",
+      "figure": "r-calendar"
+    },
+    {
+      "q": "Which structural change permits granulosa and theca interna cells to mix after follicular rupture?",
+      "options": [
+        "Closure of the internal cervical os",
+        "Thickening of the follicular basement membrane",
+        "Growth of a second zona pellucida",
+        "Breakdown of their intervening basement membrane"
+      ],
+      "answer": 3,
+      "explanation": "ينهار الجريب بعد التمزق ويتفكك الغشاء القاعدي الفاصل بين الحبيبية والغلاف الداخلي فتختلط خلاياهما. (المحاضرة 6، الشريحة 25)",
+      "figure": "r-clot"
+    },
+    {
+      "q": "Before a fully developed corpus luteum forms, what is the name of the collapsed follicle containing a fresh clot?",
+      "options": [
+        "Corpus hemorrhagicum",
+        "Corpus albicans",
+        "Graafian follicle",
+        "Corona radiata"
+      ],
+      "answer": 0,
+      "explanation": "يؤدي نزف بسيط في الجريب المنهار إلى تشكل خثرة فيسمى الجسم النزفي، ثم تمتص الخلايا اللوتينية الخثرة تدريجياً. (المحاضرة 6، الشرائح 19، 25)",
+      "figure": "r-clot"
+    },
+    {
+      "q": "Which cells contribute to the new endocrine tissue under the influence of LH?",
+      "options": [
+        "Endometrial gland cells and myocytes",
+        "Granulosa and theca interna cells",
+        "Theca externa cells and cervical epithelial cells",
+        "Oocyte and corona radiata cells in the tube"
+      ],
+      "answer": 1,
+      "explanation": "تتمايز خلايا الحبيبية والغلاف الداخلي بتأثير LH إلى خلايا لوتينية مفرزة بعد الإباضة. (المحاضرة 6، الشريحة 25)",
+      "figure": "r-luteum"
+    },
+    {
+      "q": "Which group consists entirely of corpus luteum secretions in the lecture?",
+      "options": [
+        "Progesterone, LH, relaxin and FSH",
+        "Progesterone, estrogens, relaxin and inhibin",
+        "Estrogens, hCG, GnRH and inhibin",
+        "Relaxin, FSH, LH and progesterone"
+      ],
+      "answer": 1,
+      "explanation": "يفرز الجسم الأصفر تحت تحفيز LH البروجسترون والإستروجينات والريلاكسين والإنهيبين. مصدر LH وFSH هو النخامى. (المحاضرة 6، الشرائح 19، 25)",
+      "figure": "r-luteum"
+    },
+    {
+      "q": "In the absence of pregnancy, which fate is expected about two weeks after ovulation?",
+      "options": [
+        "Regression of the corpus luteum into a corpus albicans",
+        "Conversion of the corpus albicans into a new primary follicle",
+        "Conversion of luteal cells into a secondary oocyte",
+        "Continued maximal luteal secretion for several months"
+      ],
+      "answer": 0,
+      "explanation": "يستمر الجسم الأصفر قرابة أسبوعين عند غياب إشارة الحمل، ثم يتراجع إفرازه ويضمر ليصبح ندبة ليفية تسمى الجسم الأبيض. (المحاضرة 6، الشريحة 25)",
+      "figure": "r-regress"
+    },
+    {
+      "q": "Why does FSH begin to recover as the next follicular cohort is recruited?",
+      "options": [
+        "The corpus albicans secretes increasing inhibin",
+        "Luteal regression removes steroid and inhibin feedback",
+        "Progesterone directly stimulates pituitary FSH at its peak",
+        "An embryonic hCG surge occurs in every cycle"
+      ],
+      "answer": 1,
+      "explanation": "مع تراجع البروجسترون والإستروجين والإنهيبين يخف التثبيط الراجع على المحور ويعود FSH إلى الارتفاع لدعم مجموعة جريبية جديدة. (المحاضرة 6، الشريحة 25)",
+      "figure": "r-feedback"
+    },
+    {
+      "q": "Which developing tissue supplies the signal that rescues the corpus luteum in early pregnancy?",
+      "options": [
+        "Ovarian theca externa",
+        "Chorionic trophoblast",
+        "Maternal stratum basalis",
+        "Maternal anterior pituitary"
+      ],
+      "answer": 1,
+      "explanation": "تفرز الأرومة الغاذية المخلوية المكوّنة لجزء من الكوريون هرمون hCG الذي يحافظ على نشاط الجسم الأصفر في بداية الحمل. (المحاضرة 6، الشريحة 26)",
+      "figure": "r-implant"
+    },
+    {
+      "q": "Which timing is quoted for the approximate start of chorionic hCG secretion, measured from fertilization?",
+      "options": [
+        "At the preceding LH peak",
+        "At the instant of fertilization",
+        "Around eight days later",
+        "Only after eight weeks"
+      ],
+      "answer": 2,
+      "explanation": "تذكر الشريحة بدء الإفراز قرب اليوم الثامن بعد الإخصاب مع الانغراس. يختلف بلوغ حد كشف الاختبار عن بدء الإفراز. (المحاضرة 6، الشريحة 26)",
+      "figure": "r-clock"
+    },
+    {
+      "q": "Which pituitary hormone does early embryonic hCG most closely mimic at the corpus luteum?",
+      "options": [
+        "Growth hormone",
+        "FSH",
+        "LH",
+        "Prolactin"
+      ],
+      "answer": 2,
+      "explanation": "ينشّط hCG مستقبل LH في الجسم الأصفر فيدعم استمرار إفراز الهرمونات بعد العمر المعتاد للجسم الأصفر في الدورة غير الحامل. (المحاضرة 6، الشريحة 26)",
+      "figure": "r-rescue"
+    },
+    {
+      "q": "Which finding distinguishes the biochemical basis of a home pregnancy test from that of a home ovulation test?",
+      "options": [
+        "Detection of inhibin rather than GnRH",
+        "Detection of hCG rather than a preovulatory LH rise",
+        "Detection of FSH rather than urinary hCG",
+        "Detection of estradiol rather than progesterone"
+      ],
+      "answer": 1,
+      "explanation": "يبحث اختبار الحمل عن hCG الذي يمكن كشفه في دم الأم أو بولها، بينما يتحرى اختبار توقع الإباضة ارتفاع LH. (المحاضرة 6، الشريحة 26)",
+      "figure": "r-assay"
+    },
+    {
+      "q": "Which combination characterizes the postovulatory glandular response of the uterus?",
+      "options": [
+        "Only muscle hypertrophy with no mucosal change",
+        "Straight glands, absent secretion and a denuded surface",
+        "Coiled, glycogen-secreting glands and rich vascularity",
+        "Basal cell loss, ischemia and no glandular growth"
+      ],
+      "answer": 2,
+      "explanation": "تؤدي هرمونات الجسم الأصفر إلى نمو الغدد والتفافها وإفرازها الغليكوجين مع زيادة التوعية الدموية للطبقة السطحية. (المحاضرة 6، الشريحة 26)",
+      "figure": "r-secretory"
+    },
+    {
+      "q": "Panels I–III compare stages of endometrial growth. Which pairing matches the secretory phase and its approximate thickness in the lecture model?",
+      "options": [
+        "III, 20–30 mm",
+        "II, 4–10 mm",
+        "III, 12–18 mm",
+        "I, 2–5 mm"
+      ],
+      "answer": 2,
+      "explanation": "يبيّن الرسم الثالث بطانة سميكة وغدداً ملتوية، وتذكر المحاضرة أن سماكتها تبلغ 12–18 ملم في الطور الإفرازي. هذه تقديرات تعليمية ولا تحدد وحدها مرحلة الدورة. (المحاضرة 6، الشريحة 26)",
+      "figure": "r-thickness"
+    },
+    {
+      "q": "If ovulation occurs on day 14, when do the preparatory endometrial changes approximately peak in the model?",
+      "options": [
+        "Day 7",
+        "Day 14",
+        "Day 28",
+        "Day 21"
+      ],
+      "answer": 3,
+      "explanation": "تبلغ التبدلات المهيئة للانغراس ذروتها بعد الإباضة بأسبوع تقريباً، فيوافق ذلك اليوم 21 من الدورة النموذجية. (المحاضرة 6، الشرائح 26، 27)",
+      "figure": "r-calendar"
+    },
+    {
+      "q": "What is the immediate endocrine trigger for menstruation when luteal support ends?",
+      "options": [
+        "Prolonged high preovulatory estrogen",
+        "Peak secretion of luteal relaxin",
+        "Withdrawal of progesterone and estrogens",
+        "A new rise of chorionic hCG"
+      ],
+      "answer": 2,
+      "explanation": "يزول دعم البطانة عند هبوط البروجسترون والإستروجين بسبب ضمور الجسم الأصفر فتبدأ تبدلات الانسلاخ والحيض. (المحاضرة 6، الشرائح 26، 30)",
+      "figure": "r-regress"
+    },
+    {
+      "q": "In the graph of relative hormone levels, which identity best fits curve A with the sharpest midcycle peak?",
+      "options": [
+        "LH",
+        "Estradiol",
+        "Inhibin",
+        "Progesterone"
+      ],
+      "answer": 0,
+      "explanation": "تمثل القمة الحادة في منتصف الدورة طفرة LH المحفزة للإباضة. يترافق ذلك مع ارتفاع أصغر في FSH. (المحاضرة 6، الشريحة 27)",
+      "figure": "r-curves"
+    },
+    {
+      "q": "Curve B rises most strongly before the sharp spike in A and shows a smaller luteal rise. Which steroid fits B?",
+      "options": [
+        "Cortisol",
+        "Progesterone",
+        "Estradiol",
+        "Testosterone"
+      ],
+      "answer": 2,
+      "explanation": "يرتفع الإستروجين الجريبي قبل طفرة LH ثم ينخفض ويعود للارتفاع بمقدار أصغر مع إفراز الجسم الأصفر. (المحاضرة 6، الشريحة 27)",
+      "figure": "r-curves"
+    },
+    {
+      "q": "Curve C remains low before ovulation and reaches a broad maximum roughly a week afterward. Which source best explains its shape?",
+      "options": [
+        "Growing follicle secreting preovulatory estrogen",
+        "Hypothalamus secreting GnRH",
+        "Anterior pituitary secreting LH",
+        "Corpus luteum secreting progesterone"
+      ],
+      "answer": 3,
+      "explanation": "تعكس القمة العريضة بعد الإباضة ازدياد إفراز البروجسترون من الجسم الأصفر ثم انخفاضه مع الضمور عند غياب الحمل. (المحاضرة 6، الشريحة 27)",
+      "figure": "r-curves"
+    },
+    {
+      "q": "Assuming the lecture's two maturation intervals occur consecutively, how long might elapse from the start of spermatogenesis to completion of epididymal maturation?",
+      "options": [
+        "Approximately 55–65 days",
+        "Approximately 75–85 days",
+        "Approximately 130–150 days",
+        "Approximately 65–75 days"
+      ],
+      "answer": 1,
+      "explanation": "بإضافة عشرة أيام تقريبية في البربخ إلى 65–75 يوماً لتكوّن النطاف يصبح المجموع التعليمي نحو 75–85 يوماً. (المحاضرة 6، الشريحة 28)",
+      "figure": "r-duration"
+    },
+    {
+      "q": "Which ovarian and uterine events are normally synchronized in an ovulatory cycle?",
+      "options": [
+        "Active corpus luteum and secretory endometrium",
+        "Peak preovulatory estrogen and basal layer destruction",
+        "Corpus albicans formation and sustained progesterone rise",
+        "Early follicular recruitment and maximal luteal secretion"
+      ],
+      "answer": 0,
+      "explanation": "يتزامن نشاط الجسم الأصفر مع تحوّل بطانة الرحم إلى النمط الإفرازي تحت تأثير البروجسترون بعد تمهيد الإستروجين. (المحاضرة 6، الشرائح 29، 30)",
+      "figure": "r-cycles"
+    }
+  ]
+}

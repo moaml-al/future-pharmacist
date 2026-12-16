@@ -23,6 +23,7 @@ const synonyms = [
   [/cardiovascular/i, 'قلب القلب والاوعية الدموية'],
   [/immune/i, 'مناعة المناعة مناعي المناعي'],
   [/adaptive/i, 'التكيفية التكيفيه استجابة الاستجابة تكييفية'],
+  [/reproductive/i, 'فسلجة التكاثر الجهاز التناسلي تناسل الذكري الانثوي الخصية المبيض الرحم الهرمونات الدورة الشهرية الحيض الاباضة الحمل النطف sperm ovulation menstrual cycle hormones'],
   [/states of matter/i, 'حالات المادة'],
   [/ionic/i, 'التوازن الايوني الاتزان'],
   [/buffer/i, 'محاليل بفر منظمة متساوية التوتر'],
@@ -35,7 +36,8 @@ const synonyms = [
   [/pyrrole/i, 'بايرول بيرول الجزء الثاني خماسية'],
   [/furan/i, 'فوران ثيوفين خماسية'],
   [/pyridine/i, 'بيريدين بايريدين سداسية'],
-  [/clinical cases/i, 'سريري سريرية حالات تطبيقات ادوية'],
+  [/clinical cases/i, 'سريري سريرية حالات تطبيقات'],
+  [/clinical cases: organic/i, 'ادوية'],
   [/bacter/i, 'بكتيريا البكتيريا'],
   [/cell wall/i, 'جدار الخلية'],
   [/growth/i, 'نمو النمو'],
@@ -194,7 +196,7 @@ function fetchQuiz(entry) {
 async function checkShell() {
   if (!('serviceWorker' in navigator)) return false;
   const sw = navigator.serviceWorker;
-  const workerUrl = new URL('./sw.js?v=5', document.baseURI).href;
+  const workerUrl = new URL('./sw.js?v=6', document.baseURI).href;
   const registration = await sw.register(workerUrl, { updateViaCache:'none' })
     .catch(() => sw.getRegistration());
   const worker = registration?.installing || registration?.waiting || registration?.active;
