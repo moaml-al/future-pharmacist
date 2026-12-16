@@ -1,0 +1,605 @@
+{
+  "title": "Ch 1 · Lec 4: The Solid State",
+  "questions": [
+    {
+      "q": "A solid shows short-range order but lacks repeating long-range structure. How is it classified?",
+      "options": [
+        "Amorphous",
+        "Polycrystalline by definition",
+        "Ionic crystal",
+        "Single crystal"
+      ],
+      "answer": 0,
+      "explanation": "غياب التكرار طويل المدى يميز الصلب غير المتبلور حتى لو انتظمت بعض الجزيئات محلياً. (الفصل 1، المحاضرة 4، الشريحة 2)",
+      "figure": "p-order"
+    },
+    {
+      "q": "What structural feature is shared by crystalline ice, sodium chloride and menthol?",
+      "options": [
+        "Equal melting temperatures",
+        "Identical ionic bonding",
+        "Periodic arrangement of structural units",
+        "Free electrons throughout"
+      ],
+      "answer": 2,
+      "explanation": "تختلف الوحدات والروابط لكن يربط بينها الترتيب الدوري داخل الشبكة. (الفصل 1، المحاضرة 4، الشريحة 3)",
+      "figure": "p-lattice"
+    },
+    {
+      "q": "How can a crystalline solid retain its shape even above absolute zero?",
+      "options": [
+        "Its particles are far apart",
+        "All particles are motionless",
+        "Molecules translate freely over long distances",
+        "Units vibrate about ordered positions"
+      ],
+      "answer": 3,
+      "explanation": "تهتز الوحدات حول مواضع اتزان ثابتة مع بقاء انتظام الشبكة وشكلها. (الفصل 1، المحاضرة 4، الشريحة 3)",
+      "figure": "p-lattice"
+    },
+    {
+      "q": "Which thermal observation most strongly supports a pure crystalline sample at fixed pressure?",
+      "options": [
+        "Absence of any heat absorption",
+        "Continuous softening over a wide range",
+        "Progressive evaporation at room temperature only",
+        "A sharp equilibrium melting point"
+      ],
+      "answer": 3,
+      "explanation": "للبنية البلورية النقية نقطة انصهار محددة عند ضغط ثابت. (الفصل 1، المحاضرة 4، الشريحة 3)",
+      "figure": "p-fusion"
+    },
+    {
+      "q": "In the lecture’s six-system classification, which substance represents cubic symmetry?",
+      "options": [
+        "Boric acid",
+        "Iodoform",
+        "Sodium chloride",
+        "Sucrose"
+      ],
+      "answer": 2,
+      "explanation": "يمثل كلوريد الصوديوم النظام المكعب ضمن التصنيف المعروض في المحاضرة. (الفصل 1، المحاضرة 4، الشريحة 4)",
+      "figure": "p-crystal"
+    },
+    {
+      "q": "A crystal is classified as tetragonal. Which reference material matches the lecture example?",
+      "options": [
+        "Sodium chloride",
+        "Iodoform",
+        "Iodine",
+        "Urea"
+      ],
+      "answer": 3,
+      "explanation": "اليوريا هي مثال النظام الرباعي في الجدول. (الفصل 1، المحاضرة 4، الشريحة 4)",
+      "figure": "p-crystal"
+    },
+    {
+      "q": "Which pair correctly distinguishes iodoform from elemental iodine in the lecture table?",
+      "options": [
+        "Hexagonal and rhombic, respectively",
+        "Tetragonal and cubic, respectively",
+        "Rhombic and hexagonal, respectively",
+        "Monoclinic and triclinic, respectively"
+      ],
+      "answer": 0,
+      "explanation": "اليودوفورم سداسي، بينما اليود البلوري معيني قائم. (الفصل 1، المحاضرة 4، الشريحة 4)",
+      "figure": "p-crystal"
+    },
+    {
+      "q": "A student swaps the labels of monoclinic and triclinic samples. What is the correct pairing in the lecture?",
+      "options": [
+        "Monoclinic iodine and triclinic urea",
+        "Monoclinic boric acid and triclinic sucrose",
+        "Monoclinic iodoform and triclinic NaCl",
+        "Monoclinic sucrose and triclinic boric acid"
+      ],
+      "answer": 3,
+      "explanation": "يُمثّل السكروز أحادي الميل، وحمض البوريك ثلاثي الميل. (الفصل 1، المحاضرة 4، الشريحة 4)",
+      "figure": "p-crystal"
+    },
+    {
+      "q": "An unknown solid conducts electricity readily without melting. Which model best explains typical metallic conduction?",
+      "options": [
+        "Neutral molecules held by dispersion only",
+        "Isolated atoms without valence electrons",
+        "Positive lattice cores surrounded by mobile electrons",
+        "Fixed cations and anions without mobile carriers"
+      ],
+      "answer": 2,
+      "explanation": "تتحرك الإلكترونات غير المتمركزة في الشبكة الفلزية وتنقل الشحنة. (الفصل 1، المحاضرة 4، الشريحة 5)",
+      "figure": "p-bonds"
+    },
+    {
+      "q": "A high-melting crystal shatters when shear brings like charges next to one another. What lattice is suggested?",
+      "options": [
+        "Amorphous polymer",
+        "Molecular nonpolar",
+        "Metallic",
+        "Ionic"
+      ],
+      "answer": 3,
+      "explanation": "إزاحة مستويات البلورة الأيونية قد تقرّب شحنات متشابهة فينشأ تنافر يسبب الكسر. (الفصل 1، المحاضرة 4، الشريحة 5)",
+      "figure": "p-bonds"
+    },
+    {
+      "q": "Which interaction generally allows a molecular crystal to melt without breaking the molecules themselves?",
+      "options": [
+        "Nuclear forces between atoms",
+        "Covalent bonds within every molecule",
+        "Delocalized metallic bonds",
+        "Weak attractions between separate molecules"
+      ],
+      "answer": 3,
+      "explanation": "يزيل الانصهار انتظام الجزيئات بالتغلب على قوى التجاذب بينها مع بقاء روابطها الداخلية. (الفصل 1، المحاضرة 4، الشريحة 5)",
+      "figure": "p-bonds"
+    },
+    {
+      "q": "Which sequence identifies the repeating units in NaCl, ice and diamond, respectively?",
+      "options": [
+        "Atoms, molecules, ions",
+        "Ions, molecules, atoms",
+        "Ions, atoms, molecules",
+        "Molecules, ions, atoms"
+      ],
+      "answer": 1,
+      "explanation": "يتكون الملح من أيونات والجليد من جزيئات ماء والماس من ذرات مرتبطة في شبكة. (الفصل 1، المحاضرة 4، الشريحة 6)",
+      "figure": "p-lattice"
+    },
+    {
+      "q": "Why can diamond and a noble-gas crystal have very different melting behavior despite both containing atoms?",
+      "options": [
+        "The two lattices have identical bonding",
+        "A covalent network contrasts with weak dispersion forces",
+        "A noble gas forms a stronger ionic lattice",
+        "Diamond consists of isolated unbound atoms"
+      ],
+      "answer": 1,
+      "explanation": "نوع الترابط حاسم، فشبكة الماس تساهمية قوية وذرات الغاز النبيل يجمعها التشتت الضعيف. (الفصل 1، المحاضرة 4، الشريحة 6)",
+      "figure": "p-bonds"
+    },
+    {
+      "q": "Which observation defines polymorphism of a drug with no lattice solvent?",
+      "options": [
+        "Identical chemical composition in different crystal structures",
+        "One crystal size in different doses",
+        "Different covalent structures with identical formulas",
+        "Chemical decomposition during heating"
+      ],
+      "answer": 0,
+      "explanation": "تعدد الأشكال البلورية يغيّر تنظيم المادة نفسها داخل الشبكة دون تبديل تركيبها الكيميائي. (الفصل 1، المحاضرة 4، الشريحة 7)",
+      "figure": "p-poly"
+    },
+    {
+      "q": "Why are different crystalline forms of sulfur called allotropes?",
+      "options": [
+        "They differ in nuclear composition",
+        "They are structural forms of one element",
+        "They are acid–base pairs",
+        "They contain different solvent molecules"
+      ],
+      "answer": 1,
+      "explanation": "التآصل حالة خاصة لاختلاف البنية في عنصر واحد مثل الكبريت أو الكربون. (الفصل 1، المحاضرة 4، الشريحة 7)",
+      "figure": "p-poly"
+    },
+    {
+      "q": "Two solvent-free polymorphs have different solubilities at the same T. Assuming ideal dilute solutions, which has the higher saturation concentration before any phase conversion?",
+      "options": [
+        "The form compressed into a larger tablet regardless of lattice energy",
+        "The higher-free-energy metastable form",
+        "The lower-free-energy stable form",
+        "Both must yield identical saturation concentrations"
+      ],
+      "answer": 1,
+      "explanation": "ارتفاع الطاقة الحرة للطور شبه المستقر يجعل انتقاله إلى المحلول أسهل قبل تحوّله إلى الطور الأكثر استقراراً. (الفصل 1، المحاضرة 4، الشريحة 7)",
+      "figure": "p-poly"
+    },
+    {
+      "q": "A larger and a smaller crystal have identical lattice structures, composition and hydration. What is demonstrated by the size difference alone?",
+      "options": [
+        "Formation of a new solvate",
+        "A difference in particle dimensions",
+        "Two polymorphs",
+        "Allotropy"
+      ],
+      "answer": 1,
+      "explanation": "لا يكفي اختلاف الحجم لإثبات تعدد الأشكال لأن المعيار هو اختلاف البنية البلورية. (الفصل 1، المحاضرة 4، الشريحة 7)",
+      "figure": "p-poly"
+    },
+    {
+      "q": "A slightly soluble drug is supplied as two polymorphs with equal particle size and dose. What may differ before absorption?",
+      "options": [
+        "Nominal dose by definition",
+        "Atomic composition",
+        "Dissolution rate",
+        "Identity of the active molecule"
+      ],
+      "answer": 2,
+      "explanation": "اختلاف الشبكة يغيّر الذوبانية وقد يغيّر سرعة الانحلال وكمية الدواء المتاحة للامتصاص. (الفصل 1، المحاضرة 4، الشريحة 8)",
+      "figure": "p-dissolving"
+    },
+    {
+      "q": "Which ester illustrates a therapeutic consequence of pharmaceutical polymorphism in the lecture?",
+      "options": [
+        "Ethyl acetate",
+        "Methyl salicylate",
+        "Chloramphenicol palmitate",
+        "Benzyl benzoate"
+      ],
+      "answer": 2,
+      "explanation": "يوضح بالميتات الكلورامفينيكول كيف يؤثر اختلاف الشكل البلوري في توافر دواء ضعيف الذوبان. (الفصل 1، المحاضرة 4، الشريحة 8)",
+      "figure": "p-dissolving"
+    },
+    {
+      "q": "A is stable below a transition temperature and B above it. Reversible conversion occurs in the solid state. What is this relationship?",
+      "options": [
+        "Monotropy",
+        "Sublimation",
+        "Hydration",
+        "Enantiotropy"
+      ],
+      "answer": 3,
+      "explanation": "تتبادل الصورتان الاستقرار عند حرارة انتقال ويمكن الرجوع بينهما، وهي علاقة انعكاسية. (الفصل 1، المحاضرة 4، الشريحة 9)",
+      "figure": "p-switch"
+    },
+    {
+      "q": "A metastable crystal converts to a stable one with no reversal anywhere below melting at the same pressure. What is this relationship?",
+      "options": [
+        "Monotropy",
+        "Vaporization",
+        "Eutectic formation",
+        "Enantiotropy"
+      ],
+      "answer": 0,
+      "explanation": "إذا بقي طور واحد أكثر استقراراً حتى الانصهار يكون التحول التلقائي نحوه أحادي الاتجاه. (الفصل 1، المحاضرة 4، الشريحة 9)",
+      "figure": "p-switch"
+    },
+    {
+      "q": "At an equilibrium transition temperature for two enantiotropic forms at fixed pressure, what is equal?",
+      "options": [
+        "Molar Gibbs free energy",
+        "Crystal density necessarily",
+        "Individual lattice spacings necessarily",
+        "X-ray peak positions necessarily"
+      ],
+      "answer": 0,
+      "explanation": "عند اتزان الطورين يتساوى الكمون الكيميائي، أي طاقة غيبس المولية للمادة النقية. (الفصل 1، المحاضرة 4، الشريحة 9)",
+      "figure": "p-switch"
+    },
+    {
+      "q": "At 25 °C, B changes spontaneously into A. Why is this alone insufficient to conclude monotropy?",
+      "options": [
+        "Reversible transitions cannot occur in solids",
+        "The stability order may reverse at another temperature below melting",
+        "The forms must contain different drugs",
+        "Every spontaneous change proves hydration"
+      ],
+      "answer": 1,
+      "explanation": "يلزم فحص مجال الحرارة لأن رصد تحول باتجاه واحد عند حرارة محددة لا يستبعد وجود درجة انتقال انعكاسية. (الفصل 1، المحاضرة 4، الشريحة 9)",
+      "figure": "p-switch"
+    },
+    {
+      "q": "An ethanol molecule occupies a reproducible site in a drug crystal. Which term is most specific?",
+      "options": [
+        "Amorphous glass",
+        "Ethanol solvate",
+        "Anhydrous polymorph without solvent",
+        "Hydrate"
+      ],
+      "answer": 1,
+      "explanation": "اندماج الإيثانول في الشبكة يعطي بلورة محتوية على مذيب عضوي. (الفصل 1، المحاضرة 4، الشريحة 10)",
+      "figure": "p-hydrate"
+    },
+    {
+      "q": "What distinguishes a hydrate from a merely damp crystal?",
+      "options": [
+        "Water is incorporated into the lattice",
+        "Water is only on the surface",
+        "It must contain a volatile organic solvent",
+        "It lacks long-range order by definition"
+      ],
+      "answer": 0,
+      "explanation": "ماء التبلور جزء من البنية البلورية، وقد تقتصر الرطوبة السطحية على خارجها. (الفصل 1، المحاضرة 4، الشريحة 10)",
+      "figure": "p-hydrate"
+    },
+    {
+      "q": "A monohydrate contains 180 g/mol of anhydrous drug and 18 g/mol of lattice water. What fraction of its total mass is water?",
+      "options": [
+        "9.09%",
+        "10.0%",
+        "90.91%",
+        "18.0%"
+      ],
+      "answer": 0,
+      "explanation": "نقسم كتلة الماء على الكتلة الكلية للمميّه، أي 18/198 × 100. (الفصل 1، المحاضرة 4، الشريحة 10)",
+      "figure": "p-hydrate"
+    },
+    {
+      "q": "A 216 g/mol hydrate yields 180 g/mol anhydrous solid. How many water molecules are present per drug molecule if no other material is lost?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "فرق الكتلة المولية 36 غراماً يقابل مولين من الماء لأن كتلة مول الماء 18 غراماً. (الفصل 1، المحاضرة 4، الشريحة 10)",
+      "figure": "p-hydrate"
+    },
+    {
+      "q": "Which set contains the examples of amorphous solids given in the lecture?",
+      "options": [
+        "Glass, pitch and many synthetic plastics",
+        "Crystalline iodine, sucrose and urea",
+        "Diamond, NaCl and ice",
+        "Ice, NaCl and menthol crystals"
+      ],
+      "answer": 0,
+      "explanation": "الزجاج والقار وكثير من اللدائن أمثلة على غياب الترتيب الدوري بعيد المدى. (الفصل 1، المحاضرة 4، الشريحة 11)",
+      "figure": "p-order"
+    },
+    {
+      "q": "A glassy sample softens over a range and deforms slowly under sustained load. Which explanation fits?",
+      "options": [
+        "An ideal gas trapped in an empty container",
+        "A disordered structure with time-dependent deformation",
+        "A perfect zero-defect ionic lattice",
+        "A pure crystal with a sharp equilibrium melting point"
+      ],
+      "answer": 1,
+      "explanation": "يفتقر الزجاج إلى شبكة دورية وقد يلين ضمن مجال حراري ويُظهر تشوهاً تدريجياً تحت حمل مستمر. (الفصل 1، المحاضرة 4، الشريحة 11)",
+      "figure": "p-fusion"
+    },
+    {
+      "q": "A quenched melt and a slowly cooled sample have the same formula. Which observation supports glass formation in the quenched sample?",
+      "options": [
+        "Loss of the repeating molecular pattern",
+        "Full conversion to a hydrate by definition",
+        "Increase in the number of identical unit cells",
+        "A new sharp crystalline diffraction pattern"
+      ],
+      "answer": 0,
+      "explanation": "قد يمنع التبريد السريع الجزيئات من الانتظام في نمط دوري فتبقى على ترتيب غير متبلور. (الفصل 1، المحاضرة 4، الشريحة 12)",
+      "figure": "p-order"
+    },
+    {
+      "q": "Why are X-rays of wavelength 1.54 Å useful for resolving molecular crystal structures?",
+      "options": [
+        "Their wavelength is comparable to atomic spacings",
+        "Their wavelength equals 1.54 mm",
+        "They interact only with atomic nuclei",
+        "Their wavelength is much larger than a tablet"
+      ],
+      "answer": 0,
+      "explanation": "طول الموجة قريب من طول رابطة كربون–كربون البالغ نحو 1.5 أنغستروم، فيظهر الحيود على هذا المقياس. (الفصل 1، المحاضرة 4، الشريحة 13)",
+      "figure": "p-xray"
+    },
+    {
+      "q": "Which part of an atom primarily scatters X-rays in conventional crystal diffraction?",
+      "options": [
+        "Protons alone",
+        "Electron cloud",
+        "The empty space between crystals",
+        "Neutrons alone"
+      ],
+      "answer": 1,
+      "explanation": "تبعثر الإلكترونات المحيطة بالذرات الأشعة، ويحدد انتظامها تداخل الموجات. (الفصل 1، المحاضرة 4، الشريحة 13)",
+      "figure": "p-xray"
+    },
+    {
+      "q": "A drug has unchanged chemical identity but a new set of powder diffraction peak positions. Which inference is justified?",
+      "options": [
+        "The sample must be chemically degraded",
+        "A change in crystalline phase is possible",
+        "Only tablet weight changed",
+        "All polymorphs give identical diffraction"
+      ],
+      "answer": 1,
+      "explanation": "تعكس مواقع القمم المسافات بين المستويات البلورية، وقد تتغير عند تكوّن طور بلوري مختلف. (الفصل 1، المحاضرة 4، الشريحة 13)",
+      "figure": "p-pattern"
+    },
+    {
+      "q": "A beam wavelength of 1.54 Å is recorded in nanometers. Which conversion is correct?",
+      "options": [
+        "0.154 nm",
+        "1.54 nm",
+        "0.0154 nm",
+        "15.4 nm"
+      ],
+      "answer": 0,
+      "explanation": "كل أنغستروم يساوي عُشر نانومتر، فالقيمة 0.154 نانومتر. (الفصل 1، المحاضرة 4، الشريحة 13)",
+      "figure": "p-xray"
+    },
+    {
+      "q": "In the displayed type of powder diffractogram, which variables belong on the horizontal and vertical axes, respectively?",
+      "options": [
+        "Temperature and heat flow",
+        "Pressure and molar volume",
+        "2θ and relative intensity",
+        "Relative intensity and 2θ"
+      ],
+      "answer": 2,
+      "explanation": "يُرسم نمط الحيود مقابل زاوية التشتت 2θ أفقياً والشدة النسبية عمودياً. (الفصل 1، المحاضرة 4، الشريحة 14)",
+      "figure": "p-pattern"
+    },
+    {
+      "q": "Which change is most consistent with extensive loss of crystalline order?",
+      "options": [
+        "The horizontal axis changes to pressure",
+        "All peaks become sharper and narrower",
+        "Every reflection doubles its angle",
+        "Sharp reflections are replaced by a broad halo"
+      ],
+      "answer": 3,
+      "explanation": "يفقد التشتت قممه البلورية الحادة عندما يختفي التكرار بعيد المدى وتظهر حزمة عريضة. (الفصل 1، المحاضرة 4، الشريحة 14)",
+      "figure": "p-pattern"
+    },
+    {
+      "q": "At fixed pressure, which condition defines the equilibrium melting point of a pure crystalline solid?",
+      "options": [
+        "First visible evaporation",
+        "Complete absence of molecular motion",
+        "Equality of liquid and vapor densities",
+        "Stable coexistence of liquid and solid"
+      ],
+      "answer": 3,
+      "explanation": "في نقطة الانصهار يتوازن الصلب مع سائله النقي عند الضغط المحدد. (الفصل 1، المحاضرة 4، الشريحة 15)",
+      "figure": "p-fusion"
+    },
+    {
+      "q": "If 8 g of a pure substance absorbs 480 J during melting at its melting point, what is its specific heat of fusion?",
+      "options": [
+        "60 J/g",
+        "0.0167 J/g",
+        "480 J/g",
+        "3840 J/g"
+      ],
+      "answer": 0,
+      "explanation": "حرارة الانصهار النوعية هي الحرارة الممتصة لكل غرام، أي 480/8. (الفصل 1، المحاضرة 4، الشريحة 15)",
+      "figure": "p-fusion"
+    },
+    {
+      "q": "A substance absorbs 12 kJ/mol on melting. What is the enthalpy change on equilibrium freezing of 0.25 mol?",
+      "options": [
+        "+3 kJ",
+        "−48 kJ",
+        "−3 kJ",
+        "+12 kJ"
+      ],
+      "answer": 2,
+      "explanation": "التجمد عكس الانصهار، لذا تتحرر حرارة مقدارها 12 × 0.25 كيلوجول. (الفصل 1، المحاضرة 4، الشريحة 15)",
+      "figure": "p-fusion"
+    },
+    {
+      "q": "The heat of fusion is 50 cal/g for a solid of molar mass 160 g/mol. Find its molar enthalpy of fusion.",
+      "options": [
+        "80.0 kcal/mol",
+        "3.2 kcal/mol",
+        "0.313 kcal/mol",
+        "8.0 kcal/mol"
+      ],
+      "answer": 3,
+      "explanation": "نضرب 50 سعرة بالغرام في 160 غراماً للمول ثم نحول 8000 سعرة إلى 8 كيلو سعرة. (الفصل 1، المحاضرة 4، الشريحة 15)",
+      "figure": "p-fusion"
+    },
+    {
+      "q": "A crystal has M = 150 g/mol and density 1.25 g/cm³. What is its molar volume?",
+      "options": [
+        "0.00833 cm³/mol",
+        "120 cm³/mol",
+        "151.25 cm³/mol",
+        "187.5 cm³/mol"
+      ],
+      "answer": 1,
+      "explanation": "نقسم الكتلة المولية على الكثافة للحصول على حجم مول واحد. (الفصل 1، المحاضرة 4، الشريحة 16)",
+      "figure": "p-volume"
+    },
+    {
+      "q": "A melting solid has Vₗ = 105 and Vₛ = 100 cm³/mol, T = 300 K and ΔHf = 15 kJ/mol. Estimate dT/dP in K/MPa.",
+      "options": [
+        "+10",
+        "+0.001",
+        "+0.10",
+        "−0.10"
+      ],
+      "answer": 2,
+      "explanation": "نطبق T(Vₗ−Vₛ)/ΔHf فنحصل على 300 × 5/15000 = 0.10 لأن ميغاباسكال في سم³ يساوي جولاً. (الفصل 1، المحاضرة 4، الشريحة 16)",
+      "figure": "p-volume"
+    },
+    {
+      "q": "If solid and liquid have equal molar volumes at melting and ΔHf is finite, what is the first-order pressure effect on melting temperature?",
+      "options": [
+        "A large negative dT/dP",
+        "A mandatory 1 K rise per atmosphere",
+        "Zero slope dT/dP",
+        "Infinitely positive dT/dP"
+      ],
+      "answer": 2,
+      "explanation": "يتلاشى فرق الحجم في بسط معادلة كلابيرون فينعدم الميل المحلي. (الفصل 1، المحاضرة 4، الشريحة 16)",
+      "figure": "p-volume"
+    },
+    {
+      "q": "A drug melts at 320 K, has M = 120 g/mol, ρₛ = 1.5 and ρₗ = 1.2 g/cm³. What is ΔV on melting in cm³/mol?",
+      "options": [
+        "+180",
+        "+0.3",
+        "−20",
+        "+20"
+      ],
+      "answer": 3,
+      "explanation": "حجم مول السائل 120/1.2 = 100، وحجم مول الصلب 120/1.5 = 80، والفرق موجب. (الفصل 1، المحاضرة 4، الشريحة 16)",
+      "figure": "p-volume"
+    },
+    {
+      "q": "Which inequality accounts for the negative melting slope of ordinary ice?",
+      "options": [
+        "Vₛ = Vₗ",
+        "Vₛ > Vₗ",
+        "ΔHf < 0",
+        "Vₛ < Vₗ"
+      ],
+      "answer": 1,
+      "explanation": "حجم مول الجليد أكبر من حجم مول الماء فتكون إشارة فرق الحجم عند الانصهار سالبة. (الفصل 1، المحاضرة 4، الشريحة 17)",
+      "figure": "p-volume"
+    },
+    {
+      "q": "Taking dT/dP for ice as −0.074 K/MPa locally, what is the approximate change for a 5 MPa pressure rise?",
+      "options": [
+        "+0.37 K",
+        "−0.0148 K",
+        "−3.70 K",
+        "−0.37 K"
+      ],
+      "answer": 3,
+      "explanation": "نضرب الميل بمقدار الزيادة في الضغط لنحصل على انخفاض مقداره 0.37 كلفن. (الفصل 1، المحاضرة 4، الشريحة 17)",
+      "figure": "p-volume"
+    },
+    {
+      "q": "At comparable entropy of fusion, how does stronger crystal cohesion affect melting?",
+      "options": [
+        "Lower heat of fusion and lower melting temperature",
+        "Lower heat of fusion and higher melting temperature",
+        "Higher heat of fusion and higher melting temperature",
+        "No energy requirement for melting"
+      ],
+      "answer": 2,
+      "explanation": "تحتاج الشبكة الأقوى إلى طاقة أكبر لتفكيك انتظامها، وعند تقارب إنتروبيا الانصهار تزداد حرارة الانصهار ودرجته. (الفصل 1، المحاضرة 4، الشريحة 18)",
+      "figure": "p-bonds"
+    },
+    {
+      "q": "What best explains the odd–even alternation in melting points of straight-chain alkanes?",
+      "options": [
+        "Ionization of odd alkanes",
+        "Differences in crystal packing at the chain ends",
+        "Hydrogen bonding in even alkanes",
+        "Periodic changes in carbon atomic mass"
+      ],
+      "answer": 1,
+      "explanation": "يختلف انتظام نهايات السلاسل داخل البلورة، وغالباً تتراص السلاسل الزوجية بكفاءة أعلى من الفردية المجاورة. (الفصل 1، المحاضرة 4، الشريحة 19)",
+      "figure": "p-chain"
+    },
+    {
+      "q": "Apart from odd–even alternation, why do melting points tend to rise along a series of longer n-alkanes?",
+      "options": [
+        "The chains become aromatic",
+        "The molecules become ionic",
+        "Larger contact surfaces strengthen dispersion forces",
+        "Every new carbon removes a bond"
+      ],
+      "answer": 2,
+      "explanation": "يزيد طول السلسلة مساحة التلامس وقوى لندن عموماً، مع أثر إضافي لكفاءة الرص. (الفصل 1، المحاضرة 4، الشريحة 19)",
+      "figure": "p-chain"
+    },
+    {
+      "q": "Polymorph A melts above B. Why is it unsafe to infer the exact solubility ratio from the melting points alone?",
+      "options": [
+        "Enthalpies of fusion and solution conditions also matter",
+        "Only the crystal color determines solubility",
+        "Every polymorph must have the same solubility",
+        "Higher melting always means zero solubility"
+      ],
+      "answer": 0,
+      "explanation": "يعطي الانصهار مؤشراً على قوة الشبكة، لكن التقدير العددي يحتاج حرارة الانصهار وظروف المحلول أيضاً. (الفصل 1، المحاضرة 4، الشريحة 19)",
+      "figure": "p-poly"
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "title": "Ch 1 · Lec 3: The Liquid State",
+  "questions": [
+    {
+      "q": "A liquid changes shape on transfer but its volume barely changes. Which particle model fits both observations?",
+      "options": [
+        "Close neighbors that can slide past each other",
+        "Widely separated particles with no attraction",
+        "Molecules locked at fixed sites",
+        "A rigid periodic lattice"
+      ],
+      "answer": 0,
+      "explanation": "يسمح انزلاق الجزيئات بتغيّر الشكل، ويحد تقاربها من الانضغاط. (الفصل 1، المحاضرة 3، الشريحة 2)",
+      "figure": "p-liquid"
+    },
+    {
+      "q": "Why does the same piston generally require more force for a small fractional compression of a liquid than of a gas near ambient conditions?",
+      "options": [
+        "Liquid molecules already have little intervening space",
+        "Liquid molecules have no motion",
+        "The gas is denser than the liquid",
+        "Liquids lack cohesive forces"
+      ],
+      "answer": 0,
+      "explanation": "المسافات الصغيرة بين جزيئات السائل تجعل تقريبها أكثر صعوبة. (الفصل 1، المحاضرة 3، الشريحة 2)",
+      "figure": "p-liquid"
+    },
+    {
+      "q": "Which statement usually holds for a liquid compared with its vapor far below the critical point?",
+      "options": [
+        "The liquid contains more molecules per unit volume",
+        "Its translational motion is completely absent",
+        "Its density is always lower",
+        "Its free space is larger"
+      ],
+      "answer": 0,
+      "explanation": "الجزيئات أقرب في السائل، لذلك تكون كثافته عادة أكبر من كثافة بخاره بعيداً عن النقطة الحرجة. (الفصل 1، المحاضرة 3، الشريحة 3)",
+      "figure": "p-liquid"
+    },
+    {
+      "q": "Which motion accounts for diffusion of a dye through still water?",
+      "options": [
+        "Collective motion of an intact crystal",
+        "Molecular translation with frequent changes of neighbors",
+        "Motion only at the air interface",
+        "Vibration about permanently fixed sites alone"
+      ],
+      "answer": 1,
+      "explanation": "تتحرك جزيئات السائل وتبدّل مواقعها باستمرار فينتشر المذاب حتى دون تحريك خارجي. (الفصل 1، المحاضرة 3، الشريحة 3)",
+      "figure": "p-liquid"
+    },
+    {
+      "q": "A vial holds an aqueous salt solution, a separate oil layer and vapor. Assuming no crystals, how many phases are present?",
+      "options": [
+        "Four",
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 1,
+      "explanation": "المحلول المائي المتجانس طور واحد حتى مع وجود الملح المذاب، إضافة إلى الزيت والبخار. (الفصل 1، المحاضرة 3، الشريحة 4)",
+      "figure": "p-layers"
+    },
+    {
+      "q": "Several ice pieces float in pure liquid water. Counting only condensed phases, how many phases are present?",
+      "options": [
+        "Two",
+        "One per ice piece plus one",
+        "One",
+        "Three"
+      ],
+      "answer": 0,
+      "explanation": "كل القطع ذات البنية الجليدية نفسها تمثل طوراً صلباً واحداً، والماء السائل طور ثانٍ. (الفصل 1، المحاضرة 3، الشريحة 4)",
+      "figure": "p-layers"
+    },
+    {
+      "q": "Frost forms directly from vapor on a cold surface. Which pair names this process and its reverse?",
+      "options": [
+        "Condensation and evaporation",
+        "Sublimation and deposition",
+        "Freezing and melting",
+        "Deposition and sublimation"
+      ],
+      "answer": 3,
+      "explanation": "انتقال البخار مباشرة إلى صلب هو الترسب، والاتجاه العكسي هو التسامي. (الفصل 1، المحاضرة 3، الشريحة 4)",
+      "figure": "p-phases"
+    },
+    {
+      "q": "Which sequence converts a solid into a gas through a stable intermediate liquid phase?",
+      "options": [
+        "Fusion followed by deposition",
+        "Condensation followed by fusion",
+        "Sublimation followed by condensation",
+        "Fusion followed by vaporization"
+      ],
+      "answer": 3,
+      "explanation": "الانصهار يعطي سائلاً، ثم يحوّل التبخر السائل إلى غاز. (الفصل 1، المحاضرة 3، الشريحة 4)",
+      "figure": "p-phases"
+    },
+    {
+      "q": "Which condition rules out liquefaction of a pure gas by isothermal compression alone?",
+      "options": [
+        "T above the critical temperature",
+        "T below the normal boiling point",
+        "A large initial molar volume",
+        "P below the critical pressure initially"
+      ],
+      "answer": 0,
+      "explanation": "فوق الحرارة الحرجة يختفي الحد الفاصل بين الغاز والسائل فلا ينتج طور سائل منفصل بالضغط وحده. (الفصل 1، المحاضرة 3، الشريحة 5)",
+      "figure": "p-critical"
+    },
+    {
+      "q": "Which pressure is specifically called the critical pressure?",
+      "options": [
+        "Pressure at solid–liquid–vapor coexistence",
+        "Vapor pressure at the normal boiling point",
+        "Pressure required for melting at 0 K",
+        "Pressure at the end of the liquid–vapor coexistence curve"
+      ],
+      "answer": 3,
+      "explanation": "يتحدد الضغط الحرج عند نهاية منحنى اتزان السائل والبخار وعند درجة الحرارة الحرجة. (الفصل 1، المحاضرة 3، الشريحة 5)",
+      "figure": "p-critical"
+    },
+    {
+      "q": "A water sample is held at 660 K and 230 atm. Given Tc ≈ 647 K and Pc ≈ 218 atm, which description applies?",
+      "options": [
+        "Three phases in equilibrium",
+        "Saturated vapor in contact with liquid",
+        "Ice at its melting point",
+        "Supercritical fluid"
+      ],
+      "answer": 3,
+      "explanation": "كل من الضغط والحرارة أعلى من القيمة الحرجة، لذلك يوجد مائع فوق حرج. (الفصل 1، المحاضرة 3، الشريحة 5)",
+      "figure": "p-critical"
+    },
+    {
+      "q": "A fluid at its critical point loses which distinction between the coexisting phases?",
+      "options": [
+        "The total number of molecules",
+        "The absolute temperature of the fluid",
+        "The difference in liquid and vapor density",
+        "The absolute fluid pressure"
+      ],
+      "answer": 2,
+      "explanation": "عند النقطة الحرجة تتقارب كثافتا السائل والبخار حتى تتساويا ويختفي السطح الفاصل. (الفصل 1، المحاضرة 3، الشريحة 5)",
+      "figure": "p-critical"
+    },
+    {
+      "q": "Which pair of effects favors condensation below the critical temperature?",
+      "options": [
+        "Cooling raises kinetic energy and compression weakens attraction",
+        "Heating reduces speed and expansion reduces spacing",
+        "Heating and expansion both enhance cohesion",
+        "Cooling reduces kinetic energy and compression reduces separation"
+      ],
+      "answer": 3,
+      "explanation": "التبريد يقلل طاقة الحركة والضغط يقرّب الجزيئات إلى مسافات يصبح فيها التجاذب مهماً. (الفصل 1، المحاضرة 3، الشريحة 6)",
+      "figure": "p-piston"
+    },
+    {
+      "q": "What happens when solid CO₂ is warmed at 1 atm, below its triple-point pressure?",
+      "options": [
+        "It melts at 0 °C",
+        "It becomes supercritical at once",
+        "It sublimes",
+        "It first forms a stable liquid"
+      ],
+      "answer": 2,
+      "explanation": "عند ضغط جوي واحد لا يمر مسار التسخين بمنطقة السائل المستقر لثاني أكسيد الكربون. (الفصل 1، المحاضرة 3، الشريحة 6)",
+      "figure": "p-phases"
+    },
+    {
+      "q": "A gas is above its critical temperature. Which sequence can yield a distinct equilibrium liquid without changing composition?",
+      "options": [
+        "Cool below the critical temperature but above the triple point, then compress appropriately",
+        "Expand while keeping the same high temperature",
+        "Compress at the original temperature only",
+        "Heat further at low pressure"
+      ],
+      "answer": 0,
+      "explanation": "يلزم الوصول إلى مجال حراري يسمح باتزان السائل والبخار ثم رفع الضغط حتى التكاثف. (الفصل 1، المحاضرة 3، الشريحة 6)",
+      "figure": "p-critical"
+    },
+    {
+      "q": "Which conditions allow ice, liquid water and water vapor to coexist at equilibrium?",
+      "options": [
+        "374 °C and 218 atm",
+        "100 °C and 1 atm",
+        "About 0.01 °C and 0.006 atm",
+        "0 °C and 1 atm"
+      ],
+      "answer": 2,
+      "explanation": "تجتمع حدود الأطوار الثلاثة عند النقطة الثلاثية قرب 0.01 مئوية و0.006 ضغط جوي. (الفصل 1، المحاضرة 3، الشريحة 7)",
+      "figure": "p-phaseplot"
+    },
+    {
+      "q": "At fixed pressure below the triple point, heating ice crosses which equilibrium boundary?",
+      "options": [
+        "Liquid–vapor",
+        "Solid–vapor",
+        "Solid–liquid",
+        "Liquid–supercritical"
+      ],
+      "answer": 1,
+      "explanation": "تحت ضغط النقطة الثلاثية يتسامى الجليد عند التسخين لعدم وجود مجال مستقر للسائل. (الفصل 1، المحاضرة 3، الشريحة 7)",
+      "figure": "p-phaseplot"
+    },
+    {
+      "q": "The fusion curve of water slopes toward lower temperatures with increasing pressure. What follows near 0 °C?",
+      "options": [
+        "The normal boiling point is 0 °C",
+        "Compression always favors ice",
+        "The triple point lies at 1 atm",
+        "Compression favors liquid water"
+      ],
+      "answer": 3,
+      "explanation": "يميل الاتزان تحت الضغط نحو الطور الأقل حجماً وهو الماء السائل قرب انصهار الجليد. (الفصل 1، المحاضرة 3، الشريحة 7)",
+      "figure": "p-phaseplot"
+    },
+    {
+      "q": "At 1 atm and 60 °C, where is pure water relative to its normal phase boundaries?",
+      "options": [
+        "At the triple point",
+        "Below fusion",
+        "Beyond the critical point",
+        "Between fusion and boiling"
+      ],
+      "answer": 3,
+      "explanation": "عند جو واحد ينصهر الجليد قرب الصفر ويغلي الماء قرب 100 مئوية فيكون سائلاً عند 60. (الفصل 1، المحاضرة 3، الشريحة 7)",
+      "figure": "p-phaseplot"
+    },
+    {
+      "q": "Starting with liquid water at 80 °C and 1 atm, which operation crosses the liquid–vapor curve without raising temperature?",
+      "options": [
+        "Keeping pressure at 1 atm indefinitely",
+        "Adding more liquid at 1 atm",
+        "Reducing pressure below the saturation value at 80 °C",
+        "Raising pressure modestly at 80 °C"
+      ],
+      "answer": 2,
+      "explanation": "خفض الضغط دون ضغط البخار المشبع يجعل البخار الطور المستقر عند هذه الحرارة. (الفصل 1، المحاضرة 3، الشريحة 7)",
+      "figure": "p-phaseplot"
+    },
+    {
+      "q": "After a short discharge, a sealed aerosol returns to nearly its original pressure at constant T. Why?",
+      "options": [
+        "All propellant has escaped",
+        "The internal volume shrinks permanently",
+        "Some remaining liquid propellant vaporizes",
+        "Atmospheric air continuously enters the valve"
+      ],
+      "answer": 2,
+      "explanation": "عند بقاء الطور السائل يتبخر جزء منه لتعويض البخار المفقود واستعادة ضغط الاتزان. (الفصل 1، المحاضرة 3، الشريحة 8)",
+      "figure": "p-spray"
+    },
+    {
+      "q": "What happens to pressure during repeated use once all liquid propellant is exhausted at constant T?",
+      "options": [
+        "It equals the critical pressure",
+        "It rises because volume is fixed",
+        "It falls as the amount of gas decreases",
+        "It remains fixed at saturation indefinitely"
+      ],
+      "answer": 2,
+      "explanation": "بعد نفاد السائل لا توجد كمية تعوّض البخار المسحوب، فيتناقص ضغط الغاز. (الفصل 1، المحاضرة 3، الشريحة 8)",
+      "figure": "p-spray"
+    },
+    {
+      "q": "What favors a fine aerosol when the valve opens into a lower-pressure environment?",
+      "options": [
+        "Rapid evaporation of the volatile propellant as the formulation exits",
+        "A rise in external pressure above internal pressure",
+        "Loss of all vapor before the valve opens",
+        "Crystallization of the valve"
+      ],
+      "answer": 0,
+      "explanation": "يساعد هبوط الضغط وتبخر الدافع المتطاير سريعاً على تفتت السائل إلى قطرات دقيقة. (الفصل 1، المحاضرة 3، الشريحة 8)",
+      "figure": "p-spray"
+    },
+    {
+      "q": "A volatile liquid propellant and its vapor share a container. If the headspace increases at fixed T and enough liquid remains, how does the equilibrium vapor mass change?",
+      "options": [
+        "Vapor mass increases",
+        "Every liquid molecule condenses",
+        "Vapor mass falls to zero",
+        "Vapor mass is necessarily unchanged"
+      ],
+      "answer": 0,
+      "explanation": "يزداد مقدار البخار اللازم لشغل الحيز الأكبر عند ضغط الإشباع وحرارة ثابتة، فيتبخر جزء إضافي من السائل. (الفصل 1، المحاضرة 3، الشريحة 8)",
+      "figure": "p-spray"
+    },
+    {
+      "q": "In an initially evacuated vessel containing excess liquid, why does the condensation rate increase with time?",
+      "options": [
+        "The surface permanently stops emitting molecules",
+        "The liquid becomes a solid",
+        "More vapor molecules return to the surface as vapor accumulates",
+        "The vapor loses all kinetic energy"
+      ],
+      "answer": 2,
+      "explanation": "تزداد كثافة البخار فيزداد عدد الجزيئات العائدة إلى السطح في وحدة الزمن. (الفصل 1، المحاضرة 3، الشريحة 9)",
+      "figure": "p-equilibrium"
+    },
+    {
+      "q": "Which observation is consistent with dynamic equilibrium in a sealed vessel at constant T?",
+      "options": [
+        "Vapor pressure steadily rises indefinitely",
+        "No molecule crosses the interface",
+        "Molecules cross both ways at equal rates",
+        "Evaporation exceeds condensation indefinitely"
+      ],
+      "answer": 2,
+      "explanation": "يثبت الضغط عندما يتساوى معدلا التبخر والتكاثف مع استمرار تبادل الجزيئات. (الفصل 1، المحاضرة 3، الشريحة 9)",
+      "figure": "p-equilibrium"
+    },
+    {
+      "q": "Two vessels at the same T contain different amounts of the same pure liquid in equilibrium with its vapor. Which property is equal if liquid remains in each?",
+      "options": [
+        "Liquid depth",
+        "Saturated vapor pressure",
+        "Total vapor mass regardless of headspace",
+        "Surface area"
+      ],
+      "answer": 1,
+      "explanation": "يعتمد ضغط البخار المشبع لمادة نقية على درجة الحرارة ما دام الطوران موجودين. (الفصل 1، المحاضرة 3، الشريحة 9)",
+      "figure": "p-equilibrium"
+    },
+    {
+      "q": "Which surface molecules are most likely to leave a liquid during evaporation?",
+      "options": [
+        "Those with the strongest permanent binding",
+        "Those with sufficient outward kinetic energy to overcome attraction",
+        "Only molecules in the deepest layer",
+        "Only molecules with zero velocity"
+      ],
+      "answer": 1,
+      "explanation": "يستطيع جزء من جزيئات السطح التغلب على قوى التجاذب بفضل طاقته واتجاه حركته. (الفصل 1، المحاضرة 3، الشريحة 9)",
+      "figure": "p-vapor"
+    },
+    {
+      "q": "A closed saturated vapor is compressed slowly at constant temperature while liquid remains. How is the original pressure maintained?",
+      "options": [
+        "The temperature must rise",
+        "A fraction of the vapor condenses",
+        "All liquid evaporates",
+        "The number of vapor molecules increases"
+      ],
+      "answer": 1,
+      "explanation": "يصغر حيز البخار فيتكاثف الفائض ويعود الضغط إلى قيمة الإشباع. (الفصل 1، المحاضرة 3، الشريحة 9)",
+      "figure": "p-equilibrium"
+    },
+    {
+      "q": "A shallow dish and narrow tube hold the same pure liquid at fixed T. What can the larger exposed area change in initially evacuated closed vessels with enough liquid?",
+      "options": [
+        "The initial total evaporation rate",
+        "The final saturation pressure",
+        "The chemical identity of the vapor",
+        "The critical temperature"
+      ],
+      "answer": 0,
+      "explanation": "توفر المساحة الأكبر جزيئات سطحية أكثر للهروب في الزمن نفسه، ويبقى ضغط الإشباع تابعاً للحرارة. (الفصل 1، المحاضرة 3، الشريحة 9)",
+      "figure": "p-equilibrium"
+    },
+    {
+      "q": "At a common temperature, which liquid has the highest vapor pressure among acetone, benzene, water and acetic acid in the lecture graph?",
+      "options": [
+        "Benzene",
+        "Acetic acid",
+        "Water",
+        "Acetone"
+      ],
+      "answer": 3,
+      "explanation": "منحنى الأسيتون أعلى عند نفس الحرارة، لذلك يصل إلى الضغط الخارجي عند حرارة أقل. (الفصل 1، المحاضرة 3، الشريحة 10)",
+      "figure": "p-curves"
+    },
+    {
+      "q": "Which sequence correctly ranks normal boiling points from lowest to highest?",
+      "options": [
+        "Acetic acid, water, benzene, acetone",
+        "Acetone, benzene, water, acetic acid",
+        "Water, benzene, acetone, acetic acid",
+        "Benzene, acetone, acetic acid, water"
+      ],
+      "answer": 1,
+      "explanation": "نقرأ تقاطع المنحنيات مع ضغط جو واحد من اليسار إلى اليمين. (الفصل 1، المحاضرة 3، الشريحة 10)",
+      "figure": "p-curves"
+    },
+    {
+      "q": "At a fixed pressure, liquid X boils at a lower temperature than Y. Which comparison holds at X’s boiling temperature if both vapor pressures rise with T?",
+      "options": [
+        "Both vapor pressures are zero",
+        "Pₓ equals Pᵧ",
+        "Pₓ is below Pᵧ",
+        "Pₓ exceeds Pᵧ"
+      ],
+      "answer": 3,
+      "explanation": "بلغ X الضغط الخارجي بينما لم يبلغه Y بعد، فضغط بخار X أعلى عند هذه الحرارة. (الفصل 1، المحاضرة 3، الشريحة 10)",
+      "figure": "p-curves"
+    },
+    {
+      "q": "On a graph of ln P against 1/T, what is the slope for a constant molar heat of vaporization ΔHᵥ?",
+      "options": [
+        "−ΔHᵥ/(2.303R)",
+        "+ΔHᵥ/R",
+        "−ΔHᵥ/R",
+        "R/ΔHᵥ"
+      ],
+      "answer": 2,
+      "explanation": "باستخدام اللوغاريتم الطبيعي يكون معامل مقلوب الحرارة المطلقة سالب حرارة التبخر مقسومة على ثابت الغاز. (الفصل 1، المحاضرة 3، الشريحة 11)",
+      "figure": "p-slope"
+    },
+    {
+      "q": "A plot of log₁₀ P versus 1/T has slope −2200 K. Estimate ΔHᵥ using R = 1.987 cal/(mol·K).",
+      "options": [
+        "4.37 kcal/mol",
+        "22.00 kcal/mol",
+        "10.07 kcal/mol",
+        "1.90 kcal/mol"
+      ],
+      "answer": 2,
+      "explanation": "نضرب مقدار الميل في 2.303 × 1.987 لأن اللوغاريتم عشري ثم نقسم على ألف. (الفصل 1، المحاضرة 3، الشريحة 11)",
+      "figure": "p-slope"
+    },
+    {
+      "q": "Two liquids have equal vapor pressures at T₁. Over a small rise to T₂, which has the larger pressure ratio if ΔHᵥ is constant for each?",
+      "options": [
+        "The one with the larger ΔHᵥ",
+        "The one with the smaller ΔHᵥ",
+        "Only the molar volume determines the ratio",
+        "Both ratios are exactly unity"
+      ],
+      "answer": 0,
+      "explanation": "في معادلة كلاوزيوس وكلابيرون يزداد لوغاريتم نسبة الضغط مع حرارة التبخر لنفس المجال الحراري. (الفصل 1، المحاضرة 3، الشريحة 11)",
+      "figure": "p-slope"
+    },
+    {
+      "q": "For a vapor-pressure ratio P₂/P₁ = 3, what is the corresponding value of ln(P₂/P₁) to use with R, without the factor 2.303?",
+      "options": [
+        "0.333",
+        "3.000",
+        "0.477",
+        "1.099"
+      ],
+      "answer": 3,
+      "explanation": "اللوغاريتم الطبيعي للعدد 3 يساوي 1.099 تقريباً، بينما 0.477 هو اللوغاريتم العشري. (الفصل 1، المحاضرة 3، الشريحة 11)",
+      "figure": "p-slope"
+    },
+    {
+      "q": "A liquid has ΔHᵥ = 40 kJ/mol near 300 K. Estimate P at 310 K if P at 300 K is 20 kPa and R = 8.314 J/(mol·K).",
+      "options": [
+        "20.7 kPa",
+        "11.9 kPa",
+        "33.6 kPa",
+        "53.6 kPa"
+      ],
+      "answer": 2,
+      "explanation": "نحوّل الحرارة المولية إلى 40000 جول ثم نحسب 20 × exp[(40000/8.314)(1/300 − 1/310)]. (الفصل 1، المحاضرة 3، الشريحة 11)",
+      "figure": "p-slope"
+    },
+    {
+      "q": "For water heated from 373 to 393 K, which expression equals ln(P₂/P₁) using ΔHᵥ = 9720 cal/mol?",
+      "options": [
+        "(9720/1.987)(1/373 − 1/393)",
+        "(9720/1.987)(1/100 − 1/120)",
+        "(9720/8.314)(1/373 − 1/393)",
+        "(9720/1.987)(1/393 − 1/373)"
+      ],
+      "answer": 0,
+      "explanation": "نختار ثابت الغاز بالسعرات ودرجات كلفن ونطرح مقلوب الحرارة الأعلى من مقلوب الأدنى. (الفصل 1، المحاضرة 3، الشريحة 12)",
+      "figure": "p-slope"
+    },
+    {
+      "q": "A liquid’s pressure rises from 1.00 to 1.95 atm between 373 and 393 K. What is the approximate molar heat of vaporization? R = 1.987 cal/(mol·K).",
+      "options": [
+        "4.23 kcal/mol",
+        "9.73 kcal/mol",
+        "0.67 kcal/mol",
+        "19.5 kcal/mol"
+      ],
+      "answer": 1,
+      "explanation": "نحسب 1.987 × ln(1.95) ÷ (1/373 − 1/393) فنجد نحو 9726 سعرة لكل مول. (الفصل 1، المحاضرة 3، الشريحة 12)",
+      "figure": "p-slope"
+    },
+    {
+      "q": "Which change permits water to boil at approximately 20 °C without changing its composition?",
+      "options": [
+        "Reducing external pressure to about 17.5 mmHg",
+        "Raising external pressure to 760 mmHg",
+        "Reducing external pressure to 700 mmHg",
+        "Increasing its mass at 1 atm"
+      ],
+      "answer": 0,
+      "explanation": "يبدأ الغليان حين يتساوى ضغط بخار الماء عند 20 مئوية مع الضغط المحيط وهو نحو 17.5 ملم زئبق. (الفصل 1، المحاضرة 3، الشريحة 13)",
+      "figure": "p-boil"
+    },
+    {
+      "q": "Pure water boils near 97.7 °C at 700 mmHg. What explains this observation at altitude?",
+      "options": [
+        "Atmospheric pressure has increased",
+        "Vaporization becomes exothermic",
+        "Less vapor pressure is needed for bubbles to persist",
+        "Water’s molar mass decreases"
+      ],
+      "answer": 2,
+      "explanation": "بانخفاض الضغط الخارجي يكفي ضغط بخار أقل للغليان ويُبلَغ عند حرارة أدنى. (الفصل 1، المحاضرة 3، الشريحة 13)",
+      "figure": "p-boil"
+    },
+    {
+      "q": "At constant pressure, why does continued heating of a boiling pure liquid leave its temperature nearly constant while both phases remain?",
+      "options": [
+        "Heat is no longer absorbed",
+        "Energy supplies the latent heat of vaporization",
+        "All heat converts vapor into liquid",
+        "The kinetic energy doubles every second"
+      ],
+      "answer": 1,
+      "explanation": "تُستهلك الطاقة في تحول السائل إلى بخار والتغلب على التجاذب، فتثبت حرارة الاتزان. (الفصل 1، المحاضرة 3، الشريحة 13)",
+      "figure": "p-boil"
+    },
+    {
+      "q": "A solvent boils at 80 °C under a local pressure of 600 mmHg. If the external pressure rises to 760 mmHg, how does the boiling point change?",
+      "options": [
+        "It must become exactly 100 °C",
+        "It rises above 80 °C",
+        "It remains exactly 80 °C",
+        "It falls below 80 °C"
+      ],
+      "answer": 1,
+      "explanation": "زيادة الضغط الخارجي تتطلب ارتفاع ضغط البخار، وهذا يتحقق بتسخين السائل إلى حرارة أعلى. (الفصل 1، المحاضرة 3، الشريحة 13)",
+      "figure": "p-boil"
+    },
+    {
+      "q": "How much latent heat is needed to vaporize 0.40 mol at its boiling point if ΔHᵥ = 9.72 kcal/mol?",
+      "options": [
+        "9.32 kcal",
+        "3.89 kcal",
+        "0.041 kcal",
+        "24.30 kcal"
+      ],
+      "answer": 1,
+      "explanation": "نضرب عدد المولات في الحرارة اللازمة للمول الواحد أي 0.40 × 9.72 = 3.888 كيلو سعرة. (الفصل 1، المحاضرة 3، الشريحة 13)",
+      "figure": "p-boil"
+    },
+    {
+      "q": "Which has the lower boiling point under identical pressure, n-pentane or neopentane, and why?",
+      "options": [
+        "Both must boil together because their masses match",
+        "Neopentane because branching reduces intermolecular contact",
+        "Neopentane because it has fewer carbon atoms",
+        "n-Pentane because it is less branched"
+      ],
+      "answer": 1,
+      "explanation": "يزيد التفرع من تراص شكل الجزيء نفسه فتقل مساحة التلامس وقوى التشتت بين الجزيئات. (الفصل 1، المحاضرة 3، الشريحة 14)",
+      "figure": "p-chain"
+    },
+    {
+      "q": "Why does a straight-chain alcohol usually boil above an ether of similar molar mass?",
+      "options": [
+        "Alcohols contain an ionic lattice",
+        "Ethers never have an electric dipole",
+        "Ether molecules are always heavier",
+        "Alcohol molecules can donate and accept hydrogen bonds with each other"
+      ],
+      "answer": 3,
+      "explanation": "تسمح مجموعة الهيدروكسيل بتكوين روابط هيدروجينية بين جزيئات الكحول. (الفصل 1، المحاضرة 3، الشريحة 14)",
+      "figure": "p-chain"
+    },
+    {
+      "q": "A carboxylic acid vapor exhibits an apparent molar mass approaching twice its formula mass. What best explains this?",
+      "options": [
+        "Hydrogen-bonded dimers",
+        "A lower atmospheric pressure alone",
+        "Complete fragmentation into ions",
+        "Loss of the carboxyl group"
+      ],
+      "answer": 0,
+      "explanation": "تتحد جزيئتان من الحمض بروابط هيدروجينية لتكوّنا ثنائياً فيقل عدد جسيمات البخار المستقلة. (الفصل 1، المحاضرة 3، الشريحة 14)",
+      "figure": "p-dimer"
+    },
+    {
+      "q": "Using the lecture’s rough homologous-series estimate, how much higher might the boiling point be after adding two CH₂ units to a straight-chain primary alcohol?",
+      "options": [
+        "72 °C",
+        "18 °C",
+        "9 °C",
+        "36 °C"
+      ],
+      "answer": 3,
+      "explanation": "الزيادة التقريبية لكل مجموعة ميثيلين هي 18 درجة ضمن هذه السلسلة، فالمجموع نحو 36 درجة. (الفصل 1، المحاضرة 3، الشريحة 14)",
+      "figure": "p-chain"
+    },
+    {
+      "q": "Two unbranched alkanes differ by three methylene groups. Why is a higher boiling point generally expected for the larger one?",
+      "options": [
+        "The longer molecule forms hydrogen bonds through CH₂",
+        "The larger electron cloud is more polarizable",
+        "Each methylene group contributes an ionic charge",
+        "Only the shorter molecule has dispersion forces"
+      ],
+      "answer": 1,
+      "explanation": "يزيد عدد الإلكترونات وقابليتها للاستقطاب مع امتداد السلسلة فتقوى قوى لندن بين الجزيئات. (الفصل 1، المحاضرة 3، الشريحة 14)",
+      "figure": "p-chain"
+    }
+  ]
+}

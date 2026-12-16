@@ -1,0 +1,425 @@
+{
+  "title": "Clinical Cases: Physical Pharmacy (Ch 1, 10, 18)",
+  "questions": [
+    {
+      "q": "A patient travels to altitude with a trapped 3.0 mL gas pocket in a flexible medical reservoir. Ambient pressure falls from 760 to 570 mmHg. Assuming constant T, free expansion and no leakage, what volume is expected?",
+      "options": [
+        "3.75 mL",
+        "2.25 mL",
+        "5.33 mL",
+        "4.0 mL"
+      ],
+      "answer": 3,
+      "explanation": "نطبق قانون بويل على الجيب الغازي، فنجد 3 × 760/570 = 4 مل، إذ يزداد الحجم بانخفاض الضغط. (تطبيق على الفصل 1، المحاضرة 2، الشريحة 6)",
+      "figure": "p-piston"
+    },
+    {
+      "q": "A respiratory lab collects 500 mL of dry expired gas at 37 °C. What would the volume be at 22 °C and the same pressure if no gas were lost?",
+      "options": [
+        "476 mL",
+        "841 mL",
+        "525 mL",
+        "297 mL"
+      ],
+      "answer": 0,
+      "explanation": "نستعمل قانون شارل للغاز الجاف، فنحسب 500 × 295.15/310.15 = 476 مل تقريباً. (تطبيق على الفصل 1، المحاضرة 2، الشريحة 8)",
+      "figure": "p-heat"
+    },
+    {
+      "q": "A sealed rigid vial contains only noncondensing gas at 1.10 atm and 20 °C. What pressure should a pharmacy quality team expect at 40 °C without leakage?",
+      "options": [
+        "2.20 atm",
+        "0.55 atm",
+        "1.18 atm",
+        "1.03 atm"
+      ],
+      "answer": 2,
+      "explanation": "نضرب الضغط الأول في نسبة 313.15/293.15. مضاعفة الرقم المئوي لا تعني مضاعفة الحرارة المطلقة. (تطبيق على الفصل 1، المحاضرة 2، الشريحة 9)",
+      "figure": "p-tank"
+    },
+    {
+      "q": "A pulmonary lab compares two dry gas samples. One occupies 1.2 L at 1.0 atm and 300 K, the other 1.0 L at 1.2 atm and 300 K. What can be concluded without knowing composition?",
+      "options": [
+        "Both contain equal numbers of moles",
+        "Both have equal masses",
+        "Both have equal densities",
+        "The first has twice as many molecules"
+      ],
+      "answer": 0,
+      "explanation": "حاصل الضغط والحجم متساوٍ والحرارة واحدة، فتتساوى المولات من PV = nRT حتى إن اختلفت الكتل المولية. (تطبيق على الفصل 1، المحاضرة 2، الشريحة 10)",
+      "figure": "p-twin"
+    },
+    {
+      "q": "A gas-release assay on a pharmaceutical sample produces a moist gas. The analyst uses total pressure in n = PV/RT. What happens to the calculated yield of the target gas?",
+      "options": [
+        "It is unchanged",
+        "The sign depends on the vessel shape",
+        "It is underestimated",
+        "It is overestimated"
+      ],
+      "answer": 3,
+      "explanation": "يشمل الضغط الكلي مساهمة بخار الماء، فتزيد المولات المحسوبة للغاز المطلوب عند عدم طرحها. (تطبيق على الفصل 1، المحاضرة 2، الشريحة 14)",
+      "figure": "p-assay"
+    },
+    {
+      "q": "A hospital inventory estimate uses PV = nRT for a compressed medical gas. Its measured compressibility factor PV/(nRT) is 0.90. How does the ideal estimate compare with the actual amount?",
+      "options": [
+        "It is 90% below the actual amount",
+        "It equals the actual amount",
+        "It is 10% below the actual amount",
+        "It is 10% above the actual amount"
+      ],
+      "answer": 2,
+      "explanation": "الكمية المحسوبة مثالياً PV/RT تساوي 0.90 من عدد المولات الفعلي، فتقل عنه بعُشره. (تطبيق على الفصل 1، المحاضرة 2، الشريحة 18)",
+      "figure": "p-real"
+    },
+    {
+      "q": "An inhaler with a liquefied propellant briefly cools after successive actuations. Which mechanism most directly explains the cooling?",
+      "options": [
+        "Vaporization of more propellant absorbs latent heat",
+        "Higher temperature is required for every expansion",
+        "The active drug necessarily decomposes",
+        "Condensation consumes all thermal energy"
+      ],
+      "answer": 0,
+      "explanation": "يتبخر جزء من الدافع لتعويض البخار المفقود ويمتص حرارة كامنة من العبوة ومحتوياتها. (تطبيق على الفصل 1، المحاضرة 3، الشريحة 8)",
+      "figure": "p-spray"
+    },
+    {
+      "q": "Two inhaler canisters at the same T show similar vapor pressure but have very different remaining fill masses. Why is pressure alone a poor dose counter while liquid propellant remains?",
+      "options": [
+        "The pressure gauge measures only drug mass",
+        "Vapor pressure reflects phase equilibrium more than remaining liquid amount",
+        "Propellant never leaves the device",
+        "Pressure is fixed solely by the number of prior actuations"
+      ],
+      "answer": 1,
+      "explanation": "يبقى ضغط الاتزان متقارباً ما دام الدافع السائل وبخاره موجودين عند نفس الحرارة، لذلك لا يقيس الضغط عدد الجرعات المتبقية بدقة. (تطبيق على الفصل 1، المحاضرة 3، الشريحة 8)",
+      "figure": "p-spray"
+    },
+    {
+      "q": "An opened bottle of a volatile oral preparation loses solvent over several days. Which change distinguishes it from a sealed equilibrated bottle?",
+      "options": [
+        "The solvent’s critical temperature falls to room temperature",
+        "The vapor must remain saturated above the open surface everywhere",
+        "Escaping vapor is continually carried away, limiting condensation",
+        "Open air prevents evaporation"
+      ],
+      "answer": 2,
+      "explanation": "يزيل الهواء المتجدد جزءاً من البخار فيقل العائد بالتكاثف ويستمر الفقد الصافي للمذيب. (تطبيق على الفصل 1، المحاضرة 3، الشريحة 9)",
+      "figure": "p-equilibrium"
+    },
+    {
+      "q": "A formulation scientist compares two volatile anesthetic liquids at the same T. Liquid A has a higher saturated vapor pressure than B. What follows at the same total pressure for separate saturated gas spaces?",
+      "options": [
+        "A has a higher equilibrium vapor mole fraction",
+        "Both must have identical vapor fractions",
+        "A must have a higher molar mass",
+        "B must have no vapor"
+      ],
+      "answer": 0,
+      "explanation": "لخليط غازي مثالي يساوي الكسر المولي الضغط الجزئي مقسوماً على الضغط الكلي، فتكون حصة A أكبر، ولا يحدد ذلك القوة الدوائية. (تطبيق على الفصل 1، المحاضرة 3، الشريحة 10)",
+      "figure": "p-curves"
+    },
+    {
+      "q": "A heat-sensitive extract deteriorates near its solvent’s normal boiling point. Which physical principle allows evaporation by boiling at a lower temperature?",
+      "options": [
+        "Adding heat lowers the saturation pressure",
+        "Decreasing external pressure lowers the boiling threshold",
+        "Increasing pressure reduces the boiling temperature",
+        "Boiling requires the critical temperature"
+      ],
+      "answer": 1,
+      "explanation": "عند خفض الضغط الخارجي يتحقق شرط الغليان بضغط بخار أقل وعند حرارة أدنى، فيقل التعرض للحرارة. (تطبيق على الفصل 1، المحاضرة 3، الشريحة 13)",
+      "figure": "p-boil"
+    },
+    {
+      "q": "A pharmacy team notes that water boils below 100 °C at a high-altitude site. Why can a process based only on seeing bubbles give a different thermal exposure there?",
+      "options": [
+        "Vapor bubbles prove a fixed 100 °C at any altitude",
+        "Latent heat is always zero at altitude",
+        "Lower pressure raises the boiling temperature",
+        "Boiling occurs at a lower equilibrium temperature"
+      ],
+      "answer": 3,
+      "explanation": "مشاهدة الغليان تثبت بلوغ ضغط البخار للضغط المحيط، وتختلف الحرارة الموافقة باختلاف الموقع. (تطبيق على الفصل 1، المحاضرة 3، الشريحة 13)",
+      "figure": "p-boil"
+    },
+    {
+      "q": "Two oral suspensions of chloramphenicol palmitate deliver equal labeled doses but show different dissolution profiles at matched particle sizes and identical vehicle pH and viscosity. Which untested attribute could account for this?",
+      "options": [
+        "Crystal polymorph",
+        "Acidity of the identical vehicle",
+        "Nominal dose per serving",
+        "Mean diameter of the matched particles"
+      ],
+      "answer": 0,
+      "explanation": "قد تعطي الأشكال البلورية للدواء نفسه سرعات انحلال مختلفة تؤثر في الكمية المتاحة للامتصاص رغم تساوي الجرعة. (تطبيق على الفصل 1، المحاضرة 4، الشريحة 8)",
+      "figure": "p-poly"
+    },
+    {
+      "q": "A stored tablet batch develops slower dissolution with no chemical degradation and new crystalline peaks. Which change best unifies these findings?",
+      "options": [
+        "Complete chemical hydrolysis",
+        "Conversion to a more stable, less soluble polymorph",
+        "A larger declared dose on the label",
+        "A change only in the assay units"
+      ],
+      "answer": 1,
+      "explanation": "يتوافق تبدل قمم الحيود وبطء الانحلال مع تحول بلوري إلى شكل أقل ذوباناً، ويحتاج تحديده إلى مقارنة مرجعية. (تطبيق على الفصل 1، المحاضرة 4، الشريحة 9)",
+      "figure": "p-switch"
+    },
+    {
+      "q": "A dispensing calculation requires 90 mg of anhydrous drug equivalent. A pure monohydrate has formula mass 198 g/mol versus 180 g/mol anhydrous. What mass contains that equivalent?",
+      "options": [
+        "108 mg",
+        "99 mg",
+        "81.8 mg",
+        "90 mg"
+      ],
+      "answer": 1,
+      "explanation": "كل 198 جزءاً من المميّه تعطي 180 جزءاً من المادة اللامائية، فنحسب 90 × 198/180 = 99 ملغ. (تطبيق على الفصل 1، المحاضرة 4، الشريحة 10)",
+      "figure": "p-hydrate"
+    },
+    {
+      "q": "A rapidly cooled amorphous drug initially dissolves well. After storage, sharp diffraction peaks appear and dissolution slows. What best explains both findings?",
+      "options": [
+        "Conversion entirely to a gas",
+        "Recrystallization during storage",
+        "Only a rise in apparent bulk volume",
+        "Further loss of molecular order"
+      ],
+      "answer": 1,
+      "explanation": "عودة القمم الحادة تدل على تكوّن نظام بلوري، وقد يزيل التبلور ميزة الانحلال السريع للشكل غير المتبلور. (تطبيق على الفصل 1، المحاضرة 4، الشريحة 11)",
+      "figure": "p-order"
+    },
+    {
+      "q": "A pharmacist needs to distinguish two drug lots with identical chemical assays but suspected lattice differences. Which comparison is most informative?",
+      "options": [
+        "Solution color after complete dissolution",
+        "Mass spectra of fully dissolved samples",
+        "Molar concentration after complete dissolution",
+        "Powder X-ray diffraction patterns"
+      ],
+      "answer": 3,
+      "explanation": "يرتبط نمط حيود المسحوق بترتيب الوحدات داخل البلورة، أما إذابة العينة فقد تزيل معلومات الشبكة الأصلية. (تطبيق على الفصل 1، المحاضرة 4، الشريحة 13)",
+      "figure": "p-xray"
+    },
+    {
+      "q": "A pure crystalline excipient is melting during thermal analysis. Heat enters while its temperature briefly stays constant. What should the analyst infer?",
+      "options": [
+        "The sample has stopped absorbing energy",
+        "The energy is being used for a phase transition",
+        "The solid is undergoing complete chemical decomposition",
+        "The detector necessarily failed"
+      ],
+      "answer": 1,
+      "explanation": "يحتاج الانتقال من البلورة إلى السائل إلى حرارة كامنة مع ثبات درجة الحرارة عند الاتزان. (تطبيق على الفصل 1، المحاضرة 4، الشريحة 15)",
+      "figure": "p-fusion"
+    },
+    {
+      "q": "In a simplified model of dissolved oxygen in plasma, oxygen partial pressure doubles at constant T. What change is expected for physically dissolved oxygen alone?",
+      "options": [
+        "It stays fixed",
+        "It halves",
+        "It doubles",
+        "It quadruples"
+      ],
+      "answer": 2,
+      "explanation": "حسب قانون هنري يتناسب الجزء الذائب فيزيائياً مع الضغط الجزئي، ويختلف ذلك عن الأكسجين المرتبط بالهيموغلوبين. (تطبيق على الفصل 10، الصفحة 9)",
+      "figure": "p-henry"
+    },
+    {
+      "q": "A diver ascends rapidly, reducing ambient pressure before dissolved inert gas has equilibrated. Which physical change favors bubble formation?",
+      "options": [
+        "Gas equilibrium solubility rises immediately",
+        "Gas molecules gain infinite solubility",
+        "All dissolved gas chemically binds to water",
+        "The tissue liquid becomes supersaturated relative to the lower gas pressure"
+      ],
+      "answer": 3,
+      "explanation": "ينخفض تركيز الإشباع مع انخفاض الضغط الجزئي، وقد يبقى الغاز مؤقتاً بتركيز يتجاوز الحد الجديد فتتكون فقاعات. (تطبيق على الفصل 10، الصفحة 9)",
+      "figure": "p-fizz"
+    },
+    {
+      "q": "A weakly acidic drug remains clear at alkaline pH but precipitates after mixing with an acidic vehicle. What is the likely precipitate?",
+      "options": [
+        "Hydroxide ions alone",
+        "The highly soluble anion",
+        "The buffer’s water molecules",
+        "The poorly soluble neutral acid"
+      ],
+      "answer": 3,
+      "explanation": "تؤدي الحموضة إلى زيادة الشكل الجزيئي للحمض، فإذا تجاوز تركيزه الذوبانية الذاتية انفصل الصلب. (تطبيق على الفصل 10، الصفحة 18)",
+      "figure": "p-acid"
+    },
+    {
+      "q": "A weak base has conjugate-acid pKa 8.0 and S₀ = 0.20 mg/mL. At pH 7.0, can a target of 3.0 mg/mL remain fully dissolved under the simple aqueous model?",
+      "options": [
+        "No, capacity is 2.2 mg/mL",
+        "Yes, capacity is 3.2 mg/mL",
+        "No, capacity is 0.22 mg/mL",
+        "Yes, capacity is 20.2 mg/mL"
+      ],
+      "answer": 0,
+      "explanation": "ذوبانية القاعدة الكلية 0.20 × (1 + 10¹) = 2.2 ملغ/مل، وهي أقل من التركيز المقترح. (تطبيق على الفصل 10، الصفحة 18)",
+      "figure": "p-base"
+    },
+    {
+      "q": "A weak acid has pKa 6.0 and S₀ = 0.10 mg/mL. At pH 7, how much of a 150 mg load in 100 mL remains undissolved at equilibrium?",
+      "options": [
+        "110 mg",
+        "140 mg",
+        "50 mg",
+        "40 mg"
+      ],
+      "answer": 3,
+      "explanation": "السعة 0.10 × (1 + 10) = 1.10 ملغ/مل، أي يذوب 110 ملغ من أصل 150 ويبقى 40 ملغ. (تطبيق على الفصل 10، الصفحة 19)",
+      "figure": "p-threshold"
+    },
+    {
+      "q": "A poorly soluble drug in a concentrated hydroalcoholic vehicle forms crystals after aqueous dilution despite a lower drug concentration. What explains this paradox?",
+      "options": [
+        "Dilution always increases the alcohol fraction",
+        "Crystals must indicate molecular degradation",
+        "The solvent capacity decreased more than the drug concentration",
+        "Water always raises intrinsic solubility"
+      ],
+      "answer": 2,
+      "explanation": "قد تقل الذوبانية بشدة عند انخفاض نسبة المذيب المساعد فيتجاوز التركيز المخفف حد الإشباع الجديد. (تطبيق على الفصل 10، الصفحة 20)",
+      "figure": "p-cosolvent"
+    },
+    {
+      "q": "A patient takes tetracycline together with a calcium-rich product. Which physical-pharmacy mechanism can reduce the fraction available for absorption?",
+      "options": [
+        "Conversion of all calcium into a cosolvent",
+        "A rise in tetracycline vapor pressure",
+        "Formation of a more volatile gas",
+        "Formation of a poorly soluble calcium complex"
+      ],
+      "answer": 3,
+      "explanation": "قد يرتبط الدواء بالكالسيوم مكوّناً معقداً قليل الذوبان فتقل كمية الدواء الحر المتاحة للامتصاص. (تطبيق على الفصل 10، الصفحة 21)",
+      "figure": "p-complex"
+    },
+    {
+      "q": "A compatibility study predicts an ionic product of 8 × 10⁻⁸ after two clear formulations are mixed. The relevant Ksp is 2 × 10⁻⁸ in the same units. Which conclusion follows?",
+      "options": [
+        "The two solutions must be at equilibrium",
+        "The mixture is undersaturated by a factor of four",
+        "The mixture is supersaturated and precipitation is favored",
+        "No solid could form because both stocks were clear"
+      ],
+      "answer": 2,
+      "explanation": "حاصل الأيونات بعد المزج يساوي أربعة أمثال حاصل الإذابة، فيُرجح الترسب حتى إن لم يظهر فوراً. (تطبيق على الفصل 10، الصفحة 23)",
+      "figure": "p-ksp"
+    },
+    {
+      "q": "For a weak acid, only neutral HA enters an oil model membrane and K = 20. At aqueous pH one unit above pKa, what is D = total oil/total water?",
+      "options": [
+        "2.00",
+        "1.82",
+        "10.0",
+        "220"
+      ],
+      "answer": 1,
+      "explanation": "نسبة الأنيون إلى الحمض الحر 10، لذا نقسم K على 11 لنحصل على 1.82 مع إهمال التجمع في الزيت. (تطبيق على الفصل 10، الصفحة 26)",
+      "figure": "p-partition"
+    },
+    {
+      "q": "Two emulsions have equal oil and water volumes and K = 5.33. An acid has Ka = 6.4 × 10⁻⁵. What total mass per mL of water maintains 0.25 mg/mL aqueous HA at pH 5?",
+      "options": [
+        "3.18 mg",
+        "1.74 mg",
+        "0.25 mg",
+        "1.59 mg"
+      ],
+      "answer": 0,
+      "explanation": "عند pH يساوي 5 تصبح نسبة التأين 6.4، فنحسب 0.25 × (5.33 + 1 + 6.4) = 3.1825 ملغ لكل مل ماء. (تطبيق على الفصل 10، الصفحة 32)",
+      "figure": "p-preserve"
+    },
+    {
+      "q": "A patient reports grittiness in a suspension. Which investigation can show a few unusually large particles even if the average size is acceptable?",
+      "options": [
+        "Inspect representative microscopic fields and the upper tail of the size distribution",
+        "Measure only the mean particle size again",
+        "Determine only the solvent boiling point",
+        "Read only the labeled drug strength"
+      ],
+      "answer": 0,
+      "explanation": "يمكن أن تسبب نسبة صغيرة من الجسيمات الخشنة الإحساس بالخشونة من دون أن تغيّر المتوسط كثيراً. (تطبيق على الفصل 18، الصفحة 3)",
+      "figure": "p-scope"
+    },
+    {
+      "q": "A suspension is reformulated with half the particle diameter and twice the continuous-phase viscosity. Under Stokes conditions, what is the new settling rate relative to the original?",
+      "options": [
+        "2",
+        "1/8",
+        "1/2",
+        "1/4"
+      ],
+      "answer": 1,
+      "explanation": "تخفيض القطر إلى النصف يعطي ربع السرعة ثم مضاعفة اللزوجة تنصفها مجدداً فتبلغ الثمن. (تطبيق على الفصل 18، الصفحة 4)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "A poorly soluble oral drug is micronized from 40 to 10 µm without aggregation or polymorphic change. At equal mass, what predicts a faster initial dissolution rate?",
+      "options": [
+        "A sixteenfold decrease in total area",
+        "An obligatory change in pKa",
+        "A fourfold increase in exposed area",
+        "A fourfold increase in molecular weight"
+      ],
+      "answer": 2,
+      "explanation": "تتناسب المساحة لكل غرام عكسياً مع القطر عند ثبات الكثافة والشكل، فتزداد أربعة أمثال. (تطبيق على الفصل 18، الصفحة 5)",
+      "figure": "p-surface"
+    },
+    {
+      "q": "A capsule blend weighs 300 mg per fill and occupies 0.60 mL. Its true density is 1.25 g/mL. What is the porosity of the fill?",
+      "options": [
+        "60%",
+        "40%",
+        "75%",
+        "50%"
+      ],
+      "answer": 0,
+      "explanation": "الحجم الحقيقي 0.300/1.25 = 0.24 مل، فتكون نسبة الفراغ (0.60 − 0.24)/0.60 = 60 بالمئة. (تطبيق على الفصل 18، الصفحة 7)",
+      "figure": "p-bed"
+    },
+    {
+      "q": "A 500 mg capsule blend has bulk density 0.625 g/mL. What minimum internal volume is required in the stated untapped condition?",
+      "options": [
+        "0.313 mL",
+        "0.50 mL",
+        "0.80 mL",
+        "1.25 mL"
+      ],
+      "answer": 2,
+      "explanation": "نحوّل 500 ملغ إلى نصف غرام ونقسم على الكثافة الظاهرية فنحصل على 0.80 مل قبل الرص. (تطبيق على الفصل 18، الصفحة 9)",
+      "figure": "p-bulk"
+    },
+    {
+      "q": "During capsule filling, a cohesive fine powder bridges above the feed opening. What immediate quality problem is most likely?",
+      "options": [
+        "A uniform rise in melting point",
+        "Variable fill mass between capsules",
+        "An identical increase in every particle diameter",
+        "A predictable increase in molecular potency"
+      ],
+      "answer": 1,
+      "explanation": "يقطع تكوّن الجسور تدفق المسحوق فتتباين كتلة التعبئة بين الكبسولات وقد تتأثر كمية الدواء فيها. (تطبيق على الفصل 18، الصفحة 9)",
+      "figure": "p-flow"
+    },
+    {
+      "q": "A pharmacy replaces a powder grade of bulk density 0.80 g/mL with one of 0.50 g/mL. For the same untapped scoop volume, how does delivered mass change?",
+      "options": [
+        "It remains identical",
+        "It increases by 60%",
+        "It decreases by 37.5%",
+        "It decreases by 60%"
+      ],
+      "answer": 2,
+      "explanation": "عند ثبات حجم المكيال تكون نسبة الكتلتين 0.50/0.80 = 0.625، أي ينقص الوزن بنسبة 37.5 بالمئة. (تطبيق على الفصل 18، الصفحة 9)",
+      "figure": "p-density"
+    }
+  ]
+}

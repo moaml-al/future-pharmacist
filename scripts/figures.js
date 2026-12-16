@@ -39,12 +39,24 @@ const figureDialog = document.getElementById('figureDialog');
 function questionIllustration(question) {
   if (!question.figure) return '';
   const ids = question.figure.split(' ');
-  const molecules = ids.every(id => /^m\d+$/.test(id));
-  const reproductive = ids.length === 1 && /^r-[a-z]+$/.test(ids[0]);
-  if (!molecules && !reproductive && (ids.length !== 1 || !/^[a-z]+$/.test(ids[0]))) return '';
-  const atlas = molecules ? 'molecules' : reproductive ? 'reproduction' : 'immunity';
-  const description = molecules ? 'Chemical structure' : reproductive
-    ? 'Reproductive physiology diagram' : 'Immune system illustration';
+  let atlas, description;
+  if (ids.every(id => /^m\d+$/.test(id))) {
+    atlas = 'molecules';
+    description = 'Chemical structure';
+  } else if (ids.length !== 1) {
+    return '';
+  } else if (/^p-[a-z]+$/.test(ids[0])) {
+    atlas = 'physical';
+    description = 'Physical pharmacy diagram';
+  } else if (/^r-[a-z]+$/.test(ids[0])) {
+    atlas = 'reproduction';
+    description = 'Reproductive physiology diagram';
+  } else if (/^[a-z]+$/.test(ids[0])) {
+    atlas = 'immunity';
+    description = 'Immune system illustration';
+  } else {
+    return '';
+  }
   const diagrams = ids.map((id,i) => `
     <span class="diagram">
       <svg role="img" aria-label="${description} ${i+1}" stroke-linecap="round" stroke-linejoin="round">

@@ -1,0 +1,1169 @@
+{
+  "title": "Ch 10: Solubility & Distribution",
+  "questions": [
+    {
+      "q": "Which measurement gives the equilibrium solubility of a solid at 25 °C?",
+      "options": [
+        "Mass of residual crystals alone",
+        "Total mass of solid added at any temperature",
+        "Concentration of dissolved material in a saturated solution at 25 °C",
+        "Time for half the solid to disappear"
+      ],
+      "answer": 2,
+      "explanation": "الذوبانية الكمية هي تركيز المذاب عند الإشباع والاتزان في درجة حرارة محددة. (الفصل 10، الصفحة 1)",
+      "figure": "p-sat"
+    },
+    {
+      "q": "What best describes dissolution qualitatively?",
+      "options": [
+        "Mechanical suspension of coarse particles",
+        "Spontaneous mixing to form a homogeneous molecular dispersion under favorable conditions",
+        "A persistent boundary between two liquid phases",
+        "Compaction of crystals into one solid"
+      ],
+      "answer": 1,
+      "explanation": "يتوزع المذاب على المستوى الجزيئي أو الأيوني داخل طور متجانس. (الفصل 10، الصفحة 1)",
+      "figure": "p-sat"
+    },
+    {
+      "q": "A solution contains 100 g of dissolved glucose where equilibrium permits 91 g in that amount of solvent. How much crystallizes on equilibration without solvent loss?",
+      "options": [
+        "0 g",
+        "9 g",
+        "91 g",
+        "100 g"
+      ],
+      "answer": 1,
+      "explanation": "المحلول فوق مشبع، والكمية الزائدة عن حد الإشباع تساوي 100 − 91 = 9 غرامات. (الفصل 10، الصفحة 1)",
+      "figure": "p-sat"
+    },
+    {
+      "q": "A seed crystal dissolves completely and the final concentration remains below the equilibrium limit. What was the initial state?",
+      "options": [
+        "Saturated with solid present",
+        "Supersaturated",
+        "At the precipitation threshold",
+        "Unsaturated"
+      ],
+      "answer": 3,
+      "explanation": "وجود سعة لإذابة كمية إضافية مع بقاء التركيز دون الحد يعني أن المحلول غير مشبع. (الفصل 10، الصفحة 1)",
+      "figure": "p-sat"
+    },
+    {
+      "q": "A concentrated sodium thiosulfate solution remains clear on cooling but crystallizes after seeding. What delayed crystallization?",
+      "options": [
+        "Absence of any dissolved solute",
+        "Destruction of all solute by cooling",
+        "A barrier to forming the first stable nucleus",
+        "Permanent increase in the cold equilibrium solubility"
+      ],
+      "answer": 2,
+      "explanation": "يمكن أن يبقى المحلول فوق المشبع صافياً إلى أن تتوفر نواة يبدأ منها نمو البلورات. (الفصل 10، الصفحة 2)",
+      "figure": "p-sat"
+    },
+    {
+      "q": "In comparing equilibrium solubilities of an ionizable drug, which pair of experimental variables must be reported for a meaningful comparison?",
+      "options": [
+        "Tablet mass and disintegration time alone",
+        "Temperature and pH",
+        "Vessel diameter and liquid depth alone",
+        "Stirring speed and mixing duration alone"
+      ],
+      "answer": 1,
+      "explanation": "تغيّر الحرارة اتزان الذوبان ويغيّر الأس الهيدروجيني نسبة الأشكال المتأينة للمادة. (الفصل 10، الصفحة 2)",
+      "figure": "p-dissolving"
+    },
+    {
+      "q": "A solvent expands on warming without mass loss. Which concentration is based on kilograms of solvent and therefore stays fixed?",
+      "options": [
+        "Normality",
+        "Molarity",
+        "Percent w/v",
+        "Molality"
+      ],
+      "answer": 3,
+      "explanation": "المولالية هي عدد مولات المذاب لكل كيلوغرام من المذيب، فلا يدخل الحجم في تعريفها. (الفصل 10، الصفحة 3)",
+      "figure": "p-units"
+    },
+    {
+      "q": "A solution has 0.25 mol solute and 4.75 mol solvent. What is the mole fraction of solute?",
+      "options": [
+        "0.950",
+        "0.050",
+        "0.0526",
+        "0.250"
+      ],
+      "answer": 1,
+      "explanation": "نقسم مولات المذاب على مجموع المولات أي 0.25/5. (الفصل 10، الصفحة 3)",
+      "figure": "p-units"
+    },
+    {
+      "q": "For complete neutralization, 0.20 mol/L of a diprotic acid supplies how many equivalents per liter?",
+      "options": [
+        "2.00",
+        "0.10",
+        "0.40",
+        "0.20"
+      ],
+      "answer": 2,
+      "explanation": "عند تعادل البروتونين يعطي كل مول مكافئين، فتساوي العيارية ضعف المولارية. (الفصل 10، الصفحة 3)",
+      "figure": "p-units"
+    },
+    {
+      "q": "One gram of boric acid needs 18 mL of water or 4 mL of glycerin. What are the respective USP terms?",
+      "options": [
+        "Sparingly soluble and very soluble",
+        "Freely soluble and soluble",
+        "Slightly soluble and soluble",
+        "Soluble and freely soluble"
+      ],
+      "answer": 3,
+      "explanation": "تقع 18 ضمن مجال 10 إلى 30 جزءاً، و4 ضمن مجال 1 إلى 10 أجزاء من المذيب. (الفصل 10، الصفحة 3)",
+      "figure": "p-units"
+    },
+    {
+      "q": "Which solvent requirement corresponds to a very soluble substance in the lecture’s USP table?",
+      "options": [
+        "600 mL/g",
+        "60 mL/g",
+        "6 mL/g",
+        "0.6 mL/g"
+      ],
+      "answer": 3,
+      "explanation": "تعني الذوبانية العالية جداً الحاجة إلى أقل من جزء واحد من المذيب لجزء من المذاب. (الفصل 10، الصفحة 3)",
+      "figure": "p-units"
+    },
+    {
+      "q": "Which pair is correctly classified for 65 mL/g and 650 mL/g, respectively?",
+      "options": [
+        "Very slightly soluble and freely soluble",
+        "Slightly soluble and practically insoluble",
+        "Sparingly soluble and slightly soluble",
+        "Soluble and sparingly soluble"
+      ],
+      "answer": 2,
+      "explanation": "تقع 65 ضمن 30–100 و650 ضمن 100–1000 جزء من المذيب. (الفصل 10، الصفحة 3)",
+      "figure": "p-units"
+    },
+    {
+      "q": "A drug requires 4000 mL/g and another requires 14000 mL/g. Which classifications apply in order?",
+      "options": [
+        "Both practically insoluble",
+        "Sparingly soluble and slightly soluble",
+        "Very slightly soluble and practically insoluble",
+        "Slightly soluble and very slightly soluble"
+      ],
+      "answer": 2,
+      "explanation": "يقع الأول بين ألف وعشرة آلاف جزء، والثاني يحتاج أكثر من عشرة آلاف جزء. (الفصل 10، الصفحة 3)",
+      "figure": "p-units"
+    },
+    {
+      "q": "Which molecular events must be considered in the energy balance of mixing A and B?",
+      "options": [
+        "Forming only A–A contacts",
+        "Breaking A–B contacts only",
+        "Removing entropy from the system entirely",
+        "Breaking like contacts and creating unlike contacts"
+      ],
+      "answer": 3,
+      "explanation": "يتطلب المزج فصل بعض الجزيئات المتشابهة وتكوين تجاذبات جديدة بين المذاب والمذيب. (الفصل 10، الصفحة 4)",
+      "figure": "p-affinity"
+    },
+    {
+      "q": "In a simple continuum model, changing the dielectric constant from 20 to 80 at fixed separation changes the magnitude of ionic attraction by what factor?",
+      "options": [
+        "16",
+        "1/4",
+        "4",
+        "1/16"
+      ],
+      "answer": 1,
+      "explanation": "تتناسب قوة التجاذب الكهروستاتيكي عكسياً مع ثابت العزل، فنحسب 20/80. (الفصل 10، الصفحة 4)",
+      "figure": "p-dielectric"
+    },
+    {
+      "q": "Using the approximate class values in the notes, which ranking is in decreasing dielectric constant?",
+      "options": [
+        "Hydrocarbons, ketones, alcohols, glycols, water",
+        "Ketones, water, glycols, hydrocarbons, alcohols",
+        "Water, glycols, alcohols, ketones, hydrocarbons",
+        "Glycols, water, hydrocarbons, alcohols, ketones"
+      ],
+      "answer": 2,
+      "explanation": "القيم التقريبية في المحاضرة هي 80 ثم 50 ثم 30 ثم 20 ثم نحو 5، وتختلف القيم الفعلية باختلاف المركب. (الفصل 10، الصفحة 4)",
+      "figure": "p-dielectric"
+    },
+    {
+      "q": "Which medium best matches naphthalene by the principle of similar intermolecular forces?",
+      "options": [
+        "Aqueous glucose",
+        "Water",
+        "Aqueous sodium chloride",
+        "Benzene"
+      ],
+      "answer": 3,
+      "explanation": "النفثالين والبنزين غير قطبيين غالباً، فتنسجم قوى التشتت بينهما. (الفصل 10، الصفحة 5)",
+      "figure": "p-affinity"
+    },
+    {
+      "q": "What usually happens to water solubility as the carbon chain of a monohydric alcohol grows beyond five carbons?",
+      "options": [
+        "It decreases as the hydrophobic portion grows",
+        "It increases because each carbon adds a hydroxyl group",
+        "It approaches that of an ionic salt",
+        "It becomes independent of chain length"
+      ],
+      "answer": 0,
+      "explanation": "يزداد أثر الجزء الهيدروكربوني الكاره للماء بينما يبقى عدد مجموعات الهيدروكسيل ثابتاً. (الفصل 10، الصفحة 5)",
+      "figure": "p-chain"
+    },
+    {
+      "q": "Which structural change increases water miscibility when comparing the butanol isomers discussed?",
+      "options": [
+        "Replacing OH with a hydrocarbon chain",
+        "Removing the only OH group",
+        "Branching from n-butanol to tert-butanol",
+        "Adding two methylene groups to n-butanol"
+      ],
+      "answer": 2,
+      "explanation": "يزيد التفرع من قابلية امتزاج الكحول الثالثي بالماء مقارنة بالكحول المستقيم المناظر. (الفصل 10، الصفحة 5)",
+      "figure": "p-chain"
+    },
+    {
+      "q": "Why are glycerin and low-molecular-weight polyethylene glycols compatible with water?",
+      "options": [
+        "They lack oxygen atoms",
+        "They are permanently charged salts",
+        "They provide multiple sites for hydrogen bonding",
+        "They exclude all polar interactions"
+      ],
+      "answer": 2,
+      "explanation": "تتيح مجموعات الهيدروكسيل وأكسجين الإيثر ارتباطات هيدروجينية متعددة مع الماء. (الفصل 10، الصفحة 5)",
+      "figure": "p-hydrogen"
+    },
+    {
+      "q": "In hydration of Na⁺, which side of a water molecule points preferentially toward the ion?",
+      "options": [
+        "A covalently bound chloride",
+        "The partially negative oxygen",
+        "The two partially positive hydrogens",
+        "Either side with identical probability near the ion"
+      ],
+      "answer": 1,
+      "explanation": "ينجذب قطب الماء السالب عند الأكسجين إلى الكاتيون، وهو تآثر أيون مع ثنائي قطب. (الفصل 10، الصفحة 6)",
+      "figure": "p-dielectric"
+    },
+    {
+      "q": "How does water help dissolve HCl by a mechanism beyond dielectric screening?",
+      "options": [
+        "Water accepts a proton to yield hydronium and chloride",
+        "Water reduces chloride to chlorine",
+        "Water precipitates molecular HCl",
+        "Water becomes completely nonpolar"
+      ],
+      "answer": 0,
+      "explanation": "يعمل الماء قاعدة تستقبل البروتون من الحمض فينتج H₃O⁺ وCl⁻. (الفصل 10، الصفحة 6)",
+      "figure": "p-hydrogen"
+    },
+    {
+      "q": "What property allows water to donate a proton to a base or accept one from an acid?",
+      "options": [
+        "Absence of polarity",
+        "Only dispersion forces",
+        "Amphiprotic behavior",
+        "Permanent ionization of all molecules"
+      ],
+      "answer": 2,
+      "explanation": "يستطيع الماء منح البروتون أو استقباله بحسب الشريك في التفاعل. (الفصل 10، الصفحة 6)",
+      "figure": "p-hydrogen"
+    },
+    {
+      "q": "Why do nonpolar solvents dissolve many oils but poorly solvate inorganic salts?",
+      "options": [
+        "Dispersion favors oil mixing but weak dielectric screening leaves ions tightly associated",
+        "They ionize every solute completely",
+        "They form stronger ion–dipole contacts than water",
+        "They have extremely high dielectric constants"
+      ],
+      "answer": 0,
+      "explanation": "تلائم قوى التشتت الزيوت بينما يضعف فصل الأيونات في الوسط منخفض العزل. (الفصل 10، الصفحة 7)",
+      "figure": "p-affinity"
+    },
+    {
+      "q": "Which semipolar substance can improve compatibility between water and ether in the lecture example?",
+      "options": [
+        "Naphthalene",
+        "Paraffin wax",
+        "Solid NaCl",
+        "Acetone"
+      ],
+      "answer": 3,
+      "explanation": "للأسيتون مجموعة كربونيل قطبية وأجزاء عضوية، فيساعد على تقارب خواص الوسطين. (الفصل 10، الصفحة 7)",
+      "figure": "p-layers"
+    },
+    {
+      "q": "Under which conditions is the simple form C = σp most appropriate?",
+      "options": [
+        "A strongly reacting gas at arbitrary pH",
+        "Any concentrated gas mixture regardless of pressure",
+        "Dilute nonreacting gas at equilibrium and fixed temperature",
+        "A rapidly warming liquid before equilibration"
+      ],
+      "answer": 2,
+      "explanation": "يربط قانون هنري التركيز بالضغط الجزئي عند اتزان وحرارة ثابتة، وقد يغيّر التفاعل الكيميائي الكمية الكلية الممتصة. (الفصل 10، الصفحة 8)",
+      "figure": "p-henry"
+    },
+    {
+      "q": "A single nonreacting gas above a liquid contributes to a total pressure of 800 Torr including 30 Torr of solvent vapor. Which pressure determines dissolution?",
+      "options": [
+        "800 Torr",
+        "770 Torr",
+        "30 Torr",
+        "830 Torr"
+      ],
+      "answer": 1,
+      "explanation": "عند وجود غاز واحد مع بخار المذيب نطرح ضغط البخار من الضغط الكلي. (الفصل 10، الصفحة 8)",
+      "figure": "p-henry"
+    },
+    {
+      "q": "If the dry gas mixture contains 21% oxygen by mole at a dry pressure of 700 mmHg, which value enters Henry’s law for oxygen?",
+      "options": [
+        "21 mmHg",
+        "147 mmHg",
+        "553 mmHg",
+        "700 mmHg"
+      ],
+      "answer": 1,
+      "explanation": "الضغط الجزئي للأكسجين هو حاصل ضرب كسره المولي في ضغط الخليط الجاف، أي 0.21 × 700. (الفصل 10، الصفحة 8)",
+      "figure": "p-henry"
+    },
+    {
+      "q": "Oxygen dissolves to 0.016 g/L at 300 mmHg. What is σ in (g/L)/mmHg for C = σp?",
+      "options": [
+        "5.33 × 10⁻³",
+        "4.80",
+        "1.88 × 10⁴",
+        "5.33 × 10⁻⁵"
+      ],
+      "answer": 3,
+      "explanation": "معامل الذوبان يساوي التركيز مقسوماً على الضغط الجزئي، أي 0.016/300. (الفصل 10، الصفحة 9)",
+      "figure": "p-henry"
+    },
+    {
+      "q": "At an oxygen partial pressure of 0.263 atm, how much O₂ dissolves in 250 mL if σ = 5.33 × 10⁻⁵ (g/L)/mmHg?",
+      "options": [
+        "26.6 mg",
+        "2.66 mg",
+        "10.65 mg",
+        "0.0035 mg"
+      ],
+      "answer": 1,
+      "explanation": "نحوّل الضغط إلى ملم زئبق ثم نحسب 0.263 × 760 × 0.0000533 × 0.250 غرام ونحوّل إلى ملغ. (الفصل 10، الصفحة 9)",
+      "figure": "p-henry"
+    },
+    {
+      "q": "Opening a cold carbonated solution and then warming it both favor gas loss. Why?",
+      "options": [
+        "Only a change in liquid density",
+        "Higher CO₂ pressure and stronger hydration",
+        "Lower CO₂ partial pressure and lower gas solubility on warming",
+        "Constant partial pressure with rising gas solubility"
+      ],
+      "answer": 2,
+      "explanation": "يخفض الفتح ضغط ثاني أكسيد الكربون فوق السائل ويقلل التسخين ذوبانيته في الماء. (الفصل 10، الصفحة 9)",
+      "figure": "p-fizz"
+    },
+    {
+      "q": "Bubbles appear when concentrated sucrose solution or salt is added to carbonated water. Which phenomenon is illustrated?",
+      "options": [
+        "Reversible sublimation",
+        "Salting out of dissolved gas",
+        "Decreased vapor volume by condensation",
+        "Increased gas solubility by complexation"
+      ],
+      "answer": 1,
+      "explanation": "ينافس المذاب المضاف الغاز على التآثر مع الماء فيقل بقاؤه ذائباً وتظهر الفقاعات. (الفصل 10، الصفحة 9)",
+      "figure": "p-fizz"
+    },
+    {
+      "q": "Which preparations distinguish aqueous solutions of volatile substances from alcoholic or hydroalcoholic ones?",
+      "options": [
+        "Suspensions and emulsions, respectively",
+        "Elixirs and powders, respectively",
+        "Aromatic waters and spirits, respectively",
+        "Spirits and aromatic waters, respectively"
+      ],
+      "answer": 2,
+      "explanation": "الماء العطري وسطه مائي، بينما تحضّر الأرواح الصيدلانية بوسط كحولي أو مائي كحولي. (الفصل 10، الصفحة 10)",
+      "figure": "p-layers"
+    },
+    {
+      "q": "When does a binary liquid mixture most closely follow Raoult’s law over the full composition range?",
+      "options": [
+        "Unlike interactions resemble both types of like interactions",
+        "A and B form separate phases throughout",
+        "Unlike attractions are negligible compared with like attractions",
+        "Unlike attractions are much stronger"
+      ],
+      "answer": 0,
+      "explanation": "يتحقق السلوك المثالي تقريباً عندما تتقارب طاقات التآثر بين المتشابه والمختلف. (الفصل 10، الصفحة 10)",
+      "figure": "p-affinity"
+    },
+    {
+      "q": "Total vapor pressure is below the ideal prediction. Which molecular interpretation is most consistent?",
+      "options": [
+        "Like and unlike attractions are exactly equivalent",
+        "Weaker A–B attraction increases escape",
+        "Stronger A–B attraction reduces escape",
+        "A–A and B–B attractions greatly exceed A–B attraction"
+      ],
+      "answer": 2,
+      "explanation": "يعني الانحراف السالب أن التجاذب بين الجزيئات المختلفة يحد من مغادرتها للسائل. (الفصل 10، الصفحة 10)",
+      "figure": "p-affinity"
+    },
+    {
+      "q": "What behavior can result when A–A and B–B cohesion greatly exceeds A–B adhesion?",
+      "options": [
+        "Negative deviation with obligatory complete mixing",
+        "Positive deviation and possibly partial miscibility",
+        "Ideal vapor pressure at every composition",
+        "Formation of an ionic lattice in every mixture"
+      ],
+      "answer": 1,
+      "explanation": "ضعف التجاذب بين النوعين يزيد ميل الجزيئات للمغادرة وقد يؤدي لانفصال طورين. (الفصل 10، الصفحة 10)",
+      "figure": "p-affinity"
+    },
+    {
+      "q": "Which pair exemplifies partial miscibility at ordinary room temperature?",
+      "options": [
+        "Phenol and water",
+        "Ethanol and water",
+        "Water and glycerin",
+        "Acetone and water"
+      ],
+      "answer": 0,
+      "explanation": "يمكن أن ينفصل نظام الفينول والماء إلى طبقتين بحسب التركيب والحرارة، بينما يمتزج الإيثانول بالماء تماماً. (الفصل 10، الصفحة 10)",
+      "figure": "p-layers"
+    },
+    {
+      "q": "What common effect can naphthalene and KCl have on phenol–water miscibility despite favoring different phases?",
+      "options": [
+        "Both make the phases identical at all temperatures",
+        "Both act as equal-solubility blending agents",
+        "Both react to form phenolate quantitatively",
+        "Both decrease mutual solubility"
+      ],
+      "answer": 3,
+      "explanation": "يذوب النفثالين غالباً في الفينول ويفضّل الملح الماء، فيزداد اختلاف الطورين ويقل الامتزاج. (الفصل 10، الصفحة 11)",
+      "figure": "p-layers"
+    },
+    {
+      "q": "Which pair is cited as blending agents that improve mutual solubility by interacting with both liquids?",
+      "options": [
+        "NaCl and iodine",
+        "Naphthalene and KCl",
+        "Paraffin and naphthalene",
+        "Succinic acid and sodium oleate"
+      ],
+      "answer": 3,
+      "explanation": "قابلية التآثر مع كلا الوسطين تسمح لحمض السكسينيك وأوليات الصوديوم بتحسين الامتزاج. (الفصل 10، الصفحة 11)",
+      "figure": "p-layers"
+    },
+    {
+      "q": "Under the ideal solid-solubility model with constant ΔHf, which variable drops out when comparing solvents at the same T for one crystal form?",
+      "options": [
+        "Solvent identity",
+        "Solute melting temperature",
+        "Absolute solution temperature",
+        "Enthalpy of fusion"
+      ],
+      "answer": 0,
+      "explanation": "عند افتراض المثالية يعتمد الكسر المولي المشبع على خواص الصلب وحرارة المحلول ويختفي أثر نوع المذيب. (الفصل 10، الصفحة 12)",
+      "figure": "p-ideal"
+    },
+    {
+      "q": "Which expression gives ln Xᵢ for ideal solubility below Tₘ if ΔHf is positive?",
+      "options": [
+        "−(R/ΔHf)(T − Tₘ)",
+        "+(ΔHf/R)(1/T + 1/Tₘ)",
+        "−(ΔHf/R)(1/T − 1/Tₘ)",
+        "+(ΔHf/R)(1/T − 1/Tₘ)"
+      ],
+      "answer": 2,
+      "explanation": "فرق مقلوبي الحرارة موجب تحت الانصهار، ومع الإشارة السالبة نحصل على كسر مولي أقل من واحد. (الفصل 10، الصفحة 12)",
+      "figure": "p-ideal"
+    },
+    {
+      "q": "As T approaches Tₘ from below, what does the ideal mole fraction solubility approach?",
+      "options": [
+        "0",
+        "1",
+        "0.5",
+        "Infinity"
+      ],
+      "answer": 1,
+      "explanation": "يتلاشى فرق مقلوبي الحرارة فيصبح اللوغاريتم صفراً والكسر المولي واحداً. (الفصل 10، الصفحة 12)",
+      "figure": "p-ideal"
+    },
+    {
+      "q": "Two solids have equal Tₘ. At a common T below Tₘ, which has smaller ideal solubility?",
+      "options": [
+        "Both must be equally soluble",
+        "The one with greater ΔHf",
+        "The one dissolved in more solvent",
+        "The one with smaller ΔHf"
+      ],
+      "answer": 1,
+      "explanation": "ارتفاع حرارة الانصهار يجعل أس العلاقة أكثر سلبية ويخفض الكسر المولي المثالي. (الفصل 10، الصفحة 12)",
+      "figure": "p-ideal"
+    },
+    {
+      "q": "Estimate ideal X for naphthalene at 293 K given Tₘ = 353 K, ΔHf = 4500 cal/mol and R = 1.987 cal/(mol·K).",
+      "options": [
+        "0.117",
+        "0.269",
+        "0.731",
+        "0.567"
+      ],
+      "answer": 1,
+      "explanation": "نحسب exp[−(4500/1.987)(1/293 − 1/353)] فيكون الناتج نحو 0.269. (الفصل 10، الصفحة 13)",
+      "figure": "p-ideal"
+    },
+    {
+      "q": "Using Tₘ = 353 K, ΔHf = 4500 cal/mol and R = 1.987 cal/(mol·K), what are the ideal X values at 283 and 348 K, respectively?",
+      "options": [
+        "0.0205 and 0.0912",
+        "0.912 and 0.205",
+        "0.205 and 0.912",
+        "0.269 and 0.440"
+      ],
+      "answer": 2,
+      "explanation": "بالتعويض عن T في معادلة الذوبانية المثالية نحصل على 0.2046 و0.9119، وتقترب الثانية من الواحد لقرب الانصهار. (الفصل 10، الصفحة 13)",
+      "figure": "p-ideal"
+    },
+    {
+      "q": "Indomethacin I, II and VII have ideal X values of 0.0069, 0.0073 and 0.4716. What is the descending order?",
+      "options": [
+        "II > I > VII",
+        "VII > I > II",
+        "I > II > VII",
+        "VII > II > I"
+      ],
+      "answer": 3,
+      "explanation": "عند المقارنة في الحرارة نفسها يتفوّق الشكل السابع بفارق كبير، يليه الثاني ثم الأول. (الفصل 10، الصفحة 13)",
+      "figure": "p-poly"
+    },
+    {
+      "q": "For indomethacin VII, Tₘ = 368 K and ΔHf = 2340 cal/mol. At 298 K, what is −ln Xᵢ using R = 1.987 cal/(mol·K)?",
+      "options": [
+        "4.98",
+        "2.12",
+        "0.752",
+        "0.472"
+      ],
+      "answer": 2,
+      "explanation": "نضرب 2340/1.987 في فرق 1/298 و1/368، فنجد نحو 0.752 قبل أخذ الأس. (الفصل 10، الصفحة 13)",
+      "figure": "p-poly"
+    },
+    {
+      "q": "Indomethacin II has a higher ΔHf than I but a lower Tₘ and slightly higher ideal X at 298 K. Why does ranking by ΔHf alone fail?",
+      "options": [
+        "The solvent controls all ideal X values",
+        "Heat of fusion is always negative",
+        "Both ΔHf and the reciprocal-temperature difference contribute",
+        "The ideal model ignores melting temperature"
+      ],
+      "answer": 2,
+      "explanation": "يقل فرق مقلوبي الحرارة بانخفاض درجة الانصهار، وقد يعوض أثر ارتفاع حرارة الانصهار كما في الشكل الثاني. (الفصل 10، الصفحة 14)",
+      "figure": "p-poly"
+    },
+    {
+      "q": "Which equation relates a solute’s rational activity a to mole fraction X and activity coefficient γ?",
+      "options": [
+        "a = γ − X",
+        "a = X/γ",
+        "a = γX",
+        "a = X + γ"
+      ],
+      "answer": 2,
+      "explanation": "يضرب الكسر المولي في معامل الفعالية لتصحيح الانحراف عن المثالية. (الفصل 10، الصفحة 14)",
+      "figure": "p-activity"
+    },
+    {
+      "q": "At saturation a solid has ideal Xᵢ = 0.44 and measured X = 0.444 in chlorobenzene. Estimate γ.",
+      "options": [
+        "0.195",
+        "2.25",
+        "0.99",
+        "44.4"
+      ],
+      "answer": 2,
+      "explanation": "تساوي فعالية المذاب المشبع قيمته المثالية، فنحسب γ = 0.44/0.444 ≈ 0.99. (الفصل 10، الصفحة 15)",
+      "figure": "p-activity"
+    },
+    {
+      "q": "Naphthalene at 313 K has Xᵢ ≈ 0.44 and X in water = 1.76 × 10⁻⁵. What is γ?",
+      "options": [
+        "4.0 × 10⁻⁵",
+        "2.50 × 10²",
+        "2.50 × 10⁴",
+        "7.74 × 10⁻⁶"
+      ],
+      "answer": 2,
+      "explanation": "بقسمة 0.44 على 0.0000176 نحصل على 25000، ما يعكس ضعف ملاءمة الماء للنفثالين. (الفصل 10، الصفحة 15)",
+      "figure": "p-activity"
+    },
+    {
+      "q": "If γ falls from 4 to 2 at saturation while Xᵢ stays 0.12, what happens to measured solubility X?",
+      "options": [
+        "It rises from 0.12 to 0.24",
+        "It rises from 0.03 to 0.06",
+        "It falls from 0.48 to 0.24",
+        "It stays at 0.12"
+      ],
+      "answer": 1,
+      "explanation": "من العلاقة X = Xᵢ/γ تتضاعف الذوبانية عند تنصيف المعامل. (الفصل 10، الصفحة 15)",
+      "figure": "p-activity"
+    },
+    {
+      "q": "Why does warming generally increase KBr solubility in the example?",
+      "options": [
+        "Dissolution absorbs heat",
+        "Heating removes all potassium ions",
+        "KBr becomes a gas",
+        "Dissolution releases much heat"
+      ],
+      "answer": 0,
+      "explanation": "انحلال بروميد البوتاسيوم ماص للحرارة فيرجّح التسخين اتجاه الانحلال. (الفصل 10، الصفحة 16)",
+      "figure": "p-salts"
+    },
+    {
+      "q": "Which salt in the lecture becomes less soluble on heating because dissolution is exothermic?",
+      "options": [
+        "Sodium chloride with negligible heat change",
+        "Potassium bromide",
+        "Cerium(III) sulfate",
+        "Hydrated sodium sulfate below 32 °C"
+      ],
+      "answer": 2,
+      "explanation": "يُطلق انحلال كبريتات السيريوم الثلاثي حرارة فيرجح رفع الحرارة الاتجاه العكسي. (الفصل 10، الصفحة 16)",
+      "figure": "p-salts"
+    },
+    {
+      "q": "A sodium sulfate solubility curve reverses slope near 32 °C. What changes there?",
+      "options": [
+        "Water reaches its critical temperature",
+        "All sulfate becomes a weak acid",
+        "The salt stops dissociating permanently",
+        "The equilibrium solid shifts from decahydrate to anhydrous salt on heating"
+      ],
+      "answer": 3,
+      "explanation": "يتغير الطور الصلب المستقر من الملح ذي عشر جزيئات ماء إلى اللامائي فتتغير علاقة الذوبانية بالحرارة. (الفصل 10، الصفحة 16)",
+      "figure": "p-hydrate"
+    },
+    {
+      "q": "What explains the small temperature sensitivity of NaCl solubility over the range discussed?",
+      "options": [
+        "A very large exothermic heat of dissolution",
+        "Small enthalpy of dissolution",
+        "Complete insolubility at every temperature",
+        "Absence of ionic attractions"
+      ],
+      "answer": 1,
+      "explanation": "ضعف الأثر الحراري للانحلال يجعل تغير الذوبانية مع الحرارة محدوداً. (الفصل 10، الصفحة 17)",
+      "figure": "p-salts"
+    },
+    {
+      "q": "Which manipulation increases total aqueous solubility of a monoprotic weak acid when neutral HA is the limiting solid?",
+      "options": [
+        "Adding a common proton source to favor HA",
+        "Raising pH to favor A⁻",
+        "Lowering pH to suppress ionization",
+        "Removing all water"
+      ],
+      "answer": 1,
+      "explanation": "ترفع القلوية نسبة الأنيون فيزداد مجموع الشكل المتأين وغير المتأين القابل للذوبان. (الفصل 10، الصفحة 17)",
+      "figure": "p-acid"
+    },
+    {
+      "q": "A solution of an atropine salt becomes cloudy on alkalinization. Which species is most likely separating?",
+      "options": [
+        "Protonated atropine only",
+        "Neutral free base",
+        "Hydronium ions",
+        "Additional water molecules"
+      ],
+      "answer": 1,
+      "explanation": "ترفع القلوية نسبة القاعدة الحرة الأقل ذوباناً وقد يترسب الفائض منها. (الفصل 10، الصفحة 18)",
+      "figure": "p-base"
+    },
+    {
+      "q": "For a monoprotic weak acid with neutral solid present, how large is total solubility at pH = pKa + 2 relative to intrinsic S₀?",
+      "options": [
+        "101 S₀",
+        "1.01 S₀",
+        "3 S₀",
+        "100 S₀"
+      ],
+      "answer": 0,
+      "explanation": "النسبة بين المتأين وغير المتأين تساوي 100، ونضيف إليها الواحد الممثل للشكل غير المتأين. (الفصل 10، الصفحة 18)",
+      "figure": "p-acid"
+    },
+    {
+      "q": "A weak base has conjugate-acid pKa = 8 and intrinsic solubility 0.001 M. At pH 7, what is total solubility in the simple model?",
+      "options": [
+        "0.011 M",
+        "0.101 M",
+        "0.010 M",
+        "0.0011 M"
+      ],
+      "answer": 0,
+      "explanation": "تحسب ذوبانية القاعدة من S₀(1 + 10^(pKa−pH)) أي 0.001 × 11. (الفصل 10، الصفحة 18)",
+      "figure": "p-base"
+    },
+    {
+      "q": "In a pH of precipitation calculation, what does S₀ denote?",
+      "options": [
+        "Molar solubility of the uncharged species",
+        "Initial molarity of added salt",
+        "Moles of buffer per liter",
+        "Total ionic strength"
+      ],
+      "answer": 0,
+      "explanation": "تمثل S₀ الذوبانية الذاتية للشكل غير المتأين، أما S فهو التركيز الكلي المضاف. (الفصل 10، الصفحة 19)",
+      "figure": "p-threshold"
+    },
+    {
+      "q": "What initial molarity corresponds to 1% w/v sodium phenobarbital with molar mass 254 g/mol?",
+      "options": [
+        "0.394 M",
+        "0.00394 M",
+        "0.254 M",
+        "0.0394 M"
+      ],
+      "answer": 3,
+      "explanation": "الغرام في 100 مل يعادل 10 غرامات في اللتر، وبالقسمة على 254 نحصل على 0.0394 مولاري. (الفصل 10، الصفحة 19)",
+      "figure": "p-threshold"
+    },
+    {
+      "q": "Using the worked example’s rounded S = 0.039 M, S₀ = 0.005 M and pKa = 7.41, below what pH does free phenobarbital begin to precipitate?",
+      "options": [
+        "9.30",
+        "8.24",
+        "7.41",
+        "6.58"
+      ],
+      "answer": 1,
+      "explanation": "نحسب 7.41 + log₁₀(0.034/0.005) = 8.24. ورد 9.3 في نص الصفحة 18، لكن معطيات المثال المحلول هنا تعطي 8.24 بالتقريب المذكور. (الفصل 10، الصفحة 19)",
+      "figure": "p-threshold"
+    },
+    {
+      "q": "A weak base has pKa = 9.0, S = 0.101 M and S₀ = 0.001 M. Above what pH does free base begin precipitating?",
+      "options": [
+        "7.0",
+        "11.0",
+        "9.0",
+        "5.0"
+      ],
+      "answer": 0,
+      "explanation": "للقاعدة نطرح log₁₀((S−S₀)/S₀) من pKa فنحصل على 9 − 2 = 7. (الفصل 10، الصفحة 19)",
+      "figure": "p-threshold"
+    },
+    {
+      "q": "What happens to the simple precipitation threshold calculation when the intended concentration is less than intrinsic solubility?",
+      "options": [
+        "The threshold equals pKa automatically",
+        "No pH-induced precipitation is predicted by that model",
+        "Precipitation is inevitable at every pH",
+        "The threshold is always pH 0"
+      ],
+      "answer": 1,
+      "explanation": "إذا كان التركيز أقل من الذوبانية الذاتية فيكفي ذوبان الشكل المتعادل وحده، ولا تعطي معادلة اللوغاريتم حداً صالحاً. (الفصل 10، الصفحة 19)",
+      "figure": "p-threshold"
+    },
+    {
+      "q": "Sodium sulfathiazole is present at 5% w/v with M = 304 g/mol. Using rounded S = 0.164 M, S₀ = 0.002 M and pKa = 7.12, what is the minimum pH for full dissolution?",
+      "options": [
+        "8.12",
+        "9.03",
+        "5.21",
+        "7.12"
+      ],
+      "answer": 1,
+      "explanation": "لحمض ضعيف نحسب 7.12 + log₁₀(0.162/0.002) أي 7.12 + log₁₀(81) ≈ 9.03. (الفصل 10، الصفحة 20)",
+      "figure": "p-threshold"
+    },
+    {
+      "q": "A poorly water-soluble neutral drug dissolves better in a water–glycerin mixture than in water alone. What is the mechanism called?",
+      "options": [
+        "Gas absorption",
+        "Common-ion precipitation",
+        "Allotropy",
+        "Cosolvency"
+      ],
+      "answer": 3,
+      "explanation": "يحسن المذيب المساعد ملاءمة الوسط للشكل الجزيئي فيرفع ذوبانيته الذاتية. (الفصل 10، الصفحة 20)",
+      "figure": "p-cosolvent"
+    },
+    {
+      "q": "Why can ethanol have competing effects on weak-acid solubility at fixed pH?",
+      "options": [
+        "It can raise S₀ while increasing pKa and reducing ionization",
+        "It guarantees unchanged S₀ and pKa",
+        "It removes all neutral molecules",
+        "It can only increase ionization"
+      ],
+      "answer": 0,
+      "explanation": "قد يذيب الكحول الشكل الجزيئي بصورة أفضل، لكنه يقلل قطبية الوسط والتفكك فترتفع قيمة pKa للحمض. (الفصل 10، الصفحة 21)",
+      "figure": "p-cosolvent"
+    },
+    {
+      "q": "Above the critical micelle concentration, how can a surfactant increase apparent aqueous solubility of a hydrophobic drug?",
+      "options": [
+        "Incorporation into micellar regions",
+        "Formation of a permanent gas phase",
+        "Raising crystal density",
+        "Elimination of every solute molecule"
+      ],
+      "answer": 0,
+      "explanation": "تستوعب المناطق الكارهة للماء داخل المذيلات بعض الدواء فتزداد الكمية المحمولة في الوسط المائي. (الفصل 10، الصفحة 21)",
+      "figure": "p-micelle"
+    },
+    {
+      "q": "Why can KI enhance iodine solubility while calcium reduces the dissolved fraction of tetracycline?",
+      "options": [
+        "Complexes can be soluble or poorly soluble depending on the partners",
+        "Both are solely common-ion effects",
+        "All complexes are equally insoluble",
+        "Both require boiling the solvent"
+      ],
+      "answer": 0,
+      "explanation": "يشكل اليود مع اليوديد نوعاً أكثر ذوباناً، بينما قد يتكون معقد قليل الذوبان بين التتراسيكلين والكالسيوم. (الفصل 10، الصفحة 21)",
+      "figure": "p-complex"
+    },
+    {
+      "q": "For ordinary micrometer-sized crystals of an unchanged solid form, what is the most direct consequence of milling at fixed mass?",
+      "options": [
+        "A proportional increase in equilibrium solubility in every case",
+        "A lower instantaneous area of contact",
+        "A new molecular formula",
+        "Larger surface area and usually faster dissolution"
+      ],
+      "answer": 3,
+      "explanation": "يزيد التصغير السطح المتاح للانحلال، وقد يظهر أثر الانحناء على الذوبانية الاتزانية خصوصاً عند الأحجام المتناهية الصغر. (الفصل 10، الصفحة 21)",
+      "figure": "p-dissolving"
+    },
+    {
+      "q": "In dilute pure water AgCl has molar solubility 1.12 × 10⁻⁵ M. What is its approximate Ksp?",
+      "options": [
+        "1.12 × 10⁻⁵",
+        "1.25 × 10⁻⁵",
+        "2.24 × 10⁻⁵",
+        "1.25 × 10⁻¹⁰"
+      ],
+      "answer": 3,
+      "explanation": "ينتج أيون فضة وأيون كلوريد لكل وحدة، فيساوي حاصل الإذابة مربع الذوبانية المولية مع إهمال تصحيح الفعالية. (الفصل 10، الصفحة 22)",
+      "figure": "p-ksp"
+    },
+    {
+      "q": "For Al(OH)₃ with molar solubility s, neglecting water ionization and side reactions, which expression represents Ksp?",
+      "options": [
+        "9s³",
+        "s⁴",
+        "3s²",
+        "27s⁴"
+      ],
+      "answer": 3,
+      "explanation": "تركيز الألمنيوم s والهيدروكسيد 3s، فيكون الحاصل s × (3s)³. (الفصل 10، الصفحة 22)",
+      "figure": "p-ksp"
+    },
+    {
+      "q": "A salt AB₂ has Ksp = 4 × 10⁻¹². Assuming ideal dissociation and no other ions, find its molar solubility.",
+      "options": [
+        "2.0 × 10⁻⁶ M",
+        "1.0 × 10⁻⁴ M",
+        "4.0 × 10⁻⁴ M",
+        "1.0 × 10⁻⁶ M"
+      ],
+      "answer": 1,
+      "explanation": "حاصل الإذابة s(2s)² = 4s³، وبأخذ الجذر التكعيبي لقيمة 10⁻¹² نجد 10⁻⁴. (الفصل 10، الصفحة 22)",
+      "figure": "p-ksp"
+    },
+    {
+      "q": "After mixing two solutions, Q for AgCl exceeds Ksp. What occurs as equilibrium is restored?",
+      "options": [
+        "AgCl precipitates until Q returns to Ksp",
+        "More AgCl dissolves until Q rises",
+        "The excess ions vanish without forming a solid",
+        "Ksp must rise to equal Q at fixed T"
+      ],
+      "answer": 0,
+      "explanation": "تتحد الأيونات لتكوين راسب فينخفض حاصل تراكيزها إلى قيمة الاتزان عند وجود الصلب. (الفصل 10، الصفحة 23)",
+      "figure": "p-ksp"
+    },
+    {
+      "q": "What is the approximate solubility of AgCl in 0.010 M NaCl if Ksp = 1.25 × 10⁻¹⁰ and activity corrections are ignored?",
+      "options": [
+        "1.25 × 10⁻⁸ M",
+        "1.25 × 10⁻¹² M",
+        "1.25 × 10⁻⁶ M",
+        "1.12 × 10⁻⁵ M"
+      ],
+      "answer": 0,
+      "explanation": "يسيطر الكلوريد المضاف على تركيزه، فنقسم حاصل الإذابة على 0.010 للحصول على تركيز الفضة. (الفصل 10، الصفحة 23)",
+      "figure": "p-ksp"
+    },
+    {
+      "q": "Why can a dilute unrelated electrolyte raise apparent solubility of a sparingly soluble salt without changing its thermodynamic Ksp?",
+      "options": [
+        "Lower ionic activity coefficients allow higher equilibrium concentrations",
+        "It eliminates electroneutrality",
+        "It raises the thermodynamic constant at fixed T",
+        "It always supplies a common ion"
+      ],
+      "answer": 0,
+      "explanation": "يتعلق الثابت بالفعاليات، وانخفاض معاملاتها مع القوة الأيونية قد يسمح بتراكيز اتزانية أعلى. (الفصل 10، الصفحة 23)",
+      "figure": "p-activity"
+    },
+    {
+      "q": "When is the simple partition ratio expected to stay constant for dilute solutions in immiscible solvents?",
+      "options": [
+        "At equilibrium for the same molecular species at fixed T",
+        "Only when the phase volumes are equal",
+        "For total concentrations at all pH values",
+        "Before mixing the two phases"
+      ],
+      "answer": 0,
+      "explanation": "يشترط قانون التوزيع اتزان الطورين وثبات الحرارة ومقارنة النوع الكيميائي نفسه في كليهما. (الفصل 10، الصفحة 24)",
+      "figure": "p-partition"
+    },
+    {
+      "q": "Boric acid concentrations are 0.0510 in water and 0.0155 in amyl alcohol in identical units. Find K defined as water/alcohol.",
+      "options": [
+        "0.0665",
+        "3.29",
+        "0.0355",
+        "0.304"
+      ],
+      "answer": 1,
+      "explanation": "نقسم التركيز المائي على الكحولي حسب الترتيب المحدد، أي 0.0510/0.0155. (الفصل 10، الصفحة 24)",
+      "figure": "p-partition"
+    },
+    {
+      "q": "A report quotes K = 3.29 for water/alcohol. A second report uses alcohol/water. Which value agrees?",
+      "options": [
+        "1.815",
+        "10.82",
+        "−3.29",
+        "0.304"
+      ],
+      "answer": 3,
+      "explanation": "عند تبديل البسط والمقام نأخذ مقلوب ثابت التوزيع. (الفصل 10، الصفحة 24)",
+      "figure": "p-partition"
+    },
+    {
+      "q": "Which principle links partition chromatography, liquid extraction and drug transfer into lipid phases?",
+      "options": [
+        "Identical gas pressures in all chambers",
+        "Only gravitational sedimentation",
+        "Uniform crystal geometry",
+        "Unequal equilibrium affinity for two phases"
+      ],
+      "answer": 3,
+      "explanation": "يوزّع اختلاف الألفة المادة بين وسطين بنسب مختلفة، وهو أساس تطبيقات الفصل وانتقال الدواء. (الفصل 10، الصفحة 25)",
+      "figure": "p-partition"
+    },
+    {
+      "q": "A weak acid dimerizes in an oil phase. If [HA] = 0.030 M and [(HA)₂] = 0.010 M there, what is the analytical concentration as monomer equivalents?",
+      "options": [
+        "0.050 M",
+        "0.020 M",
+        "0.040 M",
+        "0.060 M"
+      ],
+      "answer": 0,
+      "explanation": "يحتوي كل ثنائي على وحدتين من الحمض، فيكون المجموع 0.030 + 2 × 0.010. (الفصل 10، الصفحة 25)",
+      "figure": "p-dimer"
+    },
+    {
+      "q": "For benzoic acid that ionizes in water, which expression is the true monomer partition coefficient defined oil/water?",
+      "options": [
+        "[HA]oil/([HA]water + [A⁻]water)",
+        "[A⁻]water/[HA]water",
+        "[HA]water/[HA]oil",
+        "[HA]oil/[HA]water"
+      ],
+      "answer": 3,
+      "explanation": "يلزم مقارنة الحمض الأحادي غير المتأين نفسه في الطورين، بينما يدخل المتأين ضمن التركيز الكلي الظاهري. (الفصل 10، الصفحة 26)",
+      "figure": "p-partition"
+    },
+    {
+      "q": "Benzoic acid is monomeric in peanut oil. At pH = pKa, how does D = total oil concentration/total water concentration compare with K for neutral HA?",
+      "options": [
+        "D = K",
+        "D = K/2",
+        "D = K²",
+        "D = 2K"
+      ],
+      "answer": 1,
+      "explanation": "عند تساوي pH وpKa يتساوى الشكلان في الماء، فيتضاعف المقام مع بقاء البسط للأحادي فقط. (الفصل 10، الصفحة 26)",
+      "figure": "p-acid"
+    },
+    {
+      "q": "What two processes can make the apparent oil/water distribution ratio of benzoic acid differ from the monomer K?",
+      "options": [
+        "Association in oil and ionization in water",
+        "Ionization only in oil and sublimation in water",
+        "Melting in water and boiling in oil",
+        "Identical association in neither phase"
+      ],
+      "answer": 0,
+      "explanation": "قد يحتوي الزيت على ثنائيات بينما يضم الماء حمضاً وأيونات، فتختلف نسبة التراكيز الكلية عن نسبة الأحاديات. (الفصل 10، الصفحة 26)",
+      "figure": "p-dimer"
+    },
+    {
+      "q": "Which property makes a liquid useful for separating a solute from another liquid by extraction?",
+      "options": [
+        "Preferential solute affinity and formation of a separable second phase",
+        "Irreversible reaction with the vessel",
+        "Equal affinity for all mixture components",
+        "Complete miscibility with the original liquid"
+      ],
+      "answer": 0,
+      "explanation": "ينتقل المذاب إلى وسط يفضله ثم يفصل الطوران غير الممتزجين. (الفصل 10، الصفحة 27)",
+      "figure": "p-funnel"
+    },
+    {
+      "q": "Water is mixed with an oil containing sugar. After equilibration, which phase should contain most of the sugar?",
+      "options": [
+        "The vapor phase",
+        "Only the interface",
+        "The aqueous layer",
+        "The oil layer"
+      ],
+      "answer": 2,
+      "explanation": "يميل السكر القطبي لتكوين روابط هيدروجينية مع الماء وتكون ذوبانيته في الزيت ضعيفة. (الفصل 10، الصفحة 28)",
+      "figure": "p-funnel"
+    },
+    {
+      "q": "Why does neutral iodine preferentially move from water into hexane?",
+      "options": [
+        "Water is less polar than hexane",
+        "Hexane ionizes iodine completely",
+        "Its nonpolar character favors the nonpolar layer",
+        "The upper layer must always contain all solutes"
+      ],
+      "answer": 2,
+      "explanation": "ينسجم اليود الجزيئي غير القطبي مع الهكسان، ولا يحدد ارتفاع الطبقة ألفة المذاب لها. (الفصل 10، الصفحة 28)",
+      "figure": "p-funnel"
+    },
+    {
+      "q": "With K = C₁/C₂ and fixed phase volumes V₁ and V₂, which fraction remains in the original phase after one extraction?",
+      "options": [
+        "KV₁/(KV₁ + V₂)",
+        "V₁/(V₁ + KV₂)",
+        "K/(V₁ + V₂)",
+        "V₂/(KV₁ + V₂)"
+      ],
+      "answer": 0,
+      "explanation": "نكتب كتلة المذاب الكلية C₁V₁ + C₂V₂ ونعوض C₁ = KC₂ ثم نقسم كتلة الطور الأول على المجموع. (الفصل 10، الصفحة 29)",
+      "figure": "p-extract"
+    },
+    {
+      "q": "An extraction uses K = Cwater/Corganic = 0.012, 50 mL water and 10 mL organic solvent. How much of 0.100 g iodine is removed in one equilibrium step?",
+      "options": [
+        "0.0989 g",
+        "0.0600 g",
+        "0.0943 g",
+        "0.00566 g"
+      ],
+      "answer": 2,
+      "explanation": "يبقى 0.100 × 0.6/10.6 = 0.00566 غ تقريباً، فنطرح الباقي من الكمية الابتدائية. (الفصل 10، الصفحة 29)",
+      "figure": "p-extract"
+    },
+    {
+      "q": "With K = Cwater/Corganic = 0.012, 50 mL water and two fresh 5 mL portions of organic solvent, how much of 0.100 g iodine remains in water?",
+      "options": [
+        "0.00115 g",
+        "0.01071 g",
+        "0.00566 g",
+        "0.09885 g"
+      ],
+      "answer": 0,
+      "explanation": "نطبق كسر البقاء مرتين، فتكون الكتلة 0.100 × (0.6/5.6)² = 0.00115 غ تقريباً. (الفصل 10، الصفحة 30)",
+      "figure": "p-extract"
+    },
+    {
+      "q": "Why do two fresh equal extractions usually remove more solute than one with the same total solvent volume?",
+      "options": [
+        "Each fresh portion re-establishes partitioning with the residual solute",
+        "The second portion makes both solvents miscible",
+        "The true partition coefficient doubles after each step",
+        "The solute molar mass changes"
+      ],
+      "answer": 0,
+      "explanation": "يبدأ كل جزء جديد خالياً من المذاب فينتقل إليه جزء آخر من الكمية الباقية وفق قانون التوزيع. (الفصل 10، الصفحة 30)",
+      "figure": "p-extract"
+    },
+    {
+      "q": "Which concentration is most directly linked to the preservative action of benzoic acid in the aqueous phase of an emulsion?",
+      "options": [
+        "Total acid in oil alone",
+        "Benzoate ions in oil alone",
+        "Total formulation mass",
+        "Undissociated acid in water"
+      ],
+      "answer": 3,
+      "explanation": "يهم تركيز الحمض الجزيئي الحر في الماء لقدرته على النفاذ عبر الأغشية أكثر من الشكل المتأين. (الفصل 10، الصفحة 30)",
+      "figure": "p-preserve"
+    },
+    {
+      "q": "Let K = [HA]oil/[HA]water and q = Vo/Vw with no dimerization. Which expression gives total acid mass per aqueous volume?",
+      "options": [
+        "[HA]water(1 + K/q + [H⁺]/Ka)",
+        "[HA]water/(1 + Kq + Ka/[H⁺])",
+        "[HA]water(K + q)",
+        "[HA]water(1 + Kq + Ka/[H⁺])"
+      ],
+      "answer": 3,
+      "explanation": "نجمع الحمض الحر والمتأين في الماء ونضيف كمية الطور الزيتي مقسومة على حجم الماء، فيظهر الحد Kq. (الفصل 10، الصفحة 31)",
+      "figure": "p-preserve"
+    },
+    {
+      "q": "At fixed total acid per aqueous volume and fixed pH, what does increasing Vo/Vw do if K is positive?",
+      "options": [
+        "Decreases free aqueous HA",
+        "Increases free aqueous HA",
+        "Eliminates oil partitioning",
+        "Leaves free aqueous HA constant for any K"
+      ],
+      "answer": 0,
+      "explanation": "تزداد حصة الزيت من الكمية الكلية، فيكبر المقام عند حساب تركيز الحمض الحر المائي. (الفصل 10، الصفحة 31)",
+      "figure": "p-preserve"
+    },
+    {
+      "q": "For Ka = 6.4 × 10⁻⁵, pH 4, K = 5.33 and equal phase volumes, what total acid per mL of water gives [HA]water = 0.25 mg/mL?",
+      "options": [
+        "0.87 mg/mL",
+        "1.33 mg/mL",
+        "0.41 mg/mL",
+        "1.74 mg/mL"
+      ],
+      "answer": 3,
+      "explanation": "نسبة التأين 0.64 ونسبة الحجم 1، فيكون المطلوب (1 + 5.33 + 0.64) × 0.25 = 1.7425 ملغ لكل مل ماء. (الفصل 10، الصفحة 32)",
+      "figure": "p-preserve"
+    },
+    {
+      "q": "An equal-volume oil–water system contains 1.74 mg acid per mL of aqueous phase. Assuming additive volumes, what is the mass per mL of total emulsion?",
+      "options": [
+        "0.435 mg/mL",
+        "3.48 mg/mL",
+        "1.74 mg/mL",
+        "0.87 mg/mL"
+      ],
+      "answer": 3,
+      "explanation": "حجم المستحلب الكلي ضعف حجم الماء عند تساوي الطورين، فينخفض التركيز المحسوب على الحجم الكلي إلى النصف. (الفصل 10، الصفحة 32)",
+      "figure": "p-preserve"
+    }
+  ]
+}

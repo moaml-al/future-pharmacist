@@ -1,0 +1,605 @@
+{
+  "title": "Ch 1 · Lec 2: The Gaseous State",
+  "questions": [
+    {
+      "q": "Which measurement would most directly test ideal behavior in a gas over a range of pressures?",
+      "options": [
+        "P/V at each pressure without a temperature measurement",
+        "PV/(nRT) at each pressure",
+        "The mass per molecule at each pressure",
+        "The value of PV at varying T and n without normalization"
+      ],
+      "answer": 1,
+      "explanation": "تكون النسبة PV/(nRT) مساوية للواحد للغاز المثالي، ويكشف تغيرها مقدار الانحراف. (الفصل 1، المحاضرة 2، الشريحة 2)",
+      "figure": "p-gas"
+    },
+    {
+      "q": "Two nonreacting gases initially occupy opposite halves of a rigid container. Why do both eventually fill the entire volume after removal of the partition?",
+      "options": [
+        "An increase in the molecular radius",
+        "Attraction of each gas exclusively to the walls",
+        "Random molecular motion through the available space",
+        "A permanent pressure gradient at equilibrium"
+      ],
+      "answer": 2,
+      "explanation": "الحركة العشوائية المستمرة تنشر جزيئات كل غاز في الحيز المتاح حتى تتجانس الخلطة. (الفصل 1، المحاضرة 2، الشريحة 3)",
+      "figure": "p-gas"
+    },
+    {
+      "q": "Which microscopic feature accounts for both low gas density and easy compression?",
+      "options": [
+        "Elastic deformation of the atoms themselves",
+        "Rigid links between neighboring molecules",
+        "Large gaps relative to molecular dimensions",
+        "Large molecular masses"
+      ],
+      "answer": 2,
+      "explanation": "معظم حجم الغاز فراغ، لذا تقل الكتلة في وحدة الحجم ويمكن تقريب الجزيئات بسهولة. (الفصل 1، المحاضرة 2، الشريحة 3)",
+      "figure": "p-gas"
+    },
+    {
+      "q": "A gas exerts pressure on a wall even with no net flow. Which quantity is transferred to the wall?",
+      "options": [
+        "Permanent electric charge",
+        "All translational energy",
+        "Net molecular mass",
+        "Momentum normal to the surface"
+      ],
+      "answer": 3,
+      "explanation": "يتغير مركّب الزخم العمودي عند الارتداد، ومعدل انتقال الزخم يولّد القوة على الجدار. (الفصل 1، المحاضرة 2، الشريحة 3)",
+      "figure": "p-impact"
+    },
+    {
+      "q": "A pressure of 950 mmHg is expressed in atmospheres for a gas calculation. Which value belongs in the equation?",
+      "options": [
+        "0.80 atm",
+        "0.95 atm",
+        "9.50 atm",
+        "1.25 atm"
+      ],
+      "answer": 3,
+      "explanation": "كل ضغط جوي يعادل 760 ملم زئبق، فنقسم 950 على 760. (الفصل 1، المحاضرة 2، الشريحة 4)",
+      "figure": "p-gauge"
+    },
+    {
+      "q": "A force of 4.8 × 10⁵ dyn acts uniformly on 12 cm². What is the pressure?",
+      "options": [
+        "4.0 × 10³ dyn/cm²",
+        "2.5 × 10⁻⁵ dyn/cm²",
+        "5.76 × 10⁶ dyn/cm²",
+        "4.0 × 10⁴ dyn/cm²"
+      ],
+      "answer": 3,
+      "explanation": "نقسم القوة على المساحة، فيكون الضغط 480000 ÷ 12 = 40000 داين لكل سم². (الفصل 1، المحاضرة 2، الشريحة 4)",
+      "figure": "p-gauge"
+    },
+    {
+      "q": "Which pair represents 375 cm³ and −15 °C in units compatible with R = 0.08205 L·atm·mol⁻¹·K⁻¹?",
+      "options": [
+        "375 L and 258.15 K",
+        "0.375 L and 288.15 K",
+        "0.375 L and 258.15 K",
+        "3.75 L and 288.15 K"
+      ],
+      "answer": 2,
+      "explanation": "كل 1000 سم³ يساوي لتراً واحداً ونضيف 273.15 إلى درجة الحرارة المئوية. (الفصل 1، المحاضرة 2، الشريحة 4)",
+      "figure": "p-stp"
+    },
+    {
+      "q": "A cylinder gauge reads 2.0 atm above a local atmospheric pressure of 0.95 atm. Which pressure belongs in PV = nRT?",
+      "options": [
+        "0.95 atm",
+        "2.00 atm",
+        "2.95 atm",
+        "1.05 atm"
+      ],
+      "answer": 2,
+      "explanation": "نحتاج الضغط المطلق وهو مجموع قراءة المقياس والضغط الجوي المحلي، أي 2.00 + 0.95. (الفصل 1، المحاضرة 2، الشريحة 4)",
+      "figure": "p-gauge"
+    },
+    {
+      "q": "A fast molecule slows down in an elastic collision with a slower one. Which observation is required for this isolated pair?",
+      "options": [
+        "Each individual kinetic energy is unchanged",
+        "Total kinetic energy is unchanged",
+        "Both molecules leave at the same speed",
+        "Both molecules lose the same fraction of kinetic energy"
+      ],
+      "answer": 1,
+      "explanation": "التصادم المرن يحفظ مجموع الطاقة الحركية للزوج، وقد تنتقل طاقة من جزيء للآخر. (الفصل 1، المحاضرة 2، الشريحة 5)",
+      "figure": "p-impact"
+    },
+    {
+      "q": "Which assumption permits an ideal gas molecule to travel in a straight line between collisions in the absence of external fields?",
+      "options": [
+        "Its speed must be zero",
+        "Each collision dissipates energy",
+        "Its volume equals the container volume",
+        "No intermolecular force acts during the flight"
+      ],
+      "answer": 3,
+      "explanation": "عند إهمال القوى بين الجزيئات لا يتغير متجه السرعة في الفترة بين تصادمين. (الفصل 1، المحاضرة 2، الشريحة 5)",
+      "figure": "p-gas"
+    },
+    {
+      "q": "Which plot is linear through the origin for a fixed ideal gas sample at constant temperature?",
+      "options": [
+        "1/P versus 1/V",
+        "PV versus P",
+        "P versus V",
+        "P versus 1/V"
+      ],
+      "answer": 3,
+      "explanation": "من قانون بويل P = nRT × (1/V)، لذلك يمثل nRT ميل المستقيم. (الفصل 1، المحاضرة 2، الشريحة 6)",
+      "figure": "p-piston"
+    },
+    {
+      "q": "A piston reduces the volume by 20% isothermally without leakage. How does absolute pressure change?",
+      "options": [
+        "It increases by 20%",
+        "It increases by 80%",
+        "It decreases by 20%",
+        "It increases by 25%"
+      ],
+      "answer": 3,
+      "explanation": "الحجم الجديد يساوي 0.8 من الأول فيكون الضغط 1/0.8 = 1.25 من قيمته. (الفصل 1، المحاضرة 2، الشريحة 6)",
+      "figure": "p-piston"
+    },
+    {
+      "q": "A 2 L bulb at 3 atm communicates with an evacuated 4 L bulb. At unchanged final T, what is the equilibrium pressure?",
+      "options": [
+        "1.5 atm",
+        "9 atm",
+        "2 atm",
+        "1 atm"
+      ],
+      "answer": 3,
+      "explanation": "يتمدد الغاز إلى حجم كلي 6 لترات فنحسب 3 × 2/6. (الفصل 1، المحاضرة 2، الشريحة 6)",
+      "figure": "p-twin"
+    },
+    {
+      "q": "A sealed syringe initially contains 24 mL at 760 Torr. At constant T, what volume will it occupy at 1140 Torr?",
+      "options": [
+        "36 mL",
+        "18 mL",
+        "12 mL",
+        "16 mL"
+      ],
+      "answer": 3,
+      "explanation": "بثبوت الحرارة والكمية نطبق بويل، فنحصل على 24 × 760 ÷ 1140 = 16 مل. (الفصل 1، المحاضرة 2، الشريحة 7)",
+      "figure": "p-piston"
+    },
+    {
+      "q": "A closed piston is compressed rapidly and warms up. Why might the final pressure exceed the isothermal prediction?",
+      "options": [
+        "Boyle’s law requires increasing temperature",
+        "The rise in absolute temperature increases PV",
+        "The amount of gas must increase",
+        "The force per unit area becomes zero"
+      ],
+      "answer": 1,
+      "explanation": "في عينة مغلقة يكون PV متناسباً مع T المطلقة، لذا ترفع السخونة الضغط فوق قيمة الانضغاط المتساوي الحرارة. (الفصل 1، المحاضرة 2، الشريحة 7)",
+      "figure": "p-piston"
+    },
+    {
+      "q": "A flexible gas bag at 27 °C is warmed to 57 °C at constant pressure. What is the approximate volume ratio V₂/V₁?",
+      "options": [
+        "0.91",
+        "1.10",
+        "1.30",
+        "2.11"
+      ],
+      "answer": 1,
+      "explanation": "قانون شارل يستعمل كلفن، فتكون النسبة نحو 330/300. (الفصل 1، المحاضرة 2، الشريحة 8)",
+      "figure": "p-heat"
+    },
+    {
+      "q": "Which change doubles the volume of an ideal gas initially at 20 °C under a constant load with no gas loss?",
+      "options": [
+        "Heating to 293.15 °C",
+        "Heating to 546.30 °C",
+        "Heating to 313.15 °C",
+        "Heating to 40 °C"
+      ],
+      "answer": 2,
+      "explanation": "نضاعف 293.15 كلفن ثم نطرح 273.15 لنعود إلى المئوي. (الفصل 1، المحاضرة 2، الشريحة 8)",
+      "figure": "p-heat"
+    },
+    {
+      "q": "A flexible sample occupies 600 mL at 300 K. At constant pressure it contracts to 510 mL. What is its final temperature in °C?",
+      "options": [
+        "+255 °C",
+        "+18.15 °C",
+        "−45.00 °C",
+        "−18.15 °C"
+      ],
+      "answer": 3,
+      "explanation": "الحرارة النهائية 300 × 510/600 = 255 كلفن ونطرح 273.15 للتحويل. (الفصل 1، المحاضرة 2، الشريحة 8)",
+      "figure": "p-heat"
+    },
+    {
+      "q": "A sealed rigid vial reads 1.2 atm at 300 K. What pressure is expected at 250 K?",
+      "options": [
+        "1.44 atm",
+        "1.20 atm",
+        "0.60 atm",
+        "1.00 atm"
+      ],
+      "answer": 3,
+      "explanation": "عند ثبات الحجم تكون P₂ = 1.2 × 250/300 = 1 ضغط جوي. (الفصل 1، المحاضرة 2، الشريحة 9)",
+      "figure": "p-tank"
+    },
+    {
+      "q": "During heating, P/T falls in a vessel of fixed volume. For an ideal gas, which change could account for this?",
+      "options": [
+        "Only the molecular speeds rise",
+        "Gas escapes from the vessel",
+        "The gas gains molecules",
+        "No gas escapes and n is constant"
+      ],
+      "answer": 1,
+      "explanation": "بما أن P/T = nR/V فإن انخفاض النسبة في حجم ثابت يدل على نقص عدد المولات. (الفصل 1، المحاضرة 2، الشريحة 9)",
+      "figure": "p-tank"
+    },
+    {
+      "q": "A sealed rigid vessel can withstand 1.8 atm absolute. The initial pressure is 1.5 atm at 290 K. At what ideal gas temperature is this limit reached?",
+      "options": [
+        "348 K",
+        "435 K",
+        "242 K",
+        "522 K"
+      ],
+      "answer": 0,
+      "explanation": "تتناسب الحرارة المطلقة طردياً مع الضغط، فالقيمة 290 × 1.8/1.5 = 348 كلفن. (الفصل 1، المحاضرة 2، الشريحة 9)",
+      "figure": "p-tank"
+    },
+    {
+      "q": "Two equal volumes of different ideal gases have the same T and P. Which property must be identical?",
+      "options": [
+        "Number of molecules",
+        "Root-mean-square speed",
+        "Mass in grams",
+        "Mass density"
+      ],
+      "answer": 0,
+      "explanation": "تساوي الضغط والحجم والحرارة يفرض تساوي عدد المولات وفق قانون أفوغادرو. (الفصل 1، المحاضرة 2، الشريحة 10)",
+      "figure": "p-twin"
+    },
+    {
+      "q": "A gas bag at constant P and T receives enough gas to increase n by 50%. Its original volume is 8 L. What is the final volume?",
+      "options": [
+        "5.33 L",
+        "12 L",
+        "16 L",
+        "4 L"
+      ],
+      "answer": 1,
+      "explanation": "يتناسب الحجم مباشرة مع كمية الغاز عند ثبات الضغط ودرجة الحرارة. (الفصل 1، المحاضرة 2، الشريحة 10)",
+      "figure": "p-twin"
+    },
+    {
+      "q": "In a closed system, T rises by 20% while absolute pressure falls by 20%. What is V₂/V₁?",
+      "options": [
+        "1.50",
+        "1.00",
+        "1.44",
+        "0.67"
+      ],
+      "answer": 0,
+      "explanation": "نسبة الحجم تساوي نسبة الحرارة مقسومة على نسبة الضغط أي 1.2/0.8. (الفصل 1، المحاضرة 2، الشريحة 10)",
+      "figure": "p-piston"
+    },
+    {
+      "q": "Two rigid tanks of equal volume contain an ideal gas. Tank A has twice B’s pressure and 1.5 times its absolute temperature. What is nₐ/nᵦ?",
+      "options": [
+        "1/3",
+        "3/4",
+        "4/3",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "من n = PV/RT نقسم نسبة الضغط على نسبة الحرارة عند تساوي الحجمين. (الفصل 1، المحاضرة 2، الشريحة 10)",
+      "figure": "p-twin"
+    },
+    {
+      "q": "Which calculation recovers the gas constant in L·atm·mol⁻¹·K⁻¹ from the lecture’s STP values?",
+      "options": [
+        "1 × 22.414 / 273.15",
+        "760 × 22.414 / 273.15",
+        "22.414 × 273.15",
+        "1 × 273.15 / 22.414"
+      ],
+      "answer": 0,
+      "explanation": "نعوّض الضغط بوحدة الجو والحجم باللتر وكمية مول واحد في R = PV/nT. (الفصل 1، المحاضرة 2، الشريحة 11)",
+      "figure": "p-stp"
+    },
+    {
+      "q": "What volume does 0.125 mol occupy at 0 °C and 1 atm in the ideal limit?",
+      "options": [
+        "2.802 L",
+        "3.058 L",
+        "5.604 L",
+        "179.3 L"
+      ],
+      "answer": 0,
+      "explanation": "الحجم المولي القياسي هنا 22.414 لتر، وثمنه يقارب 2.802 لتر. (الفصل 1، المحاضرة 2، الشريحة 11)",
+      "figure": "p-stp"
+    },
+    {
+      "q": "Which value of R is consistent with energy in ergs when R = 8.314 J·mol⁻¹·K⁻¹?",
+      "options": [
+        "8.314 × 10⁷ erg·mol⁻¹·K⁻¹",
+        "8.314 × 10³ erg·mol⁻¹·K⁻¹",
+        "8.314 × 10⁻⁷ erg·mol⁻¹·K⁻¹",
+        "0.08205 erg·mol⁻¹·K⁻¹"
+      ],
+      "answer": 0,
+      "explanation": "الجول يساوي عشرة ملايين إرغ فنضرب القيمة بالجول في 10⁷. (الفصل 1، المحاضرة 2، الشريحة 11)",
+      "figure": "p-energy"
+    },
+    {
+      "q": "What additional measurement is needed to infer molar mass from a gas density measured at a known temperature?",
+      "options": [
+        "Absolute pressure",
+        "Color of the gas",
+        "Molecular collision angle",
+        "Diameter of the vessel alone"
+      ],
+      "answer": 0,
+      "explanation": "بالتعويض عن الكتلة على الحجم بالكثافة نحصل على M = ρRT/P. (الفصل 1، المحاضرة 2، الشريحة 12)",
+      "figure": "p-vapor"
+    },
+    {
+      "q": "Two gases have the same mass, pressure and temperature. Gas A occupies one third the volume of B. What is Mₐ/Mᵦ?",
+      "options": [
+        "3",
+        "1",
+        "9",
+        "1/3"
+      ],
+      "answer": 0,
+      "explanation": "للكتلة نفسها تتناسب الكتلة المولية عكسياً مع الحجم، فتكون كتلة مول A ثلاثة أمثال مول B. (الفصل 1، المحاضرة 2، الشريحة 12)",
+      "figure": "p-vapor"
+    },
+    {
+      "q": "At 300 K and 1 atm a gas has density 1.79 g/L. Estimate its molar mass using R = 0.08205 L·atm/(mol·K).",
+      "options": [
+        "21.8 g/mol",
+        "13.8 g/mol",
+        "44.1 g/mol",
+        "73.3 g/mol"
+      ],
+      "answer": 2,
+      "explanation": "نحسب 1.79 × 0.08205 × 300 ÷ 1 فنحصل على نحو 44.1 غ/مول. (الفصل 1، المحاضرة 2، الشريحة 12)",
+      "figure": "p-vapor"
+    },
+    {
+      "q": "Assuming an ideal gas at constant pressure, how does mass density change when T rises from 250 to 400 K with unchanged composition?",
+      "options": [
+        "It rises by 37.5%",
+        "It falls by 37.5%",
+        "It falls by 60%",
+        "It rises by 60%"
+      ],
+      "answer": 1,
+      "explanation": "من ρ = PM/RT تساوي الكثافة الجديدة 250/400 من الأصل أي 62.5 بالمئة، فالانخفاض 37.5 بالمئة. (الفصل 1، المحاضرة 2، الشريحة 12)",
+      "figure": "p-vapor"
+    },
+    {
+      "q": "For 2 mol at 25 °C and 780 mmHg, an analyst uses 1 atm in place of the actual pressure. What is the resulting volume bias?",
+      "options": [
+        "About 2.6% too low",
+        "About 2.6% too high",
+        "No bias",
+        "About 20% too high"
+      ],
+      "answer": 1,
+      "explanation": "نسبة الحجم المحسوب إلى الصحيح تساوي 780/760 فتكون الزيادة قرابة 2.63%. (الفصل 1، المحاضرة 2، الشريحة 13)",
+      "figure": "p-gauge"
+    },
+    {
+      "q": "A 200 mL flask contains ethanol vapor at 373 K and 1 atm. If M = 46 g/mol and R = 0.08205 L·atm/(mol·K), what mass should be recovered?",
+      "options": [
+        "1.50 g",
+        "3.01 g",
+        "0.150 g",
+        "0.301 g"
+      ],
+      "answer": 3,
+      "explanation": "نعكس معادلة الكتلة المولية للحصول على m = MPV/(RT)، مع استعمال 0.200 لتر. (الفصل 1، المحاضرة 2، الشريحة 13)",
+      "figure": "p-vapor"
+    },
+    {
+      "q": "When using M = mRT/(PV), a student records 210 mL for a true 200 mL vapor sample. All other data are correct. What is the error in M?",
+      "options": [
+        "4.76% low",
+        "5.00% high",
+        "10.0% low",
+        "4.76% high"
+      ],
+      "answer": 0,
+      "explanation": "عامل الخطأ 200/210 = 0.9524 لأن الحجم يقع في المقام. (الفصل 1، المحاضرة 2، الشريحة 13)",
+      "figure": "p-vapor"
+    },
+    {
+      "q": "To three significant figures, what is the ideal volume of 49.8 g of HCl at 0 °C and 1 atm if M = 36.46 g/mol?",
+      "options": [
+        "61.24 L",
+        "22.41 L",
+        "30.6 L",
+        "16.41 L"
+      ],
+      "answer": 2,
+      "explanation": "نحسب المولات 49.8/36.46 ثم نضرب في الحجم المولي 22.414 لتر. (الفصل 1، المحاضرة 2، الشريحة 14)",
+      "figure": "p-stp"
+    },
+    {
+      "q": "An assay yields 30.0 mL of dry NO at 20 °C and 740 mmHg. What volume should be reported at 0 °C and 760 mmHg?",
+      "options": [
+        "27.2 mL",
+        "29.2 mL",
+        "33.1 mL",
+        "31.4 mL"
+      ],
+      "answer": 0,
+      "explanation": "الحجم القياسي يساوي 30 × (740/760) × (273.15/293.15)، وانخفاض الحرارة وارتفاع الضغط يقللانه معاً. (الفصل 1، المحاضرة 2، الشريحة 14)",
+      "figure": "p-assay"
+    },
+    {
+      "q": "In a wet gas assay, total pressure is 740 Torr and the water contribution is 17.5 Torr. What pressure enters the dry-gas correction?",
+      "options": [
+        "722.5 Torr",
+        "757.5 Torr",
+        "740 Torr",
+        "760 Torr"
+      ],
+      "answer": 0,
+      "explanation": "نطرح ضغط بخار الماء من الضغط الكلي للحصول على الضغط الجزئي للغاز المطلوب. (الفصل 1، المحاضرة 2، الشريحة 14)",
+      "figure": "p-assay"
+    },
+    {
+      "q": "What is the mean translational kinetic energy of one mole of ideal gas at 400 K? Use R = 8.314 J/(mol·K).",
+      "options": [
+        "3.33 kJ",
+        "1.66 kJ",
+        "4.99 kJ",
+        "9.98 kJ"
+      ],
+      "answer": 2,
+      "explanation": "طاقة الحركة الانتقالية للمول تساوي 3RT/2 أي 4988.4 جول تقريباً. (الفصل 1، المحاضرة 2، الشريحة 15)",
+      "figure": "p-energy"
+    },
+    {
+      "q": "At a common temperature, how do the mean translational energies of one mole each of helium and oxygen compare?",
+      "options": [
+        "Helium has eight times as much",
+        "They depend on the container volumes",
+        "Oxygen has eight times as much",
+        "They are equal"
+      ],
+      "answer": 3,
+      "explanation": "تعتمد الطاقة الانتقالية المولية على الحرارة المطلقة وحدها، بينما تختلف السرعات باختلاف الكتلة. (الفصل 1، المحاضرة 2، الشريحة 15)",
+      "figure": "p-energy"
+    },
+    {
+      "q": "Doubling both the absolute temperature and the amount of gas changes the total translational kinetic energy by what factor?",
+      "options": [
+        "8",
+        "2",
+        "4",
+        "√2"
+      ],
+      "answer": 2,
+      "explanation": "المجموع 3nRT/2، ومضاعفة كل من n وT تعطي أربعة أمثال الطاقة. (الفصل 1، المحاضرة 2، الشريحة 15)",
+      "figure": "p-energy"
+    },
+    {
+      "q": "At moderate density a real gas exerts less pressure than an ideal gas at the same n, T and V. Which effect dominates?",
+      "options": [
+        "Each collision produces extra kinetic energy",
+        "Attraction pulls molecules inward near the wall",
+        "The molecules have no mass",
+        "Finite size leaves less free volume"
+      ],
+      "answer": 1,
+      "explanation": "يخفّض التجاذب مع الجزيئات الداخلية أثر الاصطدام بالجدار، فيقل الضغط المرصود. (الفصل 1، المحاضرة 2، الشريحة 16)",
+      "figure": "p-real"
+    },
+    {
+      "q": "Which expression correctly identifies the effective volume available for translation of n moles in the van der Waals model?",
+      "options": [
+        "V + nb",
+        "V/(1 + n²b/V)",
+        "V − nb",
+        "V − n²b"
+      ],
+      "answer": 2,
+      "explanation": "تشغل الجزيئات حيزاً وتمنع اقتراب مراكزها، فينقص الحجم المتاح للحركة بمقدار nb وتكون قيمته V − nb. (الفصل 1، المحاضرة 2، الشريحة 17)",
+      "figure": "p-real"
+    },
+    {
+      "q": "For two moles in total volume V, which pair of van der Waals corrections belongs in the equation?",
+      "options": [
+        "P + a/V² and V − 2b",
+        "P + 4a/V² and V − 2b",
+        "P + 2a/V² and V − b",
+        "P − 4a/V² and V + 2b"
+      ],
+      "answer": 1,
+      "explanation": "تصحيح الضغط a(n/V)² وتصحيح الحجم nb، لذا يظهر مربع العدد في الأول فقط. (الفصل 1، المحاضرة 2، الشريحة 17)",
+      "figure": "p-real"
+    },
+    {
+      "q": "If the molar volume is halved, by what factor does the attraction correction a/Vₘ² change?",
+      "options": [
+        "4",
+        "2",
+        "1/4",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "تصحيح الضغط يتناسب عكسياً مع مربع الحجم المولي. (الفصل 1، المحاضرة 2، الشريحة 17)",
+      "figure": "p-real"
+    },
+    {
+      "q": "A hard-sphere gas has an estimated actual molecular volume of 10 cm³ per mole. What is the approximate excluded-volume parameter b?",
+      "options": [
+        "10 cm³/mol",
+        "40 cm³/mol",
+        "2.5 cm³/mol",
+        "100 cm³/mol"
+      ],
+      "answer": 1,
+      "explanation": "في نموذج الكرات الصلبة يقارب الحجم المستبعد للمول أربعة أمثال الحجم الفعلي للجزيئات. (الفصل 1، المحاضرة 2، الشريحة 17)",
+      "figure": "p-real"
+    },
+    {
+      "q": "At Vₘ = 2 L/mol, a = 3.6 L²·atm/mol² and observed P = 10 atm, what is the attraction-corrected pressure?",
+      "options": [
+        "11.8 atm",
+        "10.9 atm",
+        "13.6 atm",
+        "9.1 atm"
+      ],
+      "answer": 1,
+      "explanation": "نضيف 3.6/2² = 0.9 إلى الضغط المقاس لاسترجاع أثر التجاذب. (الفصل 1، المحاضرة 2، الشريحة 17)",
+      "figure": "p-real"
+    },
+    {
+      "q": "For one mole at 300 K, Vₘ = 1.00 L/mol, b = 0.040 L/mol and a = 1.20 L²·atm/mol², find P using R = 0.08205 L·atm/(mol·K).",
+      "options": [
+        "25.64 atm",
+        "23.42 atm",
+        "24.44 atm",
+        "26.84 atm"
+      ],
+      "answer": 2,
+      "explanation": "نعزل الضغط فنحسب 0.08205 × 300/(1 − 0.04) − 1.20 = 24.44 ضغط جوي تقريباً. (الفصل 1، المحاضرة 2، الشريحة 17)",
+      "figure": "p-real"
+    },
+    {
+      "q": "Which change makes both a/Vₘ² and b/Vₘ small for the same gas?",
+      "options": [
+        "Expansion to a large molar volume",
+        "Cooling at constant high pressure",
+        "Reducing volume at constant temperature",
+        "Compression near condensation"
+      ],
+      "answer": 0,
+      "explanation": "يتناقص كلا الحدين عندما يزداد الحجم المولي وتصبح المسافات بين الجزيئات كبيرة. (الفصل 1، المحاضرة 2، الشريحة 18)",
+      "figure": "p-gas"
+    },
+    {
+      "q": "Which sample is most likely to require real-gas corrections?",
+      "options": [
+        "Gas approaching zero density",
+        "Cold gas compressed close to liquefaction",
+        "Warm gas at very low pressure",
+        "Hot dilute gas in a large vessel"
+      ],
+      "answer": 1,
+      "explanation": "عند ضغط مرتفع وحرارة منخفضة يزداد أثر الحجم الجزيئي والتجاذب مقارنة بالحركة الحرارية. (الفصل 1، المحاضرة 2، الشريحة 18)",
+      "figure": "p-tank"
+    }
+  ]
+}

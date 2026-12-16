@@ -74,6 +74,36 @@
           "count": 40
         },
         {
+          "file": "physics_ch1_gases.json",
+          "title": "Ch 1 · Lec 2: The Gaseous State",
+          "count": 50
+        },
+        {
+          "file": "physics_ch1_liquids.json",
+          "title": "Ch 1 · Lec 3: The Liquid State",
+          "count": 50
+        },
+        {
+          "file": "physics_ch1_solids.json",
+          "title": "Ch 1 · Lec 4: The Solid State",
+          "count": 50
+        },
+        {
+          "file": "physics_solubility.json",
+          "title": "Ch 10: Solubility & Distribution",
+          "count": 97
+        },
+        {
+          "file": "physics_micromeritics.json",
+          "title": "Ch 18: Micromeritics",
+          "count": 54
+        },
+        {
+          "file": "physics_applied.json",
+          "title": "Clinical Cases: Physical Pharmacy (Ch 1, 10, 18)",
+          "count": 35
+        },
+        {
           "file": "physics_clinical.json",
           "title": "الأسئلة السريرية والتطبيقية الشاملة",
           "count": 35

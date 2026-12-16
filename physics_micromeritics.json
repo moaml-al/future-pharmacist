@@ -1,0 +1,653 @@
+{
+  "title": "Ch 18: Micromeritics",
+  "questions": [
+    {
+      "q": "Which field did Dalla Valle name for the science and technology of small particles?",
+      "options": [
+        "Osmometry",
+        "Thermodynamics",
+        "Micromeritics",
+        "Rheology"
+      ],
+      "answer": 2,
+      "explanation": "أطلق دالا فالي اسم الميكروميريتكس على علم الجسيمات الصغيرة وتقنياتها. (الفصل 18، الصفحة 1)",
+      "figure": "p-size"
+    },
+    {
+      "q": "Two suspensions contain the same drug concentration but different particle-size distributions. Which properties can both change?",
+      "options": [
+        "Physical stability and pharmacologic response",
+        "Solvent identity and number of elements",
+        "Nuclear charge and molecular identity",
+        "Atomic masses and chemical formula"
+      ],
+      "answer": 0,
+      "explanation": "يؤثر الحجم في الترسب والانحلال، وقد ينعكس ذلك على الثبات والاستجابة الدوائية. (الفصل 18، الصفحة 1)",
+      "figure": "p-size"
+    },
+    {
+      "q": "A powder has a characteristic size of 35 µm. Which pair of values is equivalent?",
+      "options": [
+        "0.35 mm and 0.035 cm",
+        "0.0035 mm and 0.035 cm",
+        "0.035 mm and 0.35 cm",
+        "0.035 mm and 0.0035 cm"
+      ],
+      "answer": 3,
+      "explanation": "الميكرومتر يساوي 10⁻³ ملم أو 10⁻⁴ سم، ونضرب كل عامل في 35. (الفصل 18، الصفحة 1)",
+      "figure": "p-size"
+    },
+    {
+      "q": "A particle measures 2.5 × 10⁻⁶ m. What is its size in micrometers?",
+      "options": [
+        "0.25 µm",
+        "2500 µm",
+        "25 µm",
+        "2.5 µm"
+      ],
+      "answer": 3,
+      "explanation": "كل ميكرومتر يساوي جزءاً من مليون من المتر فنضرب القياس بالأمتار في 10⁶. (الفصل 18، الصفحة 1)",
+      "figure": "p-size"
+    },
+    {
+      "q": "An irregular grain is assigned the diameter of a sphere having equal external area. Which diameter is reported?",
+      "options": [
+        "Aperture width",
+        "Surface diameter dₛ",
+        "Stokes diameter dₛₜ",
+        "Volume diameter dᵥ"
+      ],
+      "answer": 1,
+      "explanation": "يعتمد القطر السطحي على مساواة مساحة سطح الكرة بمساحة سطح الجسيم غير المنتظم. (الفصل 18، الصفحة 1)",
+      "figure": "p-equivalent"
+    },
+    {
+      "q": "Which equivalent diameter should be used to calculate a nonporous grain’s volume as πd³/6?",
+      "options": [
+        "Volume diameter",
+        "Surface diameter",
+        "Projected width in one orientation",
+        "Settling distance"
+      ],
+      "answer": 0,
+      "explanation": "القطر الحجمي هو قطر الكرة التي تشغل الحجم نفسه، لذلك تصح صيغة حجم الكرة معه بالتعريف. (الفصل 18، الصفحة 1)",
+      "figure": "p-equivalent"
+    },
+    {
+      "q": "What does a Stokes diameter match for irregular particles of a specified density in a given liquid?",
+      "options": [
+        "The distance between particles",
+        "Surface color",
+        "Maximum particle length",
+        "Terminal settling velocity of an equivalent sphere"
+      ],
+      "answer": 3,
+      "explanation": "تُختار كرة مكافئة بالكثافة نفسها لتعطي سرعة الترسب النهائية ذاتها في الوسط نفسه. (الفصل 18، الصفحة 1)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "Why can two batches with the same mean diameter behave differently?",
+      "options": [
+        "Every powder is monodisperse",
+        "A mean uniquely specifies every diameter",
+        "Their size ranges and class frequencies can differ",
+        "The mean determines particle shape exactly"
+      ],
+      "answer": 2,
+      "explanation": "قد يختفي وجود جسيمات ناعمة جداً أو خشنة جداً عند الاكتفاء بمتوسط واحد. (الفصل 18، الصفحة 2)",
+      "figure": "p-hist"
+    },
+    {
+      "q": "Equal-width size classes are shown in a number-frequency histogram. What does bar height represent?",
+      "options": [
+        "Cumulative mass in every larger interval",
+        "Density of one particle",
+        "Count or number fraction in that size interval",
+        "Diameter of the largest particle only"
+      ],
+      "answer": 2,
+      "explanation": "عندما تكون الفئات متساوية العرض يعبّر ارتفاع العمود في هذا المدرج عن تكرار فئته. (الفصل 18، الصفحة 2)",
+      "figure": "p-hist"
+    },
+    {
+      "q": "A sample has 80 particles of diameter 2 µm and 20 of diameter 12 µm. What is the number-average diameter?",
+      "options": [
+        "14 µm",
+        "10 µm",
+        "4 µm",
+        "7 µm"
+      ],
+      "answer": 2,
+      "explanation": "نزن كل قطر بعدد الجسيمات، أي (80 × 2 + 20 × 12)/100 = 4 ميكرومتر. (الفصل 18، الصفحة 2)",
+      "figure": "p-hist"
+    },
+    {
+      "q": "Equal numbers of spherical 2 and 4 µm particles have identical density. What fraction of total mass comes from the larger class?",
+      "options": [
+        "1/2",
+        "2/3",
+        "4/5",
+        "8/9"
+      ],
+      "answer": 3,
+      "explanation": "تتناسب الكتلة مع مكعب القطر، فتكون نسبة الكتلتين 8 إلى 1 عند تساوي العدد. (الفصل 18، الصفحة 2)",
+      "figure": "p-hist"
+    },
+    {
+      "q": "A class contains 45 particles out of 300 counted. What is its relative number frequency?",
+      "options": [
+        "15%",
+        "6.67%",
+        "85%",
+        "45%"
+      ],
+      "answer": 0,
+      "explanation": "نقسم عدد الفئة على العدد الكلي ونضرب في 100 فتكون النسبة 15 بالمئة. (الفصل 18، الصفحة 2)",
+      "figure": "p-hist"
+    },
+    {
+      "q": "Which group lies entirely within the approximate ordinary optical microscopy range quoted in the chapter?",
+      "options": [
+        "0.02, 0.05 and 0.10 µm",
+        "150, 200 and 300 µm",
+        "0.5, 10 and 80 µm",
+        "0.01, 1 and 5 µm"
+      ],
+      "answer": 2,
+      "explanation": "يمتد مجال القياس التقريبي المعروض من 0.2 إلى 100 ميكرومتر. (الفصل 18، الصفحة 3)",
+      "figure": "p-scope"
+    },
+    {
+      "q": "What instrument component enables direct estimation of particle dimensions under an optical microscope?",
+      "options": [
+        "A gas adsorption cell",
+        "A calibrated eyepiece micrometer",
+        "A sieve receiver",
+        "A pressure manometer"
+      ],
+      "answer": 1,
+      "explanation": "يعطي المقياس العيني المعايَر مسافة معلومة لكل تدريجة عند التكبير المستخدم. (الفصل 18، الصفحة 3)",
+      "figure": "p-scope"
+    },
+    {
+      "q": "Why measure particles along a predetermined line in the microscope field?",
+      "options": [
+        "To limit selection bias toward conspicuous particles",
+        "To force every particle into a sphere",
+        "To measure true density directly",
+        "To recover the missing third dimension"
+      ],
+      "answer": 0,
+      "explanation": "يقلل اختيار خط ثابت مسبقاً انتقاء الجسيمات الكبيرة أو الواضحة على حساب غيرها. (الفصل 18، الصفحة 3)",
+      "figure": "p-scope"
+    },
+    {
+      "q": "What limitation persists even after measuring 500 particles by ordinary microscopy?",
+      "options": [
+        "The instrument cannot measure any particle below 44 µm",
+        "The projected image does not fully describe thickness",
+        "No visual evidence of aggregates is possible",
+        "Only total sample mass is recorded"
+      ],
+      "answer": 1,
+      "explanation": "تقل عشوائية العينة بزيادة العدد لكن الإسقاط ثنائي الأبعاد لا يصف العمق كاملاً. (الفصل 18، الصفحة 3)",
+      "figure": "p-scope"
+    },
+    {
+      "q": "A technician sizes only 20 grains in a broad distribution. Which count better matches the chapter’s routine microscopy recommendation?",
+      "options": [
+        "30–50 particles",
+        "3–5 particles",
+        "300–500 particles",
+        "Exactly one particle per batch"
+      ],
+      "answer": 2,
+      "explanation": "تقترح المحاضرة فحص 300 إلى 500 جسيم تقريباً لتكوين توزيع أكثر تمثيلاً. (الفصل 18، الصفحة 3)",
+      "figure": "p-scope"
+    },
+    {
+      "q": "A powder gives surprisingly large diameters by sedimentation. Which method can directly reveal whether small grains form clusters?",
+      "options": [
+        "Recording the solvent pH alone",
+        "Measuring bulk mass alone",
+        "Reading the pressure above the liquid",
+        "Optical microscopy within its resolution range"
+      ],
+      "answer": 3,
+      "explanation": "تظهر المجاميع والتكتلات بالفحص المباشر إذا كان حجمها ضمن قدرة المجهر على التمييز. (الفصل 18، الصفحة 3)",
+      "figure": "p-scope"
+    },
+    {
+      "q": "Which method is most appropriate for routine mass classification of coarse powder using openings down to roughly 44 µm in the chapter?",
+      "options": [
+        "Sieving",
+        "Molecular osmometry",
+        "X-ray diffraction alone",
+        "Vapor-pressure measurement"
+      ],
+      "answer": 0,
+      "explanation": "يفصل الغربال المسحوق بحسب مروره من فتحات محددة، ويبلغ الحد التقريبي المذكور 44 ميكرومتراً. (الفصل 18، الصفحة 3)",
+      "figure": "p-sieve"
+    },
+    {
+      "q": "A fraction passes a 250 µm sieve and is retained on a 125 µm sieve. Which nominal interval is assigned?",
+      "options": [
+        "Exactly 375 µm",
+        "125–250 µm",
+        "Above 250 µm",
+        "Below 125 µm"
+      ],
+      "answer": 1,
+      "explanation": "مرور الجسيم من الفتحة الأكبر واحتجازه فوق الأصغر يحددان الفئة الغربالية التقريبية. (الفصل 18، الصفحة 3)",
+      "figure": "p-sieve"
+    },
+    {
+      "q": "A 120 g powder sample leaves 18 g on one sieve. What is the mass frequency on that sieve?",
+      "options": [
+        "15%",
+        "85%",
+        "18%",
+        "6.67%"
+      ],
+      "answer": 0,
+      "explanation": "نسبة الكتلة المحتجزة تساوي 18/120 × 100. (الفصل 18، الصفحة 3)",
+      "figure": "p-sieve"
+    },
+    {
+      "q": "Why standardize loading, shaking intensity and duration in sieve analysis?",
+      "options": [
+        "Overloading hinders passage and excessive shaking can cause attrition",
+        "They completely remove particle-shape effects",
+        "Heavier loading always improves passage of fines",
+        "Longer shaking always measures a larger particle diameter"
+      ],
+      "answer": 0,
+      "explanation": "قد يمنع التكدس مرور الحبيبات، وقد يولد الرج العنيف دقائق جديدة بالتفتت فينحرف التوزيع. (الفصل 18، الصفحة 3)",
+      "figure": "p-sieve"
+    },
+    {
+      "q": "Under Stokes conditions, what happens to settling velocity if diameter triples at unchanged viscosity and density difference?",
+      "options": [
+        "It increases ninefold",
+        "It increases 27-fold",
+        "It increases threefold",
+        "It falls to one ninth"
+      ],
+      "answer": 0,
+      "explanation": "تتناسب السرعة النهائية مع مربع القطر فيكون العامل 3² = 9. (الفصل 18، الصفحة 4)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "A sphere settles 6 cm in 4 min at terminal velocity. What is its speed in cm/s?",
+      "options": [
+        "0.40",
+        "0.15",
+        "0.025",
+        "1.5"
+      ],
+      "answer": 2,
+      "explanation": "نحوّل أربع دقائق إلى 240 ثانية ثم نقسم المسافة 6 سم على الزمن. (الفصل 18، الصفحة 4)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "A particle takes 20 s to settle a fixed distance. If viscosity doubles and density difference halves, how long will settling take?",
+      "options": [
+        "10 s",
+        "5 s",
+        "80 s",
+        "40 s"
+      ],
+      "answer": 2,
+      "explanation": "تتناسب السرعة مع فرق الكثافة وعكس اللزوجة، فتنخفض إلى الربع ويصير الزمن أربعة أمثال الأصل. (الفصل 18، الصفحة 4)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "What is predicted if the liquid and isolated particles have the same density in the Stokes model?",
+      "options": [
+        "A doubled effective diameter",
+        "A velocity independent of buoyancy",
+        "Zero gravitational settling velocity",
+        "Infinite settling velocity"
+      ],
+      "answer": 2,
+      "explanation": "ينعدم فرق الكثافة فتتوازن قوة الطفو مع الوزن وينعدم الترسب الناتج عن الجاذبية. (الفصل 18، الصفحة 4)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "Which conditions best support estimating size from Stokes’ law?",
+      "options": [
+        "Isolated spheres at terminal speed in laminar flow",
+        "Rapidly accelerating particles only",
+        "Particles dissolving rapidly during measurement",
+        "Crowded clusters in turbulent flow"
+      ],
+      "answer": 0,
+      "explanation": "يفترض النموذج حركة مستقرة لكرة منفردة في جريان ذي عدد رينولدز صغير. (الفصل 18، الصفحة 4)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "Which error follows if compact agglomerates settle faster than their primary particles and are treated as individual grains?",
+      "options": [
+        "Primary particle diameter is overestimated",
+        "Particle density must become zero",
+        "The method measures only the number of grains",
+        "Primary particle diameter is underestimated"
+      ],
+      "answer": 0,
+      "explanation": "يُفسَّر ترسب الكتلة الأكبر بسرعة أعلى على أنه ناتج عن جسيم منفرد كبير فيُبالغ بالحجم الأولي. (الفصل 18، الصفحة 4)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "For a sphere, v = 0.005 cm/s, η = 0.01 g/(cm·s), density difference = 1 g/cm³ and g = 980 cm/s². Estimate diameter.",
+      "options": [
+        "95.8 µm",
+        "0.958 µm",
+        "9.58 µm",
+        "30.3 µm"
+      ],
+      "answer": 2,
+      "explanation": "نعوّض في d = √(18ηv/Δρg) فنحصل على 0.000958 سم ونضرب في 10000 للتحويل إلى ميكرومتر. (الفصل 18، الصفحة 4)",
+      "figure": "p-settling"
+    },
+    {
+      "q": "At fixed particle volume, which object has the smallest possible external area?",
+      "options": [
+        "A branched aggregate",
+        "A sphere",
+        "A thin platelet",
+        "A long needle"
+      ],
+      "answer": 1,
+      "explanation": "الكرة أقل الأشكال مساحة لحجم ثابت ويزداد السطح عادة بزيادة عدم التناظر. (الفصل 18، الصفحة 5)",
+      "figure": "p-equivalent"
+    },
+    {
+      "q": "For one smooth sphere of diameter d, which pair represents area and volume?",
+      "options": [
+        "πd² and πd³/6",
+        "πd²/4 and πd³",
+        "6/d and 6/(ρd)",
+        "4πd² and 4πd³/3"
+      ],
+      "answer": 0,
+      "explanation": "بإحلال نصف القطر d/2 في صيغتي مساحة الكرة وحجمها نحصل على πd² وπd³/6. (الفصل 18، الصفحة 5)",
+      "figure": "p-surface"
+    },
+    {
+      "q": "A smooth sphere has a diameter of 0.002 cm. Find the surface area per unit particle volume.",
+      "options": [
+        "0.012 cm⁻¹",
+        "3000 cm⁻¹",
+        "1200 cm⁻¹",
+        "500 cm⁻¹"
+      ],
+      "answer": 1,
+      "explanation": "المساحة النوعية الحجمية تساوي 6/d أي 6/0.002 = 3000 سم⁻¹. (الفصل 18، الصفحة 5)",
+      "figure": "p-surface"
+    },
+    {
+      "q": "Spheres have d = 10 µm and density 2 g/cm³. Find the specific surface per gram.",
+      "options": [
+        "3000 cm²/g",
+        "6000 cm²/g",
+        "12000 cm²/g",
+        "300 cm²/g"
+      ],
+      "answer": 0,
+      "explanation": "نحوّل القطر إلى 0.001 سم ثم نحسب 6/(2 × 0.001) = 3000 سم²/غ. (الفصل 18، الصفحة 5)",
+      "figure": "p-surface"
+    },
+    {
+      "q": "At fixed mass and density, halving every sphere’s diameter by subdivision changes total area and particle count by which factors?",
+      "options": [
+        "Area ×4 and count ×2",
+        "Area ×8 and count ×4",
+        "Area ×1/2 and count ×1/8",
+        "Area ×2 and count ×8"
+      ],
+      "answer": 3,
+      "explanation": "يتناقص حجم الجسيم إلى الثمن ويصبح عدد الجسيمات ثمانية أمثال، ومساحة كل منها ربع الأصل فيتضاعف المجموع. (الفصل 18، الصفحة 5)",
+      "figure": "p-surface"
+    },
+    {
+      "q": "What measurement allows a monolayer adsorption method to estimate accessible surface area?",
+      "options": [
+        "Bulk density alone",
+        "Amount required for one molecular layer and molecular footprint",
+        "Bed height alone",
+        "Diameter of the measuring vessel"
+      ],
+      "answer": 1,
+      "explanation": "عدد الجزيئات اللازمة لتغطية السطح بطبقة واحدة مضروباً في مساحة الجزيء يعطي المساحة المتاحة. (الفصل 18، الصفحة 5)",
+      "figure": "p-adsorb"
+    },
+    {
+      "q": "Which variables are plotted for a gas adsorption isotherm in the chapter?",
+      "options": [
+        "Viscosity against tablet hardness",
+        "Bulk mass against sieve size",
+        "Gas temperature against settling time",
+        "Gas volume adsorbed per gram against gas pressure at fixed T"
+      ],
+      "answer": 3,
+      "explanation": "يثبت الاختبار الحرارة ويتابع حجم الغاز الممتز لكل غرام مع تغيّر الضغط. (الفصل 18، الصفحة 6)",
+      "figure": "p-adsorb"
+    },
+    {
+      "q": "Two powder beds have equal dimensions and porosity. At equal airflow, which generally gives a larger pressure drop?",
+      "options": [
+        "Both must have zero resistance",
+        "The bed with greater specific surface",
+        "The bed with no particles",
+        "The bed with lower exposed area"
+      ],
+      "answer": 1,
+      "explanation": "تزيد المساحة النوعية الكبيرة مقاومة مرور الهواء عند مقارنة طبقتين متماثلتين في الأبعاد والمسامية. (الفصل 18، الصفحة 6)",
+      "figure": "p-bed"
+    },
+    {
+      "q": "A powder bed occupies 100 mL including 38 mL of voids. What are its porosity and particle volume?",
+      "options": [
+        "62% and 38 mL",
+        "61.3% and 62 mL",
+        "38% and 100 mL",
+        "38% and 62 mL"
+      ],
+      "answer": 3,
+      "explanation": "المسامية هي حجم الفراغات مقسوماً على الحجم الظاهري، وحجم الجسيمات يساوي الفرق بينهما. (الفصل 18، الصفحة 6)",
+      "figure": "p-bed"
+    },
+    {
+      "q": "Calcium oxide weighs 131.3 g and has true density 3.203 g/cm³. What volume is occupied by the solid material?",
+      "options": [
+        "41.0 cm³",
+        "420.6 cm³",
+        "82.0 cm³",
+        "90.3 cm³"
+      ],
+      "answer": 0,
+      "explanation": "الحجم الحقيقي يساوي 131.3/3.203 فيقارب 41 سم³. (الفصل 18، الصفحة 7)",
+      "figure": "p-bed"
+    },
+    {
+      "q": "A 100 mL cylinder contains a powder up to the 82 mL mark. True particle volume is 41 mL. What is the bed porosity?",
+      "options": [
+        "41%",
+        "82%",
+        "50%",
+        "59%"
+      ],
+      "answer": 2,
+      "explanation": "نستعمل حجم المسحوق 82 وليس سعة الأسطوانة، فتكون المسامية (82 − 41)/82. (الفصل 18، الصفحة 7)",
+      "figure": "p-bed"
+    },
+    {
+      "q": "For equal hard spheres, which porosities correspond approximately to closest rhombohedral and loose simple cubic packing?",
+      "options": [
+        "0% and 100%",
+        "74% and 52%",
+        "48% and 26%",
+        "26% and 48%"
+      ],
+      "answer": 3,
+      "explanation": "الرص المحكم يترك نحو 26 بالمئة فراغاً، والرص المكعب البسيط يترك نحو 48 بالمئة. (الفصل 18، الصفحة 7)",
+      "figure": "p-packing"
+    },
+    {
+      "q": "If a powder changes from 48% to 26% porosity without changing true particle volume, what is the approximate final-to-initial bulk volume ratio?",
+      "options": [
+        "1.85",
+        "0.70",
+        "1.42",
+        "0.54"
+      ],
+      "answer": 1,
+      "explanation": "نستخدم ثبات Vb(1−ε)، فتساوي النسبة 0.52/0.74 ≈ 0.70. (الفصل 18، الصفحة 7)",
+      "figure": "p-packing"
+    },
+    {
+      "q": "Which mechanism can lower porosity below 26% without deforming individual spheres?",
+      "options": [
+        "Aggregates form open arches",
+        "Bridges trap extra air",
+        "Finer particles occupy gaps among larger ones",
+        "Equal spheres form loose cubic arrays"
+      ],
+      "answer": 2,
+      "explanation": "حد 26 بالمئة يخص الكرات المتساوية، أما اختلاف الحجم فيسمح بملء الفجوات. (الفصل 18، الصفحة 8)",
+      "figure": "p-packing"
+    },
+    {
+      "q": "A loose powder has porosity above 48%. Which structure explains it?",
+      "options": [
+        "Fine particles filling every void",
+        "Flocculates forming bridges and arches",
+        "Perfect equal-sphere closest packing",
+        "Complete collapse of the bed"
+      ],
+      "answer": 1,
+      "explanation": "تحتجز الجسور والأقواس المتكونة من التكتلات فراغات كبيرة فتجاوز المسامية حد الرص المكعب البسيط. (الفصل 18، الصفحة 8)",
+      "figure": "p-packing"
+    },
+    {
+      "q": "What can explain porosity below 1% in the chapter’s extreme compression example near 100,000 psi?",
+      "options": [
+        "More open arches form",
+        "Particle deformation or fracture collapses voids",
+        "Bulk volume increases greatly",
+        "Perfectly rigid equal spheres remain unchanged"
+      ],
+      "answer": 1,
+      "explanation": "قد يؤدي الضغط الشديد إلى تشوه الحبيبات أو تكسرها وملء الفراغات، فلا ينطبق نموذج الكرات الصلبة المثالية. (الفصل 18، الصفحة 8)",
+      "figure": "p-bed"
+    },
+    {
+      "q": "Which measurement most closely estimates true density for a material with accessible fine pores and no sealed pores?",
+      "options": [
+        "Mass retained on a sieve",
+        "Time through a funnel",
+        "Untapped bulk volume alone",
+        "Helium displacement"
+      ],
+      "answer": 3,
+      "explanation": "ينفذ الهيليوم إلى المسام المتاحة الدقيقة فيقيس حجم الهيكل الصلب مع استبعاد الفراغات المفتوحة. (الفصل 18، الصفحة 8)",
+      "figure": "p-density"
+    },
+    {
+      "q": "In the chapter model, why can ordinary-pressure mercury displacement yield a lower granule density than helium displacement?",
+      "options": [
+        "Both methods necessarily include intergranular air",
+        "Mercury always enters every fine pore",
+        "Helium increases the sample mass",
+        "Mercury excludes fine pores below about 10 µm from penetration, so they count in measured granule volume"
+      ],
+      "answer": 3,
+      "explanation": "تدخل أحجام المسام التي لا ينفذ إليها الزئبق في الحجم المزاح فيزداد المقام وتنقص الكثافة المحسوبة. (الفصل 18، الصفحة 8)",
+      "figure": "p-density"
+    },
+    {
+      "q": "For porous granules with voids between them, which density order is generally expected?",
+      "options": [
+        "All must be equal",
+        "True ≥ granule ≥ bulk",
+        "Bulk ≥ granule ≥ true",
+        "Granule ≥ bulk ≥ true"
+      ],
+      "answer": 1,
+      "explanation": "يضاف حجم المسام الداخلية ثم الفراغات بين الحبيبات إلى حجم المادة لنفس الكتلة فتتناقص الكثافة تدريجياً. (الفصل 18، الصفحة 8)",
+      "figure": "p-density"
+    },
+    {
+      "q": "A powder has bulk density 0.40 g/mL. What is its bulkiness?",
+      "options": [
+        "0.16 mL/g",
+        "4.00 mL/g",
+        "0.40 mL/g",
+        "2.50 mL/g"
+      ],
+      "answer": 3,
+      "explanation": "الحجم الظاهري النوعي مقلوب الكثافة الظاهرية، أي 1/0.40. (الفصل 18، الصفحة 9)",
+      "figure": "p-bulk"
+    },
+    {
+      "q": "Equal masses of two calcium carbonate grades have bulk densities 0.10 and 1.30 g/mL. How much more volume does the lighter grade require?",
+      "options": [
+        "130 times the volume",
+        "13 times the volume",
+        "1.3 times the volume",
+        "0.077 times the volume"
+      ],
+      "answer": 1,
+      "explanation": "عند ثبات الكتلة تكون نسبة الحجمين معكوس نسبة الكثافتين أي 1.30/0.10. (الفصل 18، الصفحة 9)",
+      "figure": "p-bulk"
+    },
+    {
+      "q": "Why can particles smaller than about 10 µm flow poorly even when dry?",
+      "options": [
+        "Cohesive forces become comparable to particle weight",
+        "All particles melt in the hopper",
+        "Gravitational force becomes independent of size",
+        "Their weight grows as diameter decreases"
+      ],
+      "answer": 0,
+      "explanation": "يتناقص الوزن مع مكعب القطر فتغدو قوى التماسك مؤثرة جداً عند الأحجام الصغيرة. (الفصل 18، الصفحة 9)",
+      "figure": "p-flow"
+    },
+    {
+      "q": "Why can flow through a fixed orifice decrease again after an optimum particle size is reached?",
+      "options": [
+        "All larger particles have negligible weight",
+        "Gravity reverses direction",
+        "Large grains approach the opening size and obstruct discharge",
+        "Specific surface increases without limit as size increases"
+      ],
+      "answer": 2,
+      "explanation": "يساعد ازدياد الوزن على الجريان أولاً ثم تزداد عوائق المرور عندما يقارب حجم الحبيبة مقاس الفتحة. (الفصل 18، الصفحة 9)",
+      "figure": "p-flow"
+    },
+    {
+      "q": "A blend flows poorly because of excess fines. Which change directly addresses this cause?",
+      "options": [
+        "Make the orifice smaller than the particles",
+        "Increase interparticle attraction",
+        "Generate additional free fines",
+        "Reduce free fines or attach them to coarser particles"
+      ],
+      "answer": 3,
+      "explanation": "تقل مشكلات تماسك الدقائق عند تقليل الجزء الناعم الحر أو تثبيته على حبيبات أكبر. (الفصل 18، الصفحة 9)",
+      "figure": "p-flow"
+    },
+    {
+      "q": "A hygroscopic powder flows poorly after humid storage. Which measure targets the likely cause when compatible with the product?",
+      "options": [
+        "Further milling into very fine dust",
+        "Controlled drying to reduce moisture-mediated cohesion",
+        "Reducing the outlet size",
+        "Adding more water"
+      ],
+      "answer": 1,
+      "explanation": "تزيد الرطوبة التماسك بين الحبيبات، وقد يعيد التجفيف الملائم انسيابية المسحوق. (الفصل 18، الصفحة 9)",
+      "figure": "p-flow"
+    }
+  ]
+}

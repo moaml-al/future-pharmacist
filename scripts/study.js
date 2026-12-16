@@ -25,6 +25,13 @@ const synonyms = [
   [/adaptive/i, 'التكيفية التكيفيه استجابة الاستجابة تكييفية'],
   [/reproductive/i, 'فسلجة التكاثر الجهاز التناسلي تناسل الذكري الانثوي الخصية المبيض الرحم الهرمونات الدورة الشهرية الحيض الاباضة الحمل النطف sperm ovulation menstrual cycle hormones'],
   [/states of matter/i, 'حالات المادة'],
+  [/^Ch 1 · Lec/i, 'حالات المادة الفصل الاول chapter 1 states of matter'],
+  [/gaseous state/i, 'غاز غازات الغازية قوانين الغازات gas gases boyle'],
+  [/liquid state/i, 'سائل سوائل السائلة التبخر الغليان بخار liquids aerosols'],
+  [/solid state/i, 'صلب صلبة المواد الصلبة بلورات بلورية الانصهار solids crystals polymorphism'],
+  [/solubility/i, 'الذوبانية الذوبان ذائبية توزيع استخلاص ترسيب الفصل العاشر فصل 10 chapter 10 partition extraction'],
+  [/micromeritics/i, 'جسيمات حبيبات دقائق مساحيق حجم مسامية ترسب ميكروميريتكس الفصل الثامن عشر فصل 18 chapter 18 particles powders'],
+  [/clinical cases: physical/i, 'تطبيقية مسائل applied'],
   [/ionic/i, 'التوازن الايوني الاتزان'],
   [/buffer/i, 'محاليل بفر منظمة متساوية التوتر'],
   [/carboxylic/i, 'احماض حوامض كربوكسيلية'],
@@ -196,7 +203,7 @@ function fetchQuiz(entry) {
 async function checkShell() {
   if (!('serviceWorker' in navigator)) return false;
   const sw = navigator.serviceWorker;
-  const workerUrl = new URL('./sw.js?v=6', document.baseURI).href;
+  const workerUrl = new URL('./sw.js?v=7', document.baseURI).href;
   const registration = await sw.register(workerUrl, { updateViaCache:'none' })
     .catch(() => sw.getRegistration());
   const worker = registration?.installing || registration?.waiting || registration?.active;
@@ -380,7 +387,7 @@ function renderResults() {
   for (const s of catalog.subjects) {
     const subjectName = [s.name, ...(subjectInfo[s.id] || [])].join(' ');
     const rows = s.files.map((f,i) => {
-      const number = f.title.match(/^Lec (\d+)/i)?.[1] || '';
+      const number = f.title.match(/^(?:Ch \d+ · )?Lec (\d+)/i)?.[1] || '';
       const aliases = synonyms.filter(([pattern]) => pattern.test(f.title)).map(([,text]) => text).join(' ');
       const order = ['', 'الاولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'الثامنة'][number] || '';
       return matches(`${subjectName} ${f.title} ${aliases} ${number ? 'محاضرة ' + number + ' ' + order : ''}`) ? lectureRow(f,i) : '';
@@ -563,6 +570,16 @@ function updateScore() {
     $('#review').hidden = !wrong;
   }
 }
+// Keep calculations such as 100 − 91 = 9 in reading order inside an Arabic explanation.
+function explanationText(q) {
+  const safe = esc(q.exp);
+  if (!q.figure?.startsWith('p-')) return safe;
+  return safe.replace(/[^\u0600-\u06ff]+/g, part => {
+    const formula = part.trim().replace(/\.$/, '');
+    if (!/[\dA-Za-zπρ]/.test(formula) || !/[=÷×−+\/√^≈⁻]/.test(formula)) return part;
+    return part.replace(formula, () => `<bdi dir="ltr">${formula}</bdi>`);
+  });
+}
 function questionCard(q) {
   const chosen = exam.answers.get(q.id);
   const done = chosen !== undefined;
@@ -586,7 +603,7 @@ function questionCard(q) {
     </div>
     ${done ? `<div tabindex="-1" class="explain-box ${success ? 'ok' : 'bad'}" role="status">
       <strong>${success ? 'إجابة صحيحة' : 'إجابة خاطئة، الصحيح'} <bdi>(${letters[q.correctIndex]})</bdi></strong>
-      ${q.exp ? `<p dir="auto">${esc(q.exp)}</p>` : ''}
+      ${q.exp ? `<p dir="auto">${explanationText(q)}</p>` : ''}
     </div>` : ''}
   </article>`;
 }
