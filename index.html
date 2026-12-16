@@ -19,6 +19,7 @@
   <link rel="preload" href="./assets/jakarta.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./assets/study.svg" as="image">
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./assets/reactions.css">
   <style>
     #offlineStatus,#offlineStatus span { display:flex; align-items:center; justify-content:center; gap:7px; }
     #offlineStatus { margin-top:16px; min-height:22px; flex-wrap:wrap; color:var(--muted); font-size:12px; }
@@ -30,7 +31,9 @@
       #offlineStatus + .section-head { margin-top:4px; }
     }
   </style>
-  <script defer src="./scripts/app.js"></script>
+  <script defer src="./scripts/mascots.js"></script>
+  <script defer src="./scripts/reactions.js"></script>
+  <script defer src="./scripts/study.js"></script>
 </head>
 <body>
   <header class="topbar">
@@ -42,10 +45,23 @@
       </button>
       <div class="top-actions">
         <button type="button" class="icon-btn" id="refreshBtn" data-action="refresh" data-icon="refresh" aria-label="تحديث المواد" title="تحديث المواد"></button>
+        <button type="button" class="icon-btn" id="applauseBtn" data-action="applause" aria-label="صوت التصفيق" hidden></button>
         <button type="button" class="icon-btn" id="themeBtn" data-action="theme" aria-label="تبديل المظهر"></button>
       </div>
     </div>
     <div id="topProgress" hidden><div></div></div>
+    <aside id="reaction" aria-label="تشجيع" hidden>
+      <div id="mascot" aria-hidden="true"></div>
+      <div class="speech">
+        <div class="speech-title">
+          <strong>الأميرة فاطمة</strong>
+          <span id="verdict"></span>
+        </div>
+        <p id="praise"></p>
+      </div>
+      <button type="button" aria-label="إغلاق التشجيع" data-action="dismiss" data-icon="close"></button>
+    </aside>
+    <div id="spokenPraise" role="status" class="visually-hidden" aria-atomic="true"></div>
   </header>
   <main id="app" class="container" tabindex="-1">
     <div class="state"><span class="spinner"></span>جارٍ تحميل المواد…</div>
@@ -60,6 +76,10 @@
     </div>
     <div class="drawer-body">
       <button class="home-link" data-action="home"><span data-icon="home"></span>الصفحة الرئيسية</button>
+      <button type="button" class="sound-setting" data-action="applause" aria-label="صوت التصفيق">
+        <span class="sound-symbol"></span>صوت التصفيق
+        <span class="sound-state"></span><span class="switch" aria-hidden="true"></span>
+      </button>
       <h2>المواد الدراسية</h2>
       <nav id="drawerMenu" aria-label="المواد والمحاضرات"></nav>
     </div>

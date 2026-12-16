@@ -187,10 +187,11 @@ function fetchQuiz(entry) {
 async function checkShell() {
   if (!('serviceWorker' in navigator)) return false;
   const sw = navigator.serviceWorker;
-  const registration = await sw.register('./sw.js', { updateViaCache:'none' })
+  const workerUrl = new URL('./sw.js?v=4', document.baseURI).href;
+  const registration = await sw.register(workerUrl, { updateViaCache:'none' })
     .catch(() => sw.getRegistration());
   const worker = registration?.installing || registration?.waiting || registration?.active;
-  if (!worker) return false;
+  if (worker?.scriptURL !== workerUrl) return false;
   return new Promise(resolve => {
     const channel = new MessageChannel();
     const timer = setTimeout(() => finish(false), 45000);
@@ -269,10 +270,12 @@ async function prepareOffline() {
 
 function setPage(view, id, markup) {
   observer?.disconnect();
+  reactions.dismiss();
   currentView = view;
   currentSubId = id;
   document.body.dataset.view = view;
   $('#refreshBtn').hidden = view !== 'home';
+  $('#applauseBtn').hidden = view !== 'exam';
   $('#topProgress').hidden = view !== 'exam';
   app.innerHTML = markup;
   app.focus({ preventScroll: true });
@@ -292,6 +295,7 @@ function renderDrawer() {
     </details>`).join('');
 }
 function openMenu() {
+  reactions.dismiss();
   renderDrawer();
   drawer.showModal();
   $('#menuBtn').setAttribute('aria-expanded', 'true');
@@ -577,6 +581,7 @@ function questionCard(q) {
 // Keep the first paint small, even for the 446-question combined exam.
 function showQuestions() {
   observer?.disconnect();
+  reactions.dismiss();
   const { questions, filter, answers } = exam;
   for (const button of document.querySelectorAll('.filter-row button')) {
     button.setAttribute('aria-pressed', button.dataset.filter === filter);
@@ -613,7 +618,6 @@ function answer(button) {
   if (chosen === q.correctIndex) exam.correct++;
   if (exam.filter === 'unanswered') {
     card.remove();
-    toast(chosen === q.correctIndex ? 'إجابة صحيحة' : 'الإجابة الصحيحة (' + letters[q.correctIndex] + ')');
     if (!$('.questions-grid').childElementCount) {
       drawBatch();
       $('#empty').hidden = exam.answers.size < exam.questions.length;
@@ -624,6 +628,7 @@ function answer(button) {
     if (byKeyboard) $('#q' + id).closest('article').querySelector('.explain-box').focus({ preventScroll:true });
   }
   updateScore();
+  reactions.show(chosen === q.correctIndex, letters[q.correctIndex]);
 }
 
 
@@ -682,6 +687,8 @@ document.addEventListener('click', event => {
     case 'home': drawer.close(); navigateHome(); break;
     case 'back': cancelLoad(); history.back(); break;
     case 'refresh': syncCatalog(true); break;
+    case 'applause': reactions.toggle(); break;
+    case 'dismiss': reactions.dismiss(); break;
     case 'theme':
       theme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light');
       save(THEME_KEY, document.documentElement.dataset.theme);
@@ -701,6 +708,7 @@ document.addEventListener('click', event => {
     case 'lecture': openExam(button,id,Number(button.dataset.index)); break;
     case 'combined': openExam(button,id); break;
     case 'shuffle':
+      reactions.dismiss();
       if (exam.answers.size) confirmReset.showModal();
       else { startExam(); toast('تم خلط الأسئلة والخيارات'); }
       break;
@@ -718,6 +726,7 @@ document.addEventListener('click', event => {
 });
 
 for (const el of document.querySelectorAll('[data-icon]')) el.innerHTML = icon(el.dataset.icon);
+reactions.init();
 theme(document.documentElement.dataset.theme);
 const saved = cached(CATALOG_KEY);
 if (saved?.subjects?.length && saved.subjects.every(s => Array.isArray(s.files))) {

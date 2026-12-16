@@ -1,0 +1,105 @@
+/* Correct-answer applause can be muted before or during a quiz. */
+#applauseBtn[aria-pressed=true] { color:var(--accent); background:var(--soft); border-color:transparent; }
+#applauseBtn[aria-pressed=false] { color:var(--muted); }
+.sound-setting {
+  display:flex; align-items:center; gap:10px; width:100%; min-height:54px; padding:8px 13px;
+  margin-top:14px; background:var(--inset); border-radius:15px; color:var(--ink);
+  font-size:14px; font-weight:650;
+}
+.sound-symbol { color:var(--accent); }
+.sound-state { font-size:12px; font-weight:500; color:var(--muted); margin-inline-start:auto; }
+.switch {
+  background:var(--hint); border-radius:16px; width:41px; height:24px;
+  padding:3px; direction:ltr; flex:none; transition:background .2s;
+}
+.switch::after {
+  content:""; width:18px; height:18px; display:block; border-radius:50%; background:#fff;
+  box-shadow:0 1px 4px #34182840; transition:transform .2s;
+}
+[aria-pressed=true] .switch { background:var(--active); }
+[aria-pressed=true] .switch::after { transform:translateX(17px); }
+.visually-hidden {
+  position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;
+}
+
+/* One speech bubble sits below the toolbar, outside the scrolling question cards. */
+#reaction {
+  --sticker:116px;
+  position:absolute; z-index:1; inset:calc(100% + 10px) 0 auto; margin-inline:auto;
+  width:min(430px,calc(100% - 22px)); min-height:var(--sticker);
+  display:flex; align-items:center; pointer-events:none;
+}
+#mascot {
+  width:var(--sticker); flex:none; position:relative; z-index:1;
+  filter:drop-shadow(0 2px 0 #ffffff) drop-shadow(0 5px 6px #531b491f);
+}
+#mascot svg { width:100%; overflow:visible; }
+.speech {
+  display:grid; gap:6px; flex:1; background:var(--surface);
+  border:1px solid var(--line); border-radius:23px; position:relative;
+  box-shadow:0 10px 36px #41204422,0 2px 6px #2c164111;
+  padding:16px 21px 16px 40px; margin-inline-start:5px;
+}
+.speech::before {
+  content:""; position:absolute; width:15px; height:15px; right:-8px; top:calc(50% - 8px);
+  background:var(--surface); border-radius:4px;
+  border-top:1px solid var(--line); border-right:1px solid var(--line); transform:rotate(45deg);
+}
+.speech-title,#verdict { display:flex; align-items:center; gap:9px; }
+.speech-title { flex-wrap:wrap; row-gap:3px; }
+.speech-title strong { color:var(--accent); font-weight:750; font-size:16px; }
+#verdict {
+  gap:4px; border-radius:10px; font-size:11px; font-weight:650;
+  padding:3px 9px; color:var(--ok); background:var(--yes);
+}
+[data-result=retry] #verdict { background:var(--bad); color:var(--no); }
+#praise { color:var(--ink); line-height:1.8; font-weight:550; font-size:14px; }
+#reaction button {
+  display:grid; place-items:center; position:absolute; left:3px; min-width:36px; height:42px;
+  pointer-events:auto; color:var(--muted); border-radius:40%;
+}
+#reaction button svg { width:17px; }
+#reaction button:hover { color:var(--accent); }
+@media (max-width:460px) {
+  #reaction { --sticker:clamp(80px,25vw,104px); }
+  .speech { border-radius:18px; padding:12px 14px 12px 33px; gap:4px; }
+  .speech-title { column-gap:6px; }
+  .speech-title strong { font-size:14px; }
+  #verdict { font-size:10px; padding:2px 6px; }
+  #praise { font-size:12.5px; }
+  #reaction button { left:0; }
+}
+@media (max-width:355px) {
+  #reaction { --sticker:74px; width:calc(100% - 12px); }
+  .speech-title strong,.sound-setting { font-size:12px; }
+  .speech { padding-inline:11px 30px; }
+  .sound-setting { gap:6px; }
+}
+@media (max-height:480px) {
+  #reaction { --sticker:68px; top:calc(100% + 4px); }
+  .speech { padding-block:8px; gap:0; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  #reaction { animation:enter-cheer .26s cubic-bezier(.2,.74,.38,1.22) both; }
+  #mascot { animation:meet .42s cubic-bezier(.2,.82,.3,1.28) both; }
+  .buddy-head { transform-origin:72px 99px; }
+  .blink,.paw,.love,.twinkle { transform-origin:center; transform-box:fill-box; }
+  .blink { animation:blink .18s 1.4s; }
+  .twinkle { animation:shine .74s ease-in-out 4; }
+  .twinkle:nth-child(2) { animation-delay:.3s; }
+  .twinkle:nth-child(3) { animation-delay:.47s; }
+  [data-result=correct] .buddy { animation:hop .52s .24s 3; }
+  [data-result=correct] .left-paw { animation:clap-left .29s .13s 5; }
+  [data-result=correct] .right-paw { animation:clap-right .29s .13s 5; }
+  [data-result=retry] .buddy-head { animation:nod 1.6s .3s 2; }
+  .love { animation:pulse-heart 1.14s .28s 3; }
+}
+@keyframes enter-cheer { from { opacity:0; transform:translateY(-14px) scale(.94); } }
+@keyframes meet { from { opacity:.35; transform:translateX(12px) rotate(12deg) scale(.7); } }
+@keyframes blink { 50% { transform:scaleY(.08); } }
+@keyframes shine { 50% { opacity:.36; scale:.56; rotate:20deg; } }
+@keyframes hop { 45% { transform:translateY(-7px); } }
+@keyframes clap-left { 48%,56% { transform:translate(18px,2px) rotate(17deg); } }
+@keyframes clap-right { 48%,56% { transform:translate(-18px,2px) rotate(-17deg); } }
+@keyframes nod { 36%,55% { transform:rotate(-8deg) translateY(2px); } }
+@keyframes pulse-heart { 24%,48% { transform:scale(1.12); } 36% { transform:scale(1); } }

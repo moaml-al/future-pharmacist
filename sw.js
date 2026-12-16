@@ -1,9 +1,10 @@
-// App shell only. scripts/app.js saves the catalog and all quizzes in device storage.
+// App shell only. scripts/study.js saves the catalog and all quizzes in device storage.
 const scope = self.registration.scope;
 const prefix = 'future-pharmacist:' + scope;
-const cacheName = prefix + 'ui-3';
+const cacheName = prefix + 'ui-4';
 const shell = [
-  'index.html', 'style.css', 'scripts/app.js', 'manifest.json', 'icon.jpg', 'icon.png', 'icon1.png',
+  'index.html', 'style.css', 'scripts/study.js', 'manifest.json', 'icon.jpg', 'icon.png', 'icon1.png',
+  'assets/reactions.css', 'scripts/mascots.js', 'scripts/reactions.js', 'assets/applause.mp3',
   'assets/alexandria.woff2', 'assets/jakarta.woff2', 'assets/bow.svg', 'assets/study.svg',
   'assets/physiology.svg', 'assets/physical_pharmacy.svg', 'assets/organic_chemistry.svg', 'assets/microbiology.svg'
 ].map(path => new URL(path,scope).href);
@@ -41,7 +42,7 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || !request.url.startsWith(scope)) return;
   const url = new URL(request.url);
-  url.search = '';
+  if (request.mode === 'navigate') url.search = '';
   url.hash = '';
   const key = url.href === scope ? shell[0] : url.href;
   if (!shell.includes(key)) return;
