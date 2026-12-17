@@ -45,6 +45,11 @@ function questionIllustration(question) {
     description = 'Chemical structure';
   } else if (ids.length !== 1) {
     return '';
+  } else if (/^b-[a-z]+$/.test(ids[0])) {
+    atlas = 'microbiology-questions';
+    description = ids[0] === 'b-position'
+      ? 'Rod I has an inclusion halfway along its length, II just short of the tip and III at the tip.'
+      : 'Medical microbiology diagram';
   } else if (/^p-[a-z]+$/.test(ids[0])) {
     atlas = 'physical';
     description = 'Physical pharmacy diagram';
@@ -59,7 +64,7 @@ function questionIllustration(question) {
   }
   const diagrams = ids.map((id,i) => `
     <span class="diagram">
-      <svg role="img" aria-label="${description} ${i+1}" stroke-linecap="round" stroke-linejoin="round">
+      <svg role="img" aria-label="${description}${ids.length > 1 ? ' ' + (i+1) : ''}" stroke-linecap="round" stroke-linejoin="round">
         <use href="./assets/${atlas}.svg#${id}" width="100%" height="100%"></use>
       </svg>
       ${ids.length > 1 ? '<b>' + ['I','II','III'][i] + '</b>' : ''}

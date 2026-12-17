@@ -1,0 +1,1013 @@
+{
+  "title": "Lec 8: Staphylococci & Streptococci",
+  "questions": [
+    {
+      "q": "Which arrangement favors staphylococci over streptococci on a schematic of Gram-positive cocci?",
+      "options": [
+        "Long unbranched chains",
+        "Irregular grape-like clusters",
+        "Parallel rods in palisades",
+        "Single curved rods"
+      ],
+      "answer": 1,
+      "explanation": "تكون العنقوديات غالباً تجمعات غير منتظمة تشبه العنب بخلاف السلاسل المميزة للعقديات. (المحاضرة 8، الشريحة 3)",
+      "figure": "b-cocci"
+    },
+    {
+      "q": "Which pattern fits streptococci in the classification diagram?",
+      "options": [
+        "Catalase negative, often in chains or pairs",
+        "Spore-forming rods",
+        "Catalase positive, often clustered",
+        "Acid-fast branching rods"
+      ],
+      "answer": 0,
+      "explanation": "العقديات مكورات إيجابية الغرام وسالبة الكاتالاز وتظهر عادة أزواجاً أو سلاسل. (المحاضرة 8، الشريحة 3)",
+      "figure": "b-cocci"
+    },
+    {
+      "q": "A patient has both tissue invasion and a systemic response. Why is a single local lesion an incomplete description?",
+      "options": [
+        "A staphylococcal illness may involve several clinical mechanisms",
+        "All systemic illness is due to endocarditis",
+        "All skin carriage is invasive disease",
+        "Toxin effects require a visible abscess"
+      ],
+      "answer": 0,
+      "explanation": "يمكن أن يجتمع أثر موضعي مع غزو أو تأثيرات جهازية، فتحتاج الصورة السريرية إلى تقييم أوسع. (المحاضرة 8، الشريحة 4)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which two features are shared by typical staphylococci and streptococci?",
+      "options": [
+        "Spore formation and catalase production",
+        "Acid-fast walls and budding",
+        "Gram-positive cocci without endospores",
+        "Rod shape and motility"
+      ],
+      "answer": 2,
+      "explanation": "يشترك الجنسان في الشكل الكروي وصبغة غرام الإيجابية وعدم تكوين الأبواغ. (المحاضرة 8، الشريحة 5)",
+      "figure": "b-cocci"
+    },
+    {
+      "q": "Why does recovering a staphylococcus from normal skin not by itself establish infection?",
+      "options": [
+        "Only viruses colonize the skin",
+        "Staphylococci are never pathogens",
+        "Staphylococci can be commensals",
+        "Skin is normally sterile"
+      ],
+      "answer": 2,
+      "explanation": "قد تكون العنقوديات من النبيت الطبيعي ويحتاج إثبات المرض إلى قرائن سريرية. (المحاضرة 8، الشريحة 5)",
+      "figure": "b-hand"
+    },
+    {
+      "q": "Why should occasional pairs of cocci not be used alone to exclude staphylococci?",
+      "options": [
+        "Pairs prove endospore formation",
+        "All staphylococci are rods",
+        "Streptococci form only clusters",
+        "Staphylococci can also appear singly or in pairs"
+      ],
+      "answer": 3,
+      "explanation": "التجمع العنقودي شائع لكنه ليس الشكل الوحيد لترتيب هذه المكورات. (المحاضرة 8، الشريحة 5)",
+      "figure": "b-cocci"
+    },
+    {
+      "q": "Which species is the principal coagulase-negative staphylococcus emphasized in prosthetic-device infections?",
+      "options": [
+        "Staphylococcus saprophyticus",
+        "Staphylococcus aureus",
+        "Staphylococcus haemolyticus",
+        "Staphylococcus epidermidis"
+      ],
+      "answer": 3,
+      "explanation": "تتكرر العنقودية البشروية في عدوى الأجهزة المزروعة بسبب ارتباطها بالأسطح وتكوينها غشاءً حيوياً. (المحاضرة 8، الشريحة 6)",
+      "figure": "b-device"
+    },
+    {
+      "q": "Which less common staphylococcus is described as having a disease pattern similar to S. epidermidis and a name referring to hemolysis?",
+      "options": [
+        "Staphylococcus haemolyticus",
+        "Staphylococcus aureus",
+        "Staphylococcus saprophyticus",
+        "Staphylococcus epidermidis"
+      ],
+      "answer": 0,
+      "explanation": "تذكر المحاضرة العنقودية الحالّة للدم ضمن الأنواع الأقل شيوعاً ذات النمط المرضي المشابه للبشروية. (المحاضرة 8، الشريحة 6)",
+      "figure": "b-device"
+    },
+    {
+      "q": "Which member of the four medically important staphylococci is classically coagulase positive?",
+      "options": [
+        "Staphylococcus epidermidis",
+        "Staphylococcus saprophyticus",
+        "Staphylococcus haemolyticus",
+        "Staphylococcus aureus"
+      ],
+      "answer": 3,
+      "explanation": "العنقودية الذهبية هي المثال الإيجابي للتخثر ضمن المجموعة المعروضة. (المحاضرة 8، الشريحة 7)",
+      "figure": "b-cocci"
+    },
+    {
+      "q": "Which pigment family explains the epithet aureus?",
+      "options": [
+        "Carotenoids",
+        "Melanins",
+        "Bile pigments",
+        "Porphyrins"
+      ],
+      "answer": 0,
+      "explanation": "تمنح الصبغات الكاروتينية العنقودية الذهبية اللون الذي اشتُق منه اسمها. (المحاضرة 8، الشريحة 7)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "Which enzyme specifically explains hydrolysis of susceptible penicillins in the historical account?",
+      "options": [
+        "Penicillinase",
+        "Catalase",
+        "Coagulase",
+        "Hyaluronidase"
+      ],
+      "answer": 0,
+      "explanation": "يفكك البنسليناز حلقة بيتا لاكتام في البنسلينات الحساسة له، ويختلف ذلك عن تغير هدف الدواء. (المحاضرة 8، الشريحة 7)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Which enzyme is associated with conversion of fibrinogen into fibrin in the staphylococcal summary?",
+      "options": [
+        "Coagulase",
+        "Penicillinase",
+        "Catalase",
+        "Hyaluronidase"
+      ],
+      "answer": 0,
+      "explanation": "يرتبط الكواغولاز بتشكل الفيبرين من الفيبرينوجين، وهي وظيفة تختلف عن تفكيك البيروكسيد. (المحاضرة 8، الشريحة 8)",
+      "figure": "b-clot"
+    },
+    {
+      "q": "What best describes a biofilm on an implanted device?",
+      "options": [
+        "A single host antibody coating the device",
+        "A bacterial endospore coat",
+        "A surface-associated microbial community embedded in a matrix",
+        "A layer of red cells without microorganisms"
+      ],
+      "answer": 2,
+      "explanation": "الغشاء الحيوي تجمع ميكروبي مرتبط بسطح ضمن مادة تحيط بالخلايا، وهو مهم في عدوى الأجهزة. (المحاضرة 8، الشريحة 8)",
+      "figure": "b-device"
+    },
+    {
+      "q": "Abrupt nausea and vomiting affect several diners after a shared meal. Which staphylococcal product best fits this syndrome?",
+      "options": [
+        "Enterotoxin",
+        "Streptococcal pyrogenic exotoxin",
+        "Exfoliative toxin",
+        "Toxic shock syndrome toxin 1"
+      ],
+      "answer": 0,
+      "explanation": "يرتبط التسمم الغذائي العنقودي بالذيفان المعوي الذي يفسر البدء السريع للأعراض الهضمية. (المحاضرة 8، الشريحة 8)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Which product best fits a staphylococcal syndrome of fever, hypotension, diffuse rash and multiorgan dysfunction?",
+      "options": [
+        "Exfoliative toxin",
+        "Enterotoxin",
+        "Toxic shock syndrome toxin 1",
+        "Streptococcal pyrogenic exotoxin"
+      ],
+      "answer": 2,
+      "explanation": "هذه صورة متلازمة الصدمة السمية المرتبطة بذيفان الصدمة السمية الأول. (المحاضرة 8، الشريحة 8)",
+      "figure": "b-fever"
+    },
+    {
+      "q": "A child has superficial blisters that rupture and leave honey-colored crusts near the nose. Which diagnosis is most likely?",
+      "options": [
+        "Scarlet fever",
+        "Impetigo",
+        "Staphylococcal scalded skin syndrome",
+        "Erysipelas"
+      ],
+      "answer": 1,
+      "explanation": "القوباء إصابة سطحية تترك قشوراً عسلية بعد تمزق الحويصلات وقد تسببها العنقوديات أو العقديات. (المحاضرة 8، الشريحة 9)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "Which is the clearest example of a secondary staphylococcal skin infection?",
+      "options": [
+        "A sterile allergic rash",
+        "Purulence developing in an existing eczema lesion",
+        "Uncomplicated nasal carriage",
+        "A primary episode of impetigo on intact skin"
+      ],
+      "answer": 1,
+      "explanation": "تسبق الإصابة الثانوية أذية أو حالة جلدية مثل الأكزيما التي تضعف الحاجز الجلدي. (المحاضرة 8، الشريحة 9)",
+      "figure": "b-wound"
+    },
+    {
+      "q": "Rapidly progressive cavitating pneumonia follows influenza. Which staphylococcal species is most characteristic?",
+      "options": [
+        "Staphylococcus epidermidis",
+        "Staphylococcus aureus",
+        "Staphylococcus haemolyticus",
+        "Staphylococcus saprophyticus"
+      ],
+      "answer": 1,
+      "explanation": "التهاب الرئة التخريبي التالي للإنفلونزا من الصور المعروفة لعدوى العنقودية الذهبية. (المحاضرة 8، الشريحة 9)",
+      "figure": "b-lung"
+    },
+    {
+      "q": "A patient develops a rapidly destructive valve infection during S. aureus bacteremia. Which diagnosis fits the tempo?",
+      "options": [
+        "Subacute infective endocarditis",
+        "Acute bacterial endocarditis",
+        "Acute rheumatic fever",
+        "Poststreptococcal glomerulonephritis"
+      ],
+      "answer": 1,
+      "explanation": "يرجح التخرب الصمامي السريع مع تجرثم الدم التهاب الشغاف الجرثومي الحاد. (المحاضرة 8، الشريحة 9)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "A child has fever and focal infection centered in the metaphysis of a long bone. Which complication is this?",
+      "options": [
+        "Septic arthritis",
+        "Endocarditis",
+        "Osteomyelitis",
+        "Cellulitis"
+      ],
+      "answer": 2,
+      "explanation": "إصابة العظم ونقيه تسمى التهاب العظم والنقي، أما التهاب المفصل الإنتاني فيتركز داخل المفصل. (المحاضرة 8، الشريحة 9)",
+      "figure": "b-bone"
+    },
+    {
+      "q": "Which site primarily distinguishes septic arthritis from osteomyelitis?",
+      "options": [
+        "Bone marrow",
+        "Cardiac valve",
+        "Subcutaneous fat",
+        "Synovial joint space"
+      ],
+      "answer": 3,
+      "explanation": "يتركز التهاب المفصل الإنتاني في الحيز المفصلي ويختلف تشريحياً عن إصابة العظم. (المحاضرة 8، الشريحة 9)",
+      "figure": "b-bone"
+    },
+    {
+      "q": "Which surface protein is classically associated with S. aureus rather than group A streptococci?",
+      "options": [
+        "Hyaluronic acid capsule",
+        "Protein A",
+        "Teichoic acid",
+        "M protein"
+      ],
+      "answer": 1,
+      "explanation": "البروتين A من مكونات سطح العنقودية الذهبية، بينما يرتبط البروتين M بالعقديات المقيحة. (المحاضرة 8، الشريحة 10)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which pair consists of structural components rather than secreted enzymes?",
+      "options": [
+        "Coagulase and lipase",
+        "Peptidoglycan and teichoic acid",
+        "Catalase and nuclease",
+        "Fibrinolysin and penicillinase"
+      ],
+      "answer": 1,
+      "explanation": "يدخل الببتيدوغليكان وحمض التيكويك في بنية الجدار، أما الأزواج الأخرى فتضم إنزيمات. (المحاضرة 8، الشريحة 10)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "Widespread superficial blistering and peeling in a child with a staphylococcal illness point to which toxin class?",
+      "options": [
+        "Enterotoxin",
+        "Toxic shock syndrome toxin 1",
+        "Exfoliative toxin",
+        "Streptococcal pyrogenic exotoxin"
+      ],
+      "answer": 2,
+      "explanation": "تؤدي الذيفانات التقشرية إلى فقدان التماسك السطحي للبشرة فتظهر الفقاعات والتقشر. (المحاضرة 8، الشريحة 10)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "Which enzyme is associated with decomposition of hydrogen peroxide, in contrast to the enzyme linked to fibrin formation?",
+      "options": [
+        "Hyaluronidase",
+        "Catalase",
+        "Penicillinase",
+        "Coagulase"
+      ],
+      "answer": 1,
+      "explanation": "الكاتالاز يحلل بيروكسيد الهيدروجين، أما تكوين الفيبرين فيرتبط بالكواغولاز. (المحاضرة 8، الشريحة 10)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "What is the key distinction between beta-lactamase-mediated penicillin resistance and classical MRSA resistance?",
+      "options": [
+        "Both involve inhibition of viral replication",
+        "Drug activation versus increased ribosome binding",
+        "Both depend solely on capsule thickness",
+        "Drug hydrolysis versus reduced binding to an altered target"
+      ],
+      "answer": 3,
+      "explanation": "الأول يعطل الدواء إنزيمياً بينما يرتبط النمط التقليدي لمقاومة الميثيسيلين بانخفاض ألفة هدف الارتباط. (المحاضرة 8، الشريحة 11)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "What does the R in MRSA signify clinically?",
+      "options": [
+        "Resistance to every available antibiotic",
+        "Recurrent infection only",
+        "Renal elimination",
+        "Resistance to methicillin and related agents"
+      ],
+      "answer": 3,
+      "explanation": "يشير الاختصار إلى مقاومة الميثيسيلين، ولا يعني انعدام جميع الخيارات العلاجية. (المحاضرة 8، الشريحة 11)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Why might molecular typing be requested in a cluster of hospital infections?",
+      "options": [
+        "To assess whether cases might be epidemiologically related",
+        "To establish the drug’s therapeutic index",
+        "To distinguish joint from bone pain",
+        "To measure the patient’s blood pressure"
+      ],
+      "answer": 0,
+      "explanation": "تساعد مقارنة الأنماط الجزيئية على تقييم الترابط المحتمل بين الحالات مع بقية المعطيات الوبائية. (المحاضرة 8، الشريحة 11)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "In a patient with a prosthetic valve, why should repeated concordant reports of S. epidermidis not be dismissed automatically?",
+      "options": [
+        "The organism is never a skin commensal",
+        "The species produces endospores on valves",
+        "Every single positive result proves endocarditis",
+        "It can be a true pathogen on implanted material"
+      ],
+      "answer": 3,
+      "explanation": "وجود جسم مزروع مع أدلة متكررة متوافقة يزيد احتمال العدوى الحقيقية رغم شيوع الجرثومة على الجلد. (المحاضرة 8، الشريحة 12)",
+      "figure": "b-device"
+    },
+    {
+      "q": "Which finding best explains recurrent prosthetic-joint infection despite transient improvement?",
+      "options": [
+        "Adherent bacteria are cleared as easily as circulating cells",
+        "An adherent biofilm can persist on the foreign surface",
+        "Only soluble toxins can cause joint symptoms",
+        "A short-lived improvement proves clearance from the implant"
+      ],
+      "answer": 1,
+      "explanation": "قد يستمر الغشاء الحيوي على سطح الزرعة رغم تحسن مؤقت، لذلك تؤخذ حالة الجهاز بالحسبان. (المحاضرة 8، الشريحة 12)",
+      "figure": "b-device"
+    },
+    {
+      "q": "Which coagulase-negative staphylococcus is strongly associated with community-acquired cystitis in young women?",
+      "options": [
+        "Staphylococcus aureus",
+        "Staphylococcus saprophyticus",
+        "Staphylococcus haemolyticus",
+        "Staphylococcus epidermidis"
+      ],
+      "answer": 1,
+      "explanation": "العنقودية الرمية سبب معروف لالتهاب المثانة المكتسب من المجتمع لدى الشابات. (المحاضرة 8، الشريحة 13)",
+      "figure": "b-urine"
+    },
+    {
+      "q": "Which organism remains more common than S. saprophyticus in uncomplicated urinary infections in the population discussed?",
+      "options": [
+        "Staphylococcus haemolyticus",
+        "Streptococcus salivarius",
+        "Streptococcus mutans",
+        "Escherichia coli"
+      ],
+      "answer": 3,
+      "explanation": "تأتي الإشريكية القولونية في المقدمة في هذه الفئة، مع أهمية العنقودية الرمية كسبب آخر. (المحاضرة 8، الشريحة 13)",
+      "figure": "b-urine"
+    },
+    {
+      "q": "Which pair shares a negative coagulase classification but has contrasting typical clinical settings?",
+      "options": [
+        "S. aureus and S. haemolyticus",
+        "S. aureus and S. saprophyticus",
+        "S. epidermidis and S. saprophyticus",
+        "S. aureus and S. epidermidis"
+      ],
+      "answer": 2,
+      "explanation": "البشروية والرمية سالبتا التخثر، وتبرز الأولى في عدوى الأجهزة والثانية في عدوى البول المجتمعية. (المحاضرة 8، الشريحة 14)",
+      "figure": "b-cocci"
+    },
+    {
+      "q": "In the comparison table, which drug is associated with the characteristic resistance of S. saprophyticus relative to S. epidermidis?",
+      "options": [
+        "Vancomycin",
+        "Doxycycline",
+        "Novobiocin",
+        "Gentamicin"
+      ],
+      "answer": 2,
+      "explanation": "يذكر الجدول مقاومة العنقودية الرمية للنوفوبيوسين كصفة تفريقية تعليمية وليست توصية بالعلاج. (المحاضرة 8، الشريحة 14)",
+      "figure": "b-urine"
+    },
+    {
+      "q": "Which term denotes partial erythrocyte breakdown often associated with a greenish change?",
+      "options": [
+        "Gamma hemolysis",
+        "Beta hemolysis",
+        "Alpha hemolysis",
+        "Lancefield grouping"
+      ],
+      "answer": 2,
+      "explanation": "يصف تحلل ألفا تغيراً جزئياً في الكريات الحمراء وقد يترافق بلون مخضر. (المحاضرة 8، الشريحة 15)",
+      "figure": "b-hem"
+    },
+    {
+      "q": "Which term denotes complete red-cell lysis rather than a partial color change?",
+      "options": [
+        "Lancefield grouping",
+        "Beta hemolysis",
+        "Gamma hemolysis",
+        "Alpha hemolysis"
+      ],
+      "answer": 1,
+      "explanation": "يمثل بيتا تحللاً كاملاً للكريات الحمراء بخلاف التحلل الجزئي من نوع ألفا. (المحاضرة 8، الشريحة 15)",
+      "figure": "b-hem"
+    },
+    {
+      "q": "Which designation is used when no red-cell hemolysis is evident?",
+      "options": [
+        "Lancefield grouping",
+        "Gamma hemolysis",
+        "Alpha hemolysis",
+        "Beta hemolysis"
+      ],
+      "answer": 1,
+      "explanation": "غاما اصطلاح لغياب التحلل الظاهر وليس نوعاً ثالثاً من التخريب الفعلي. (المحاضرة 8، الشريحة 15)",
+      "figure": "b-hem"
+    },
+    {
+      "q": "Which pair is classically beta-hemolytic despite belonging to different Lancefield groups?",
+      "options": [
+        "Enterococcus and S. pneumoniae",
+        "S. mutans and S. salivarius",
+        "S. pyogenes and S. agalactiae",
+        "S. pneumoniae and viridans streptococci"
+      ],
+      "answer": 2,
+      "explanation": "ترتبط العقدية المقيحة بالمجموعة A والقاطعة للدر بالمجموعة B وقد تشتركان بالتحلل الكامل. (المحاضرة 8، الشريحة 15)",
+      "figure": "b-hem"
+    },
+    {
+      "q": "What forms the basis of classic Lancefield grouping?",
+      "options": [
+        "Group-specific cell wall carbohydrate antigens",
+        "Arrangement of cocci under the microscope",
+        "Degree of red-cell lysis alone",
+        "Capsule thickness alone"
+      ],
+      "answer": 0,
+      "explanation": "يعتمد التقسيم المصلي للانسفيلد على مستضدات سكرية نوعية في جدار الخلية. (المحاضرة 8، الشريحة 16)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which Lancefield group corresponds to S. pyogenes?",
+      "options": [
+        "Group D",
+        "Group A",
+        "Group C",
+        "Group B"
+      ],
+      "answer": 1,
+      "explanation": "تعد العقدية المقيحة المثال الرئيسي للعقديات من المجموعة A. (المحاضرة 8، الشريحة 16)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which Lancefield group includes S. agalactiae, an important neonatal pathogen?",
+      "options": [
+        "Group B",
+        "Group D",
+        "Group C",
+        "Group A"
+      ],
+      "answer": 0,
+      "explanation": "تنتمي العقدية القاطعة للدر إلى المجموعة B ولها أهمية خاصة في عدوى حديثي الولادة. (المحاضرة 8، الشريحة 16)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which historical Lancefield group includes enterococci?",
+      "options": [
+        "Group D",
+        "Group A",
+        "Group B",
+        "Group C"
+      ],
+      "answer": 0,
+      "explanation": "ارتبطت المكورات المعوية تاريخياً بمستضد المجموعة D وهي اليوم جنس مستقل. (المحاضرة 8، الشريحة 16)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Why can two beta-hemolytic streptococci have different Lancefield letters?",
+      "options": [
+        "All beta-hemolytic organisms are group A",
+        "A letter specifies the chain length",
+        "Beta hemolysis identifies group B by definition",
+        "Hemolysis and carbohydrate antigens measure different properties"
+      ],
+      "answer": 3,
+      "explanation": "يصف التحلل أثر الجرثومة على الكريات، بينما يعكس الحرف طبيعة المستضد السكري. (المحاضرة 8، الشريحة 16)",
+      "figure": "b-hem"
+    },
+    {
+      "q": "Which polymer forms the capsule described for group A streptococci?",
+      "options": [
+        "Teichoic acid",
+        "Hyaluronic acid",
+        "Chitin",
+        "Cellulose"
+      ],
+      "answer": 1,
+      "explanation": "تتكون محفظة العقدية المقيحة من حمض الهيالورونيك وتختلف عن مكونات الجدار تحتها. (المحاضرة 8، الشريحة 17)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which property is consistent with S. pyogenes in the overview?",
+      "options": [
+        "Motile acid-fast bacilli",
+        "Motile spore-forming rods",
+        "Nonmotile, non-spore-forming cocci",
+        "Budding yeast cells"
+      ],
+      "answer": 2,
+      "explanation": "هي مكورات لا تتحرك ولا تشكل أبواغاً داخلية، وغالباً تنتظم في سلاسل. (المحاضرة 8، الشريحة 17)",
+      "figure": "b-cocci"
+    },
+    {
+      "q": "A healthy child carries group A streptococci (GAS) in the throat without symptoms. What does this illustrate?",
+      "options": [
+        "Every carrier has acute tonsillitis",
+        "Colonization requires bloodstream invasion",
+        "Colonization can occur without clinical illness",
+        "Carriage proves rheumatic fever"
+      ],
+      "answer": 2,
+      "explanation": "قد يحمل الشخص العقدية المقيحة في البلعوم دون أعراض، لذلك تُفسَّر النتيجة ضمن السياق السريري. (المحاضرة 8، الشريحة 18)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "Which pair consists entirely of nonsuppurative sequelae of GAS infection?",
+      "options": [
+        "Endometritis and septicemia",
+        "Rheumatic fever and acute glomerulonephritis",
+        "Impetigo and erysipelas",
+        "Tonsillitis and cellulitis"
+      ],
+      "answer": 1,
+      "explanation": "الحمى الروماتيزمية والتهاب الكبيبات من العواقب المناعية اللاحقة بخلاف العدوى الموضعية أو الغازية. (المحاضرة 8، الشريحة 18)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which streptococcal surface protein is central to type-specific antibody responses after GAS infection?",
+      "options": [
+        "Teichoic acid",
+        "Hyaluronic acid capsule",
+        "Protein A",
+        "M protein"
+      ],
+      "answer": 3,
+      "explanation": "ترتبط المناعة النوعية للعقديات المقيحة بالبروتين M وتختلف باختلاف نمطه المستضدي. (المحاضرة 8، الشريحة 19)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "Which product is linked to the characteristic rash of scarlet fever?",
+      "options": [
+        "Exfoliative toxin",
+        "Toxic shock syndrome toxin 1",
+        "Enterotoxin",
+        "Streptococcal pyrogenic exotoxin"
+      ],
+      "answer": 3,
+      "explanation": "يرتبط الطفح في الحمى القرمزية بالذيفان العقدي المولد للحمى المعروف أيضاً بالمحمر للجلد. (المحاضرة 8، الشريحة 19)",
+      "figure": "b-fever"
+    },
+    {
+      "q": "What does a raised ASO titer measure directly?",
+      "options": [
+        "Antibodies to streptolysin O",
+        "Free M protein in urine",
+        "Concentration of live streptococci",
+        "Antibodies to protein A"
+      ],
+      "answer": 0,
+      "explanation": "الاختبار يقيس استجابة الأجسام المضادة للستربتوليزين O ولا يعد قياساً مباشراً لعدد الجراثيم. (المحاضرة 8، الشريحة 19)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "Which constellation most supports acute exudative streptococcal pharyngitis in the lecture?",
+      "options": [
+        "Fever, enlarged tonsils with exudate and cervical lymphadenopathy",
+        "Descending paralysis and diplopia",
+        "Watery diarrhea and isolated vomiting",
+        "Painless black eschar and edema"
+      ],
+      "answer": 0,
+      "explanation": "الحمى مع نضحة اللوزتين وتضخم العقد الرقبية تتماشى مع التهاب بلعوم عقدي وتحتاج تأكيداً مناسباً. (المحاضرة 8، الشريحة 20)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "A child develops a fine rough erythematous rash during a group A streptococcal sore throat. Which diagnosis fits?",
+      "options": [
+        "Scarlet fever",
+        "Staphylococcal scalded skin syndrome",
+        "Erysipelas",
+        "Impetigo"
+      ],
+      "answer": 0,
+      "explanation": "اجتماع التهاب البلعوم مع طفح دقيق خشن الملمس يرجح الحمى القرمزية. (المحاضرة 8، الشريحة 20)",
+      "figure": "b-fever"
+    },
+    {
+      "q": "Which condition presents with a bright edematous plaque and a sharply demarcated advancing edge?",
+      "options": [
+        "Scarlet fever",
+        "Impetigo",
+        "Erysipelas",
+        "Staphylococcal scalded skin syndrome"
+      ],
+      "answer": 2,
+      "explanation": "تتميز الحمرة باحمرار ووذمة وحافة واضحة متقدمة، بخلاف القشور السطحية للقوباء. (المحاضرة 8، الشريحة 21)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "Severe pain out of proportion to early skin findings with rapid systemic deterioration raises concern for what deep infection?",
+      "options": [
+        "Oral carriage",
+        "Superficial impetigo",
+        "Necrotizing fasciitis",
+        "Uncomplicated pharyngitis"
+      ],
+      "answer": 2,
+      "explanation": "الألم الشديد غير المتناسب مع المنظر السطحي والتدهور السريع علامتا إنذار بعدوى اللفافة الناخرة. (المحاضرة 8، الشريحة 21)",
+      "figure": "b-wound"
+    },
+    {
+      "q": "Fever, uterine tenderness and bacteremia soon after delivery suggest which invasive syndrome?",
+      "options": [
+        "Puerperal sepsis",
+        "Scarlet fever",
+        "Poststreptococcal nephritis",
+        "Acute rheumatic fever"
+      ],
+      "answer": 0,
+      "explanation": "إصابة الرحم بعد الولادة مع دلائل عدوى جهازية تثير الاشتباه بإنتان النفاس. (المحاضرة 8، الشريحة 21)",
+      "figure": "b-fever"
+    },
+    {
+      "q": "A child develops periorbital edema and dark urine weeks after impetigo. Which sequela fits best?",
+      "options": [
+        "Acute rheumatic fever",
+        "Acute bacterial endocarditis",
+        "Subacute infective endocarditis",
+        "Poststreptococcal glomerulonephritis"
+      ],
+      "answer": 3,
+      "explanation": "ترجح الوذمة والبول الداكن بعد عدوى جلدية عقدية التهاب كبيبات الكلى التالي للعقديات. (المحاضرة 8، الشريحة 22)",
+      "figure": "b-kidney"
+    },
+    {
+      "q": "Migratory joint pain and carditis follow a resolved episode of pharyngitis. Which sequela is most likely?",
+      "options": [
+        "Subacute infective endocarditis",
+        "Poststreptococcal glomerulonephritis",
+        "Acute bacterial endocarditis",
+        "Acute rheumatic fever"
+      ],
+      "answer": 3,
+      "explanation": "تتوافق إصابة القلب والمفاصل المتنقلة بعد التهاب البلعوم مع الحمى الروماتيزمية الحادة. (المحاضرة 8، الشريحة 22)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "What distinguishes the kidney injury of classic poststreptococcal glomerulonephritis?",
+      "options": [
+        "Direct bacterial multiplication in the bladder",
+        "Immune-complex deposition and complement activation",
+        "Destruction of cartilage alone",
+        "Fibrin coating of a prosthesis"
+      ],
+      "answer": 1,
+      "explanation": "تشارك المعقدات المناعية والمتممة في التهاب الكبيبات، وهو مختلف عن التهاب المسالك البولية المباشر. (المحاضرة 8، الشريحة 22)",
+      "figure": "b-kidney"
+    },
+    {
+      "q": "What explains cardiac inflammation in acute rheumatic fever after the throat infection subsides?",
+      "options": [
+        "Permanent colonization of the valve by normal oral flora",
+        "Direct invasion of myocardium by every throat isolate",
+        "Cross-reactive immunity involving host cardiac tissue",
+        "Obstruction of the airway by pus"
+      ],
+      "answer": 2,
+      "explanation": "قد تتفاعل الاستجابة المناعية ضد مستضدات عقدية مع أنسجة القلب فتستمر الأذية بعد زوال التهاب البلعوم. (المحاضرة 8، الشريحة 22)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Which is a first-line mechanical defense of the upper respiratory tract?",
+      "options": [
+        "Immune-complex deposition",
+        "Antibody production by plasma cells",
+        "Formation of valvular vegetations",
+        "Mucociliary movement"
+      ],
+      "answer": 3,
+      "explanation": "تساعد حركة الأهداب والمخاط على إزالة الجزيئات قبل اختراق الظهارة. (المحاضرة 8، الشريحة 23)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "How do complement and specific antibodies help phagocytes recognize bacteria?",
+      "options": [
+        "Opsonization",
+        "Hemolysis",
+        "Fermentation",
+        "Sporulation"
+      ],
+      "answer": 0,
+      "explanation": "تغلف الأوبسونينات سطح الجرثومة فتسهل تعرف الخلايا البالعة عليها وابتلاعها. (المحاضرة 8، الشريحة 23)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "A report confirms the same organism repeatedly in blood during suspected valve infection. What makes this more relevant than incidental throat carriage?",
+      "options": [
+        "Carriage always predicts the valve pathogen",
+        "Throat flora is normally absent",
+        "A single skin swab proves endocarditis",
+        "Bloodstream involvement fits an invasive syndrome"
+      ],
+      "answer": 3,
+      "explanation": "وجود الجرثومة في الدم مع علامات إصابة صمامية يدعم العدوى الغازية أكثر من مجرد حملها في البلعوم. (المحاضرة 8، الشريحة 24)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Why may previous GAS infection fail to prevent a later episode?",
+      "options": [
+        "All M types are antigenically identical",
+        "The second episode must be viral",
+        "Immune memory never develops after bacterial disease",
+        "Antibody protection may be specific to a different M type"
+      ],
+      "answer": 3,
+      "explanation": "تتباين الأنماط المستضدية للبروتين M وقد لا تمتد الحماية من نمط إلى آخر. (المحاضرة 8، الشريحة 25)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "Which antibody activity most directly assists clearance of GAS in the lecture?",
+      "options": [
+        "IgG blocking all complement activity",
+        "IgE triggering seasonal allergy",
+        "IgD dissolving red cells",
+        "M-specific IgG promoting phagocytosis"
+      ],
+      "answer": 3,
+      "explanation": "تسهم أضداد IgG الموجهة للبروتين M في الأوبسنة وتعزيز البلعمة. (المحاضرة 8، الشريحة 25)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "Why might long-acting penicillin appear in the history of a child with previous rheumatic fever?",
+      "options": [
+        "Neutralization of staphylococcal toxins",
+        "Treatment of every viral sore throat",
+        "Secondary prophylaxis against recurrent attacks",
+        "Immediate reversal of established valve scarring"
+      ],
+      "answer": 2,
+      "explanation": "تهدف الوقاية الثانوية الموصوفة طبياً إلى تقليل تكرر الهجمات المرتبطة بعدوى عقدية جديدة. (المحاضرة 8، الشريحة 26)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Why should an alternative macrolide not be assumed universally effective against GAS?",
+      "options": [
+        "Macrolide resistance can occur",
+        "All antibacterial agents have identical coverage",
+        "All GAS strains are viruses",
+        "Macrolides act only as topical antiseptics"
+      ],
+      "answer": 0,
+      "explanation": "توجد مقاومة للماكروليدات وتختلف باختلاف المنطقة، لذلك لا تفترض فعاليتها في كل حالة. (المحاضرة 8، الشريحة 26)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Which species is particularly associated with neonatal sepsis, pneumonia and meningitis after maternal genital colonization?",
+      "options": [
+        "Streptococcus agalactiae",
+        "Enterococcus faecalis",
+        "Streptococcus pyogenes",
+        "Streptococcus mutans"
+      ],
+      "answer": 0,
+      "explanation": "عقديات المجموعة B من أهم مسببات هذه الإصابات لدى حديثي الولادة وقد تحملها الأم بلا أعراض. (المحاضرة 8، الشريحة 27)",
+      "figure": "b-baby"
+    },
+    {
+      "q": "Which case is most consistent with late-onset rather than early-onset GBS disease?",
+      "options": [
+        "Meningitis at six weeks of age",
+        "Bacteremia on day three",
+        "Sepsis on the first day",
+        "Pneumonia two hours after birth"
+      ],
+      "answer": 0,
+      "explanation": "تظهر البداية المبكرة خلال الأيام الستة الأولى، بينما يقع عمر ستة أسابيع ضمن البداية المتأخرة. (المحاضرة 8، الشريحة 27)",
+      "figure": "b-baby"
+    },
+    {
+      "q": "Which conclusion is justified by maternal GBS colonization alone?",
+      "options": [
+        "The mother necessarily has sepsis",
+        "The newborn necessarily has meningitis",
+        "There is a risk of neonatal disease but infection is not inevitable",
+        "Transmission is impossible without maternal fever"
+      ],
+      "answer": 2,
+      "explanation": "الحمل الجرثومي قد يكون بلا أعراض ويزيد احتمال إصابة الوليد دون أن يعني حدوثها حتماً. (المحاضرة 8، الشريحة 27)",
+      "figure": "b-baby"
+    },
+    {
+      "q": "Which adult group is also at increased risk of invasive GBS disease?",
+      "options": [
+        "Only adults with dental caries",
+        "Older adults with diabetes or malignancy",
+        "Only healthy adolescents",
+        "Only people with prior scarlet fever"
+      ],
+      "answer": 1,
+      "explanation": "يزداد الخطر مع تقدم العمر وبعض الأمراض المزمنة أو المضعفة للمناعة مثل السكري والأورام. (المحاضرة 8، الشريحة 27)",
+      "figure": "b-target"
+    },
+    {
+      "q": "Why is it inaccurate to assign all viridans streptococci to Lancefield group D?",
+      "options": [
+        "Alpha hemolysis itself defines group D",
+        "Viridans is a diverse group and many lack a typical Lancefield group antigen",
+        "All viridans organisms are enterococci",
+        "Every oral streptococcus belongs to group A"
+      ],
+      "answer": 1,
+      "explanation": "العقديات المخضرة مجموعة متنوعة ولا يحدد وجودها الفموي أو تحلل ألفا زمرة D. تُفصل عن المكورات المعوية في التصنيف الحديث. (المحاضرة 8، الشريحة 28)",
+      "figure": "b-tooth"
+    },
+    {
+      "q": "Which feature best fits viridans streptococci as a group?",
+      "options": [
+        "A single capsulated species identical to pneumococcus",
+        "Uniformly coagulase-positive skin cocci",
+        "Diverse oral commensals often showing alpha hemolysis",
+        "Exclusively intestinal spore-formers"
+      ],
+      "answer": 2,
+      "explanation": "تضم مجموعة المخضرات أنواعاً عديدة من نبيت الفم وتظهر كثير منها تحللاً جزئياً. (المحاضرة 8، الشريحة 28)",
+      "figure": "b-tooth"
+    },
+    {
+      "q": "Low-grade fever and a new murmur develop over weeks in a patient with an abnormal valve after dental work. What syndrome is most typical?",
+      "options": [
+        "Poststreptococcal glomerulonephritis",
+        "Subacute infective endocarditis",
+        "Acute rheumatic fever",
+        "Acute bacterial endocarditis"
+      ],
+      "answer": 1,
+      "explanation": "التطور البطيء مع صمام متأذٍ ومصدر فموي يلائم التهاب الشغاف تحت الحاد بالعقديات المخضرة. (المحاضرة 8، الشريحة 29)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Why can viridans endocarditis be called endogenous?",
+      "options": [
+        "The heart valve normally contains resident oral bacteria",
+        "A person’s own oral flora may be the source",
+        "It requires a contaminated implant in every case",
+        "The organism originates in an inherited gene"
+      ],
+      "answer": 1,
+      "explanation": "قد تصل جراثيم فم المريض نفسه إلى الدم وتستقر على صمام متأذٍ، لذا يكون المصدر داخلياً. (المحاضرة 8، الشريحة 29)",
+      "figure": "b-tooth"
+    },
+    {
+      "q": "Which species is especially linked to sucrose-dependent sticky plaque and dental caries?",
+      "options": [
+        "Streptococcus agalactiae",
+        "Streptococcus pyogenes",
+        "Enterococcus faecalis",
+        "Streptococcus mutans"
+      ],
+      "answer": 3,
+      "explanation": "ترتبط العقدية الطافرة بتكوين سكريات لاصقة تساعد على تراكم اللويحة السنية وحدوث التسوس. (المحاضرة 8، الشريحة 30)",
+      "figure": "b-tooth"
+    },
+    {
+      "q": "Which pair is associated with dental plaque in the slide on oral streptococci?",
+      "options": [
+        "S. agalactiae and S. pyogenes",
+        "E. faecalis and E. faecium",
+        "S. epidermidis and S. aureus",
+        "S. mutans and S. sanguinis"
+      ],
+      "answer": 3,
+      "explanation": "تسهم العقدية الطافرة والعقدية الدموية المعروفة سابقاً باسم S. sanguis في اللويحة السنية. (المحاضرة 8، الشريحة 30)",
+      "figure": "b-tooth"
+    },
+    {
+      "q": "Which clinical question is addressed by blood culture reports during evaluation of suspected subacute endocarditis?",
+      "options": [
+        "Has an immune complex lodged in the kidney?",
+        "Is the valve structurally normal on imaging?",
+        "What is the ventricular ejection fraction?",
+        "Is there microbiological evidence of bloodstream infection?"
+      ],
+      "answer": 3,
+      "explanation": "تبحث تقارير زرع الدم عن دليل على وجود المسبب في الدوران، أما بنية الصمام فتحتاج إلى تصوير. (المحاضرة 8، الشريحة 31)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Which pair comprises common enterococcal species found in the intestinal flora?",
+      "options": [
+        "S. aureus and S. epidermidis",
+        "E. faecalis and E. faecium",
+        "S. pyogenes and S. agalactiae",
+        "S. mutans and S. sanguinis"
+      ],
+      "answer": 1,
+      "explanation": "ينتمي النوعان إلى النبيت الطبيعي للأمعاء وقد يسببان عدوى انتهازية. (المحاضرة 8، الشريحة 32)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Which clinical setting is especially compatible with an enterococcal infection?",
+      "options": [
+        "Scarlet fever after tonsillitis",
+        "Foodborne emesis alone",
+        "Hospital-acquired UTI or bloodstream infection",
+        "Staphylococcal scalded skin syndrome"
+      ],
+      "answer": 2,
+      "explanation": "ترتبط المكورات المعوية بعدوى المستشفيات ولا سيما إصابات البول والدم. (المحاضرة 8، الشريحة 32)",
+      "figure": "b-urine"
+    },
+    {
+      "q": "Which drug class generally lacks reliable activity against enterococci because of intrinsic resistance?",
+      "options": [
+        "Cephalosporins",
+        "All available protein-synthesis inhibitors",
+        "Every glycopeptide in every isolate",
+        "All penicillins in every isolate"
+      ],
+      "answer": 0,
+      "explanation": "للمكورات المعوية مقاومة طبيعية للسيفالوسبورينات ولا يعني ذلك مقاومتها لجميع الفئات. (المحاضرة 8، الشريحة 32)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "What does VRE denote in an infection-control report?",
+      "options": [
+        "Viral respiratory exacerbation",
+        "Viridans-related endocarditis",
+        "Vancomycin-resistant enterococci",
+        "Vancomycin-responsive enteritis"
+      ],
+      "answer": 2,
+      "explanation": "يشير الاختصار إلى مكورات معوية مقاومة للفانكومايسين، وهي صفة تخص العزلات المعنية. (المحاضرة 8، الشريحة 32)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Why is catalase alone less discriminating than coagulase among the three principal staphylococci discussed?",
+      "options": [
+        "They all lack catalase",
+        "Only streptococci produce catalase",
+        "They generally share catalase activity",
+        "Catalase directly measures drug susceptibility"
+      ],
+      "answer": 2,
+      "explanation": "تشترك الأنواع العنقودية الرئيسية في الكاتالاز، ولذلك لا يفصل وحده الذهبية عن البشروية والرمية. (المحاضرة 8، الشريحة 33)",
+      "figure": "b-clot"
+    },
+    {
+      "q": "Which history most strongly shifts concern from S. saprophyticus toward S. epidermidis?",
+      "options": [
+        "An isolated episode of dysuria without instrumentation",
+        "Community-acquired urinary symptoms alone",
+        "Uncomplicated cystitis in a healthy young woman",
+        "A long-standing intravascular prosthesis with persistent bacteremia"
+      ],
+      "answer": 3,
+      "explanation": "العدوى المستمرة المرتبطة بجسم صناعي أقرب للبشروية، بخلاف نمط التهاب المثانة المجتمعي للرمية. (المحاضرة 8، الشريحة 34)",
+      "figure": "b-device"
+    },
+    {
+      "q": "Which syndrome best explains widespread epidermal peeling rather than a localized crusted lesion or a rough scarlet rash?",
+      "options": [
+        "Staphylococcal scalded skin syndrome",
+        "Scarlet fever",
+        "Erysipelas",
+        "Impetigo"
+      ],
+      "answer": 0,
+      "explanation": "تتميز متلازمة الجلد المسموط العنقودية بالتقشر السطحي الواسع نتيجة السموم التقشرية. (المحاضرة 8، الشريحة 35)",
+      "figure": "b-skin"
+    }
+  ]
+}

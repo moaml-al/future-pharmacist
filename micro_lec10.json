@@ -1,0 +1,785 @@
+{
+  "title": "Lec 10: Bacillus & Clinical Syndromes",
+  "questions": [
+    {
+      "q": "In the overview of Gram-positive organisms, what is the first morphological distinction between Bacillus and Staphylococcus?",
+      "options": [
+        "Rods versus cocci",
+        "Acid-fast versus Gram-negative cells",
+        "Endospores versus viral particles",
+        "Fungi versus bacteria"
+      ],
+      "answer": 0,
+      "explanation": "يصف اسم العصيات خلايا ممدودة بينما ينتمي جنس العنقوديات إلى المكورات. (المحاضرة 10، الشريحة 3)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which set contains all four medically important Gram-positive rod genera highlighted in this comparison?",
+      "options": [
+        "Bacillus, Staphylococcus, Listeria and Enterococcus",
+        "Clostridium, Streptococcus, Bacillus and Neisseria",
+        "Bacillus, Clostridium, Corynebacterium and Listeria",
+        "Listeria, Enterococcus, Corynebacterium and Staphylococcus"
+      ],
+      "answer": 2,
+      "explanation": "يجمع الجدول باسيلس وكلوستريديوم والوتديات والليستيريا، أما العنقوديات والعقديات فمكورات. (المحاضرة 10، الشريحة 4)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "A student treats every Gram-positive rod as a member of the genus Bacillus. Which correction is valid?",
+      "options": [
+        "Bacillus refers only to a disease",
+        "Gram reaction determines a unique species",
+        "Every rod belongs to Clostridium",
+        "A bacillus is a shape description, while Bacillus is a particular genus"
+      ],
+      "answer": 3,
+      "explanation": "قد تعني كلمة عصية وصفاً شكلياً، أما اسم الجنس العلمي فيشير لمجموعة تصنيفية محددة. (المحاضرة 10، الشريحة 4)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "Which pair includes one endospore-forming genus and one non-spore-forming genus in the overview?",
+      "options": [
+        "Streptococcus and Staphylococcus",
+        "Listeria and Corynebacterium",
+        "Bacillus and Clostridium",
+        "Bacillus and Listeria"
+      ],
+      "answer": 3,
+      "explanation": "يجمع الزوج بين جنس مكوّن للأبواغ وآخر غير مكوّن لها وفق المقارنة. (المحاضرة 10، الشريحة 4)",
+      "figure": "b-inner"
+    },
+    {
+      "q": "What is the best biological interpretation of an endospore in the general Bacillus overview?",
+      "options": [
+        "An external antibody",
+        "A motility organelle",
+        "A dormant survival structure",
+        "A reproductive gamete"
+      ],
+      "answer": 2,
+      "explanation": "يمثل البوغ الداخلي حالة للبقاء في السكون، ويختلف عن وسيلة الحركة أو التكاثر بالأمشاج. (المحاضرة 10، الشريحة 5)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "In a discussion of environmental organisms, what does ubiquitous mean?",
+      "options": [
+        "Restricted to one hospital",
+        "Present only in one animal species",
+        "Limited to human blood",
+        "Widely distributed in many environments"
+      ],
+      "answer": 3,
+      "explanation": "تعني الكلمة واسع الانتشار في أوساط مختلفة ولا تعني أن الوجود بحد ذاته مرض. (المحاضرة 10، الشريحة 5)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which modern name corresponds to the organism historically called Bacillus stearothermophilus in the notes?",
+      "options": [
+        "Clostridioides difficile",
+        "Listeria monocytogenes",
+        "Geobacillus stearothermophilus",
+        "Streptococcus thermophilus"
+      ],
+      "answer": 2,
+      "explanation": "انتقل الاسم القديم في التصنيف الحديث إلى جنس جيوباسيلس، ويشيع ذكره في موضوع مؤشرات التعقيم. (المحاضرة 10، الشريحة 6)",
+      "figure": "b-history"
+    },
+    {
+      "q": "Which statement correctly separates a genus from a species in Bacillus cereus?",
+      "options": [
+        "Cereus is the genus and Bacillus the specific epithet",
+        "The second word denotes an anatomical site",
+        "Bacillus is the genus and cereus is the specific epithet",
+        "Both words designate unrelated families"
+      ],
+      "answer": 2,
+      "explanation": "يأتي اسم الجنس أولاً ثم الصفة النوعية، ويكوّن اللفظان معاً اسم النوع. (المحاضرة 10، الشريحة 6)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which pairing accurately distinguishes the two principal clinical topics in this lecture?",
+      "options": [
+        "B. anthracis and diphtheria, B. cereus and scarlet fever",
+        "B. anthracis and dental caries, B. cereus and rheumatic fever",
+        "B. anthracis and anthrax, B. cereus and foodborne illness",
+        "B. anthracis and botulism, B. cereus and tetanus"
+      ],
+      "answer": 2,
+      "explanation": "يرتبط النوع الأول بالجمرة الخبيثة، ويرتبط الثاني بمتلازمتين غذائيتين ويمكن أن يسبب عدوى أخرى. (المحاضرة 10، الشريحة 7)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which general immune mechanism explains protection from a vaccine based on an antigen?",
+      "options": [
+        "Mechanical removal of microorganisms",
+        "Direct antimicrobial treatment",
+        "Active immunity with immunologic memory",
+        "Immediate transfer of preformed antibodies alone"
+      ],
+      "answer": 2,
+      "explanation": "يستجيب الجهاز المناعي للمستضد اللقاحي وتتشكل ذاكرة مناعية بخلاف إعطاء أضداد جاهزة. (المحاضرة 10، الشريحة 7)",
+      "figure": "b-vaccine"
+    },
+    {
+      "q": "Why is a polyamino-acid capsule chemically distinct from a typical polysaccharide capsule?",
+      "options": [
+        "Its repeating units are monosaccharides only",
+        "It is identical to host cholesterol",
+        "Its repeating units are amino acid residues",
+        "It is made of double-stranded DNA"
+      ],
+      "answer": 2,
+      "explanation": "تتكون السلسلة متعددة الأحماض الأمينية من بقايا أحماض أمينية، بينما تتكون عديدة السكاريد من وحدات سكرية. (المحاضرة 10، الشريحة 8)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which general term denotes an extrachromosomal DNA molecule in a bacterial genetics description?",
+      "options": [
+        "Polysaccharide",
+        "Capsule",
+        "Plasmid",
+        "Ribosome"
+      ],
+      "answer": 2,
+      "explanation": "البلازميد جزيء وراثي خارج الصبغي الرئيسي، وهو مفهوم مختلف عن الغلاف الخلوي أو الريبوسوم. (المحاضرة 10، الشريحة 9)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "What does the clinical term phagocytosis describe?",
+      "options": [
+        "Antibody secretion into plasma",
+        "Engulfment of particles by immune cells",
+        "Division of a bacterial cell",
+        "Diffusion of oxygen through a membrane"
+      ],
+      "answer": 1,
+      "explanation": "البلعمة هي إحاطة الخلية المناعية بالجسيم وابتلاعه، وتختلف عن إنتاج الأجسام المضادة. (المحاضرة 10، الشريحة 10)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "What is meant by edema in the description of an inflamed lesion?",
+      "options": [
+        "Loss of all circulating plasma proteins by definition",
+        "Dead tissue forming a dry crust",
+        "Bleeding into the intestinal lumen",
+        "Excess fluid in the interstitial tissues"
+      ],
+      "answer": 3,
+      "explanation": "الوذمة زيادة السائل في المسافات النسيجية وقد تظهر كتورم حول الآفة. (المحاضرة 10، الشريحة 11)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "A lecture describes a protein as a protease. Which type of chemical reaction does that name imply?",
+      "options": [
+        "Cleavage of peptide bonds",
+        "Cross-linking of sugars",
+        "Polymerization of DNA",
+        "Synthesis of membrane lipids"
+      ],
+      "answer": 0,
+      "explanation": "البروتياز إنزيم يشطر الروابط الببتيدية في البروتينات، ولا تعني التسمية أن وظيفته بناء البروتين. (المحاضرة 10، الشريحة 12)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "How does an antigen differ from an antibody in an immune-response diagram?",
+      "options": [
+        "An antigen must be a live organism",
+        "Both are always bacterial cells",
+        "An antigen is recognized by the immune system while an antibody binds a specific antigen",
+        "An antibody is a form of microbial DNA"
+      ],
+      "answer": 2,
+      "explanation": "المستضد بنية يتعرف إليها الجهاز المناعي، والجسم المضاد بروتين قادر على الارتباط بمستضد نوعي. (المحاضرة 10، الشريحة 13)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "Which anthrax presentation is classically associated with a painless ulcer, a black eschar and surrounding edema?",
+      "options": [
+        "Cutaneous anthrax",
+        "Inhalational anthrax",
+        "Uncomplicated emetic food poisoning",
+        "Gastrointestinal anthrax"
+      ],
+      "answer": 0,
+      "explanation": "الصورة الجلدية هي المرتبطة تقليدياً بقرحة قليلة الألم ذات جلبة سوداء ووذمة حولها. (المحاضرة 10، الشريحة 14)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "What is the dark eschar in a description of a skin lesion?",
+      "options": [
+        "A reversible increase in blood flow",
+        "A collection of clear pleural fluid",
+        "A normal layer of pigment",
+        "A crust of necrotic tissue"
+      ],
+      "answer": 3,
+      "explanation": "الجلبة الداكنة غطاء من نسيج متنخر، وهي تختلف عن الوذمة المحيطة بها. (المحاضرة 10، الشريحة 14)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "Why is absence of severe pain not reassuring in a patient with a suspicious black eschar?",
+      "options": [
+        "Lack of pain excludes systemic complications",
+        "Serious tissue injury may occur with a painless lesion",
+        "Necrosis is always intensely painful",
+        "A painless lesion proves a harmless bruise"
+      ],
+      "answer": 1,
+      "explanation": "قد تكون الآفة الخطرة غير مؤلمة، لذلك لا يصح استبعاد المرض الشديد اعتماداً على الألم وحده. (المحاضرة 10، الشريحة 14)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "What does progression from a localized skin lesion to bacteremia imply?",
+      "options": [
+        "The disease remains restricted to the epidermis",
+        "The infection now involves the bloodstream",
+        "The patient has acquired vaccine immunity",
+        "The original lesion must have been allergic"
+      ],
+      "answer": 1,
+      "explanation": "تجرثم الدم دليل امتداد خارج الموضع الجلدي ووجود الجراثيم في الدوران. (المحاضرة 10، الشريحة 14)",
+      "figure": "b-blood"
+    },
+    {
+      "q": "Which historical disease presentation was known as woolsorters’ disease?",
+      "options": [
+        "Uncomplicated emetic food poisoning",
+        "Inhalational anthrax",
+        "Cutaneous anthrax",
+        "Gastrointestinal anthrax"
+      ],
+      "answer": 1,
+      "explanation": "ارتبط الاسم التاريخي للإصابة الاستنشاقية بالجمرة الخبيثة بحالات مهنية بين العاملين في الصوف. (المحاضرة 10، الشريحة 15)",
+      "figure": "b-lung"
+    },
+    {
+      "q": "What makes early inhalational anthrax clinically difficult to recognize from symptoms alone?",
+      "options": [
+        "Initial chest pressure is specific to this infection",
+        "The early cough is unique to bacterial disease",
+        "Early fever distinguishes it reliably from viral illness",
+        "Dry cough and systemic symptoms can resemble influenza"
+      ],
+      "answer": 3,
+      "explanation": "قد تشبه البداية عدوى تنفسية فيروسية شائعة، لذلك يهم السياق السريري وسرعة التدهور. (المحاضرة 10، الشريحة 15)",
+      "figure": "b-lung"
+    },
+    {
+      "q": "Which chest-imaging finding is emphasized as a red flag in a compatible severe respiratory illness?",
+      "options": [
+        "Mediastinal widening",
+        "An isolated healed rib fracture",
+        "A small calcified granuloma as the only finding",
+        "Isolated hyperinflation without mediastinal changes"
+      ],
+      "answer": 0,
+      "explanation": "اتساع المنصف علامة مهمة في السياق المناسب ويحتاج إلى تقييم عاجل، ولا يثبت التشخيص بمفرده. (المحاضرة 10، الشريحة 15)",
+      "figure": "b-chest"
+    },
+    {
+      "q": "Which thoracic compartment is inflamed in hemorrhagic mediastinitis?",
+      "options": [
+        "Meninges",
+        "Mediastinum",
+        "Pericardial sac",
+        "Pleural space"
+      ],
+      "answer": 1,
+      "explanation": "المنصف هو الحيز بين الرئتين ويضم القلب والأوعية الكبيرة وبنى أخرى. (المحاضرة 10، الشريحة 15)",
+      "figure": "b-chest"
+    },
+    {
+      "q": "A patient has a hemorrhagic pleural effusion. Where has the fluid accumulated?",
+      "options": [
+        "Pericardial sac",
+        "Pleural space",
+        "Mediastinum",
+        "Meninges"
+      ],
+      "answer": 1,
+      "explanation": "يتجمع الانصباب ضمن الحيز بين وريقتي غشاء الجنب، وهو يختلف عن التامور والمنصف. (المحاضرة 10، الشريحة 15)",
+      "figure": "b-chest"
+    },
+    {
+      "q": "Which anatomical structures are involved in hemorrhagic meningitis?",
+      "options": [
+        "Pleural space",
+        "Pericardial sac",
+        "Mediastinum",
+        "Meninges"
+      ],
+      "answer": 3,
+      "explanation": "التهاب السحايا يصيب الأغشية المحيطة بالدماغ والنخاع الشوكي وقد يرافقه نزف في الحالات الشديدة. (المحاضرة 10، الشريحة 15)",
+      "figure": "b-brain"
+    },
+    {
+      "q": "Which change most strongly signals deterioration from a nonspecific respiratory illness to a systemic emergency?",
+      "options": [
+        "Resolution of fatigue",
+        "Hypotension with impaired perfusion",
+        "Normal breathing with improved appetite",
+        "A stable isolated dry cough"
+      ],
+      "answer": 1,
+      "explanation": "هبوط الضغط مع ضعف التروية يثير احتمال الصدمة ويستدعي رعاية إسعافية عاجلة. (المحاضرة 10، الشريحة 15)",
+      "figure": "b-fever"
+    },
+    {
+      "q": "In a compatible epidemiological setting, which form of anthrax can produce abdominal pain, fever and bloody diarrhea?",
+      "options": [
+        "Cutaneous anthrax",
+        "Gastrointestinal anthrax",
+        "Uncomplicated emetic food poisoning",
+        "Inhalational anthrax"
+      ],
+      "answer": 1,
+      "explanation": "تتوافق هذه المجموعة مع إصابة السبيل الهضمي، وتعد الدموية والحمى من علامات الخطر. (المحاضرة 10، الشريحة 16)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Which feature can accompany the oropharyngeal presentation of ingestion-associated anthrax?",
+      "options": [
+        "A cataract alone",
+        "Chronic painless joint deformity",
+        "Sore throat with cervical swelling",
+        "Isolated dental plaque"
+      ],
+      "answer": 2,
+      "explanation": "قد تصاب منطقة البلعوم فتظهر آلام الحلق وتضخم العقد أو تورم العنق. (المحاضرة 10، الشريحة 16)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "Which finding argues most strongly against ordinary uncomplicated B. cereus diarrheal illness?",
+      "options": [
+        "Watery stools",
+        "Gross blood in stool with high fever",
+        "Little vomiting",
+        "Abdominal cramps"
+      ],
+      "answer": 1,
+      "explanation": "الإسهال المعتاد في هذه المتلازمة مائي غير دموي، أما ظهور الدم مع الحمى فيستدعي تقييم أسباب أخطر. (المحاضرة 10، الشريحة 16)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Why can a systemic complication be more dangerous than the size of a local lesion suggests?",
+      "options": [
+        "Organ dysfunction can extend beyond the visible site",
+        "A small lesion excludes systemic involvement",
+        "The visible area always predicts blood pressure",
+        "Skin lesions never coexist with circulatory disease"
+      ],
+      "answer": 0,
+      "explanation": "لا يقيس حجم الآفة وحده شدة الأذى الجهازي، ويجب الانتباه إلى الوظائف الحيوية والأعراض البعيدة. (المحاضرة 10، الشريحة 17)",
+      "figure": "b-blood"
+    },
+    {
+      "q": "Which form accounts for the great majority of naturally occurring human anthrax cases in the lecture?",
+      "options": [
+        "Cutaneous",
+        "Oropharyngeal",
+        "Inhalational",
+        "Intestinal"
+      ],
+      "answer": 0,
+      "explanation": "تصف المحاضرة الشكل الجلدي بأنه الأشيع، ويجب الفصل بين كثرة الحدوث وشدة المرض. (المحاضرة 10، الشريحة 18)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "Why is anthrax described as a zoonosis?",
+      "options": [
+        "It occurs only in newborns",
+        "It results from normal human oral flora alone",
+        "It is inherited as a dominant trait",
+        "It can be acquired through exposure associated with infected animals or animal products"
+      ],
+      "answer": 3,
+      "explanation": "الأمراض الحيوانية المنشأ ترتبط بانتقال العامل من الحيوان للإنسان، وقد يكون التاريخ المهني مهماً. (المحاضرة 10، الشريحة 18)",
+      "figure": "b-history"
+    },
+    {
+      "q": "Why can apparently nonspecific gastrointestinal symptoms delay recognition of a serious zoonotic illness?",
+      "options": [
+        "All cases begin with a skin eschar",
+        "Abdominal pain uniquely identifies one agent",
+        "They overlap common causes of gastroenteritis",
+        "A lack of skin findings excludes every form"
+      ],
+      "answer": 2,
+      "explanation": "تتشابه الأعراض الهضمية الأولى مع حالات كثيرة، ولذلك لا يكفي غياب آفة جلدية لنفي مرض خطير. (المحاضرة 10، الشريحة 19)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "What is the anatomical counterpart of the external skin lesion in the intestinal form discussed?",
+      "options": [
+        "A lesion confined to a heart valve",
+        "A lesion of the cornea",
+        "A lesion confined to a joint capsule",
+        "A lesion of the gastrointestinal mucosa"
+      ],
+      "answer": 3,
+      "explanation": "تكون الإصابة في البطانة المخاطية للأمعاء بدلاً من السطح الخارجي للجلد. (المحاضرة 10، الشريحة 19)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Why should a preliminary laboratory description never be treated as definitive confirmation of suspected anthrax?",
+      "options": [
+        "Confirmation and safety assessment require designated specialist services",
+        "The report gives the exact clinical severity",
+        "A descriptive report establishes the route of infection",
+        "All Gram-positive rods have identical clinical significance"
+      ],
+      "answer": 0,
+      "explanation": "الوصف الأولي لا يحسم التشخيص، وتُحال الحالات المشتبهة وفق إجراءات الصحة العامة إلى الجهات المختصة. (المحاضرة 10، الشريحة 20)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "A report only states that a Bacillus species is under review. Which interpretation is defensible?",
+      "options": [
+        "The genus name alone cannot establish a specific disease",
+        "Food poisoning is confirmed",
+        "Anthrax is confirmed",
+        "All medical significance is excluded"
+      ],
+      "answer": 0,
+      "explanation": "تختلف الدلالة السريرية باختلاف النوع والسياق، فلا يكفي اسم الجنس لإثبات تشخيص معين. (المحاضرة 10، الشريحة 21)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "How does postexposure prophylaxis differ conceptually from treatment of established symptomatic disease?",
+      "options": [
+        "It is intended only for treating chronic scarring",
+        "It replaces all public-health evaluation",
+        "It aims to prevent disease after a recognized exposure under professional guidance",
+        "It confirms a microbiological diagnosis"
+      ],
+      "answer": 2,
+      "explanation": "الوقاية بعد التعرض قرار طبي يهدف إلى منع ظهور المرض بعد تقييم الخطر، وتختلف عن علاج الحالة العرضية. (المحاضرة 10، الشريحة 22)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "Why is vaccination not an immediate substitute for emergency assessment of a symptomatic patient?",
+      "options": [
+        "Active immunity takes time to develop",
+        "Vaccination immediately reverses shock",
+        "Every vaccinated patient has sterilizing immunity",
+        "A vaccine acts as a direct antibiotic"
+      ],
+      "answer": 0,
+      "explanation": "يتطلب بناء المناعة الفعالة وقتاً ولا يعالج اللقاح فشلاً عضوياً أو أعراضاً حادة قائمة. (المحاضرة 10، الشريحة 22)",
+      "figure": "b-vaccine"
+    },
+    {
+      "q": "Which organism in the lecture is associated with distinct vomiting-predominant and diarrhea-predominant foodborne syndromes?",
+      "options": [
+        "Streptococcus pyogenes",
+        "Corynebacterium diphtheriae",
+        "Listeria monocytogenes",
+        "Bacillus cereus"
+      ],
+      "answer": 3,
+      "explanation": "تظهر العصوية الشمعية بصورتين غذائيتين يغلب القيء في إحداهما والإسهال في الأخرى. (المحاضرة 10، الشريحة 23)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "What does the prefix entero- indicate in the term enterotoxin?",
+      "options": [
+        "Exclusive action on the heart",
+        "Ability to induce immune memory",
+        "A requirement for red blood cells",
+        "An effect involving the intestine"
+      ],
+      "answer": 3,
+      "explanation": "تشير البادئة إلى الأمعاء، ويصف الاسم أثر الذيفان المعوي ولا يحدد وحده شدة الحالة. (المحاضرة 10، الشريحة 24)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "A bacterial product is described as cytotoxic but nonhemolytic. Why is that description possible?",
+      "options": [
+        "Hemolysis is required for every intestinal symptom",
+        "Cytotoxic means production of antibodies",
+        "All injured cells are red blood cells",
+        "Cell injury can occur without detectable red-cell lysis"
+      ],
+      "answer": 3,
+      "explanation": "السمية الخلوية وصف أوسع من حل الكريات الحمراء، فقد تتأذى خلايا أخرى دون حدوث تحلل دموي. (المحاضرة 10، الشريحة 24)",
+      "figure": "b-hem"
+    },
+    {
+      "q": "In a report on ocular injury, what does the term cytotoxic imply?",
+      "options": [
+        "Temporary refractive error only",
+        "Selective stimulation of antibodies",
+        "Damage to living cells",
+        "Production of tears only"
+      ],
+      "answer": 2,
+      "explanation": "يشير المصطلح إلى أذية الخلايا الحية وقد يكون لهذه الأذية أثر مهم في سلامة البصر. (المحاضرة 10، الشريحة 25)",
+      "figure": "b-eye"
+    },
+    {
+      "q": "Which distinction is essential when comparing the two foodborne syndromes in the lecture?",
+      "options": [
+        "Similar gastrointestinal complaints need not share the same immediate mechanism",
+        "Neither can cause abdominal cramps",
+        "All toxin-associated syndromes require bacteremia",
+        "Both require primary meningeal disease"
+      ],
+      "answer": 0,
+      "explanation": "قد تتداخل الأعراض مع اختلاف آلية المرض، لذلك يفيد النظر إلى العرض الغالب والزمن والقصة معاً. (المحاضرة 10، الشريحة 26)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Several diners develop prominent nausea and repeated vomiting three hours after a meal. Which B. cereus syndrome fits best?",
+      "options": [
+        "Diarrheal B. cereus syndrome",
+        "Poststreptococcal glomerulonephritis",
+        "Emetic B. cereus syndrome",
+        "Respiratory diphtheria"
+      ],
+      "answer": 2,
+      "explanation": "سرعة ظهور القيء والغثيان خلال ساعات قليلة تلائم الصورة القيئية للعصوية الشمعية. (المحاضرة 10، الشريحة 27)",
+      "figure": "b-clock"
+    },
+    {
+      "q": "Which alternative diagnosis can closely resemble the short-incubation emetic syndrome of B. cereus?",
+      "options": [
+        "Invasive bacterial dysentery",
+        "Febrile listerial gastroenteritis",
+        "Staphylococcal food poisoning",
+        "Antibiotic-associated colitis"
+      ],
+      "answer": 2,
+      "explanation": "التسمم الغذائي العنقودي قد يتظاهر أيضاً بقيء مفاجئ مبكر، لذلك لا يحدد الزمن وحده المسبب. (المحاضرة 10، الشريحة 27)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "What is the expected course of many uncomplicated emetic B. cereus episodes in the lecture?",
+      "options": [
+        "Substantial improvement within about a day",
+        "Inevitable endocarditis",
+        "Persistent bloody diarrhea for several months",
+        "Weeks of progressive flaccid paralysis"
+      ],
+      "answer": 0,
+      "explanation": "تتحسن معظم الحالات القيئية البسيطة خلال نحو يوم، أما استمرارها أو شدتها فيستدعي تقييماً طبياً. (المحاضرة 10، الشريحة 27)",
+      "figure": "b-clock"
+    },
+    {
+      "q": "A vomiting-predominant foodborne illness includes a few loose stools. Does that exclude the emetic form?",
+      "options": [
+        "Yes, even one loose stool excludes it",
+        "No, occasional diarrhea may accompany vomiting",
+        "Yes, diarrhea always implies invasive disease",
+        "No, because vomiting is absent in that form"
+      ],
+      "answer": 1,
+      "explanation": "قد يحدث إسهال عرضي في الصورة القيئية، ويُعتد بالنمط الغالب وتوقيت الأعراض. (المحاضرة 10، الشريحة 27)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "A group develops profuse watery nonbloody diarrhea and cramps about 18 hours after a shared meal, with little vomiting. Which pattern fits?",
+      "options": [
+        "Diarrheal B. cereus syndrome",
+        "Respiratory diphtheria",
+        "Emetic B. cereus syndrome",
+        "Poststreptococcal glomerulonephritis"
+      ],
+      "answer": 0,
+      "explanation": "يغلب الإسهال المائي والمغص مع بدء متأخر نسبياً في الصورة الإسهالية مقارنة بالصورة القيئية. (المحاضرة 10، الشريحة 28)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Which feature is less typical of the uncomplicated diarrheal form in the lecture?",
+      "options": [
+        "High fever with persistent vomiting",
+        "Abdominal cramps",
+        "Watery nonbloody stools",
+        "Abdominal discomfort"
+      ],
+      "answer": 0,
+      "explanation": "تكون الحمى والقيء أقل شيوعاً في النمط الإسهالي، ويستدعي بروزهما إعادة تقييم التشخيص والشدة. (المحاضرة 10، الشريحة 28)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Which alternative foodborne syndrome is the closest clinical mimic of diarrheal B. cereus disease in the lecture?",
+      "options": [
+        "Antibiotic-associated pseudomembranous colitis",
+        "Clostridium perfringens gastroenteritis",
+        "Staphylococcal emetic intoxication",
+        "Invasive dysentery"
+      ],
+      "answer": 1,
+      "explanation": "قد يشبه الإسهال والمغص مع قلة القيء الصورة الغذائية المرتبطة بالمطثية الحاطمة. (المحاضرة 10، الشريحة 28)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "Which change most directly explains watery stools in a secretory intestinal syndrome?",
+      "options": [
+        "Deposition of immune complexes in glomeruli",
+        "Net accumulation of fluid in the intestinal lumen",
+        "Necrosis confined to the cornea",
+        "An isolated fall in heart rate"
+      ],
+      "answer": 1,
+      "explanation": "يزيد تراكم الماء في لمعة الأمعاء حجم السائل المطرود فتظهر الصورة المائية. (المحاضرة 10، الشريحة 29)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "A patient develops severe ocular pain and corneal inflammation after a penetrating foreign-body injury. Which local infection is discussed?",
+      "options": [
+        "Keratitis",
+        "Osteomyelitis",
+        "Endocarditis",
+        "Pneumonia"
+      ],
+      "answer": 0,
+      "explanation": "إصابة القرنية تسمى التهاب القرنية، وقد ترافق الرض النافذ وتستدعي تقييماً عيونياً عاجلاً. (المحاضرة 10، الشريحة 29)",
+      "figure": "b-eye"
+    },
+    {
+      "q": "Why is an isolated eye infection after surgery not inconsistent with a report of B. cereus?",
+      "options": [
+        "All ocular symptoms are consequences of diarrhea",
+        "B. cereus is limited to the intestine",
+        "An eye infection requires prior vomiting",
+        "This organism can cause extraintestinal disease without preceding gastroenteritis"
+      ],
+      "answer": 3,
+      "explanation": "قد تسبب العصوية الشمعية عدوى عينية بعد الرض أو الجراحة دون أي أعراض غذائية. (المحاضرة 10، الشريحة 29)",
+      "figure": "b-eye"
+    },
+    {
+      "q": "Which setting raises concern for true invasive B. cereus disease instead of an uncomplicated foodborne syndrome?",
+      "options": [
+        "Persistent bacteremia with an indwelling vascular catheter",
+        "A single episode of vomiting with full recovery",
+        "Transient nausea alone",
+        "Brief cramps after one meal"
+      ],
+      "answer": 0,
+      "explanation": "يمثل وجود قثطار وتجرثم دم مستمر قرائن على عدوى مرتبطة بجهاز وقد تستلزم تقييم المصدر. (المحاضرة 10، الشريحة 30)",
+      "figure": "b-device"
+    },
+    {
+      "q": "In an immunocompromised patient, a B. cereus infection localized to bone is classified as what complication?",
+      "options": [
+        "Endocarditis",
+        "Keratitis",
+        "Pneumonia",
+        "Osteomyelitis"
+      ],
+      "answer": 3,
+      "explanation": "تسمى الإصابة الجرثومية للعظم والنقي التهاب العظم والنقي، وهي من الصور خارج المعوية المذكورة. (المحاضرة 10، الشريحة 30)",
+      "figure": "b-bone"
+    },
+    {
+      "q": "Bacteremia is accompanied by infected valve vegetations. Which invasive manifestation does this indicate?",
+      "options": [
+        "Osteomyelitis",
+        "Endocarditis",
+        "Keratitis",
+        "Pneumonia"
+      ],
+      "answer": 1,
+      "explanation": "وجود نباتات مصابة على صمام القلب مع تجرثم الدم يرجح التهاب الشغاف العدوائي. (المحاضرة 10، الشريحة 30)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Which statement best describes the range of opportunistic B. cereus infections?",
+      "options": [
+        "Bacteremia requires a preceding diarrheal syndrome",
+        "Pulmonary, central nervous system and bloodstream infections are possible",
+        "Disease is limited to the gastrointestinal tract and skin",
+        "Only ocular infections can occur outside the gut"
+      ],
+      "answer": 1,
+      "explanation": "تتنوع الإصابة خارج الأمعاء وقد تشمل الرئة والجهاز العصبي والدم ولا سيما لدى ضعيفي المناعة. (المحاضرة 10، الشريحة 30)",
+      "figure": "b-lung"
+    },
+    {
+      "q": "Which pair of drug classes is specifically identified for common resistance in the B. cereus treatment discussion?",
+      "options": [
+        "Glycopeptides and oxazolidinones",
+        "Penicillins and cephalosporins",
+        "Fluoroquinolones and tetracyclines",
+        "Aminoglycosides and macrolides"
+      ],
+      "answer": 1,
+      "explanation": "تشيع مقاومة العصوية الشمعية لعدد من البنسلينات والسيفالوسبورينات، ويعتمد الاختيار السريري على الموضع والحساسية. (المحاضرة 10، الشريحة 31)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Which agent is listed for serious non-foodborne B. cereus infections and differs from routine supportive care for brief food poisoning?",
+      "options": [
+        "Cefazolin alone",
+        "Penicillin V alone",
+        "Ceftriaxone alone",
+        "Vancomycin"
+      ],
+      "answer": 3,
+      "explanation": "يذكر الدرس الفانكومايسين ضمن الخيارات للحالات الغازية الخطرة ويحتاج الاختيار الفعلي إلى تقييم متخصص. (المحاضرة 10، الشريحة 31)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "A patient with a mild, rapidly resolving B. cereus foodborne illness can tolerate fluids. What is the general management principle?",
+      "options": [
+        "Supportive care with attention to hydration",
+        "Long-term rheumatic fever prophylaxis",
+        "Routine antitoxin for diphtheria",
+        "Automatic prolonged intravenous antibiotics"
+      ],
+      "answer": 0,
+      "explanation": "العناية الداعمة وتعويض السوائل أساس تدبير معظم الحالات الغذائية الخفيفة، وتختلف عن معالجة العدوى الغازية. (المحاضرة 10، الشريحة 32)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "Which meal history is classically associated with the emetic syndrome in this lecture?",
+      "options": [
+        "Raw oysters associated with coastal illness",
+        "A meal of reef fish linked to sensory symptoms",
+        "Unpasteurized milk linked to pregnancy-related infection",
+        "A rice-based meal"
+      ],
+      "answer": 3,
+      "explanation": "تذكر المحاضرة أطباق الأرز مثالاً شائعاً في القصة الغذائية، لكن ذكر الوجبة وحده لا يؤكد المسبب. (المحاضرة 10، الشريحة 32)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "Why must a clinician distinguish B. cereus intoxication from invasive infection by the same species?",
+      "options": [
+        "Both always require identical treatment",
+        "The species name alone establishes severity",
+        "The affected site, urgency and treatment needs can differ greatly",
+        "Only the foodborne illness can involve the eye"
+      ],
+      "answer": 2,
+      "explanation": "قد تكون الأعراض الغذائية عابرة بينما تهدد الإصابة الغازية عضواً أو حياة المريض، فيختلف التقييم والعلاج. (المحاضرة 10، الشريحة 33)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which statement correctly distinguishes a capsule from an endospore in the chapter review?",
+      "options": [
+        "A capsule always develops into an independent daughter",
+        "A capsule is an external covering and an endospore is a dormant cellular form",
+        "Both terms describe genetic recombination",
+        "Both are ribosomal subunits"
+      ],
+      "answer": 1,
+      "explanation": "المحفظة غطاء خارجي للخلية بينما البوغ الداخلي بنية ساكنة للبقاء ولا يمثل الغطاء نفسه. (المحاضرة 10، الشريحة 35)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Two classmates attribute different causes to vomiting two hours after lunch. What most limits certainty from timing alone?",
+      "options": [
+        "The time is too short for any foodborne illness",
+        "Several foodborne intoxications can have overlapping onset times",
+        "All foodborne illnesses have identical symptoms",
+        "Every short illness is necessarily viral"
+      ],
+      "answer": 1,
+      "explanation": "تتداخل أزمنة البدء ولا سيما بين التسمم العنقودي والصورة القيئية للعصوية الشمعية، فتحتاج نسبة السبب لأدلة أخرى. (المحاضرة 10، الشريحة 36)",
+      "figure": "b-clock"
+    }
+  ]
+}

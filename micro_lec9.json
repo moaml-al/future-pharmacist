@@ -1,0 +1,809 @@
+{
+  "title": "Lec 9: Corynebacterium & Listeria",
+  "questions": [
+    {
+      "q": "Which pair belongs under non-spore-forming Gram-positive rods?",
+      "options": [
+        "Bacillus and Clostridium",
+        "Listeria and Bacillus",
+        "Staphylococcus and Streptococcus",
+        "Corynebacterium and Listeria"
+      ],
+      "answer": 3,
+      "explanation": "تجمع المحاضرة الوتديات والليستيريا ضمن العصيات الإيجابية الغرام غير المكوّنة للأبواغ. (المحاضرة 9، الشريحة 3)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "Why does the label Gram-positive alone fail to separate the organisms in this lecture from streptococci?",
+      "options": [
+        "Gram reaction is shared but cellular shape differs",
+        "All Gram-positive cells form endospores",
+        "All Gram-positive cells are round",
+        "Streptococci lack cell walls"
+      ],
+      "answer": 0,
+      "explanation": "تتشارك باللون في صبغة غرام بينما تكون العقديات مكورات وتكون الوتديات والليستيريا عصيات. (المحاضرة 9، الشريحة 4)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which property divides the four major Gram-positive rod genera into the two pairs emphasized in the classification?",
+      "options": [
+        "Presence of human ribosomes",
+        "Presence of a membrane-bound nucleus",
+        "Ability to make antibodies",
+        "Endospore formation"
+      ],
+      "answer": 3,
+      "explanation": "يقسم تكوين الأبواغ الأجناس الأربعة إلى زوج مكوّن للأبواغ وزوج غير مكوّن لها. (المحاضرة 9، الشريحة 5)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which non-spore-forming rod is particularly associated with foodborne invasive disease during pregnancy?",
+      "options": [
+        "Staphylococcus epidermidis",
+        "Corynebacterium diphtheriae",
+        "Streptococcus agalactiae",
+        "Listeria monocytogenes"
+      ],
+      "answer": 3,
+      "explanation": "تُعد الليستيريا المستوحدة من مسببات العدوى الغذائية ذات الأهمية الخاصة أثناء الحمل. (المحاضرة 9، الشريحة 6)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "What does the existence of toxigenic and nontoxigenic C. diphtheriae imply?",
+      "options": [
+        "Every carrier has myocarditis",
+        "Nontoxigenic organisms are a separate kingdom",
+        "Species identity alone does not establish toxin-mediated disease",
+        "Every strain causes a pseudomembrane"
+      ],
+      "answer": 2,
+      "explanation": "يفصل التصنيف بين هوية الجرثومة وبين ارتباطها بالمرض الذيفاني التقليدي. (المحاضرة 9، الشريحة 7)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "A textbook describes pleomorphic rods. What does pleomorphic mean?",
+      "options": [
+        "Formation of gametes",
+        "Obligate spore production",
+        "Variation in cell shape and size",
+        "Uniform spherical morphology"
+      ],
+      "answer": 2,
+      "explanation": "تعدد الأشكال يعني اختلاف هيئة العصيات وأبعادها ضمن النوع نفسه. (المحاضرة 9، الشريحة 8)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "What does an arrangement described as palisades resemble?",
+      "options": [
+        "Spherical cells in grape-like clusters",
+        "Adjacent rods aligned side by side",
+        "Free circular DNA molecules",
+        "Cocci in a long chain"
+      ],
+      "answer": 1,
+      "explanation": "يشبه الترتيب السياجي صفاً من العصيات المتجاورة كأعمدة السياج. (المحاضرة 9، الشريحة 8)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "What is the principal chemical material described in metachromatic granules?",
+      "options": [
+        "Inorganic polyphosphate",
+        "Cellulose",
+        "Glycogen exclusively",
+        "Hyaluronic acid"
+      ],
+      "answer": 0,
+      "explanation": "تتكون هذه الحبيبات من فوسفات غير عضوي مبلمر وترتبط بخزن الفوسفات. (المحاضرة 9، الشريحة 8)",
+      "figure": "b-granules"
+    },
+    {
+      "q": "How do polar granules affect the schematic appearance of a rod?",
+      "options": [
+        "They turn it into a branching fungus",
+        "They make it a chain of separate cocci",
+        "They give it a beaded outline",
+        "They indicate terminal endospores"
+      ],
+      "answer": 2,
+      "explanation": "قد تعطي الحبيبات القريبة من القطبين منظراً خرزياً ولا تمثل خلايا مستقلة أو أبواغاً. (المحاضرة 9، الشريحة 8)",
+      "figure": "b-granules"
+    },
+    {
+      "q": "A report uses the descriptive term diphtheroids. Which interpretation is most appropriate?",
+      "options": [
+        "Coryneform organisms may be commensals or opportunists",
+        "All such organisms are harmless in every host",
+        "The term proves circulating toxin",
+        "The patient necessarily has respiratory diphtheria"
+      ],
+      "answer": 0,
+      "explanation": "قد تكون العصيات الشبيهة بالوتديات من النبيت الطبيعي أو ممرضة انتهازية، ويتحدد معناها بحسب السياق. (المحاضرة 9، الشريحة 9)",
+      "figure": "b-hand"
+    },
+    {
+      "q": "Why is it inaccurate to use C. xerosis as the name for every diphtheroid?",
+      "options": [
+        "The descriptive group contains several species",
+        "It is the name of a viral family",
+        "All diphtheroids are identical to Listeria",
+        "The term refers only to cocci"
+      ],
+      "answer": 0,
+      "explanation": "الوتدية الجفافية مثال من مجموعة أوسع، ولا تختزل تسمية الوتديات الشبيهة في نوع واحد. (المحاضرة 9، الشريحة 9)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "What is the principal reservoir in the lecture’s discussion of classic C. diphtheriae infection?",
+      "options": [
+        "Cattle herds as the principal reservoir",
+        "Humans, including carriers",
+        "Soil as the principal reservoir",
+        "Freshwater fish as the principal reservoir"
+      ],
+      "answer": 1,
+      "explanation": "يشكل الإنسان المصاب أو الحامل المستودع الأساسي للوتدية الخناقية في السياق المدروس. (المحاضرة 9، الشريحة 10)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "Which public-health statement best fits respiratory diphtheria?",
+      "options": [
+        "Only symptomatic people can carry the organism",
+        "A normal-looking throat rules out carriage",
+        "It is exclusively a foodborne illness",
+        "Close contacts may require assessment even if initially well"
+      ],
+      "answer": 3,
+      "explanation": "إمكان الحمل البلعومي من دون أعراض يجعل تقييم المخالطين مهماً ضمن إجراءات الصحة العامة. (المحاضرة 9، الشريحة 10)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "Which pre-existing condition is relevant to the cutaneous form discussed?",
+      "options": [
+        "An area of disrupted skin",
+        "A normal cardiac valve",
+        "A congenital lens opacity",
+        "Isolated dental plaque"
+      ],
+      "answer": 0,
+      "explanation": "قد تصيب الوتدية الخناقية جرحاً أو آفة جلدية سابقة، وهذا يختلف عن الصورة التنفسية. (المحاضرة 9، الشريحة 10)",
+      "figure": "b-wound"
+    },
+    {
+      "q": "Which host cellular process is impaired in classic toxin-mediated diphtheria?",
+      "options": [
+        "DNA replication exclusively",
+        "Protein synthesis",
+        "Fat absorption in the intestine",
+        "Formation of circulating antibodies only"
+      ],
+      "answer": 1,
+      "explanation": "يرتبط الضرر الخلوي بتعطل صنع البروتين في الخلايا المصابة، ما يؤثر في وظائفها الحيوية. (المحاضرة 9، الشريحة 11)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "Which two organ systems deserve particular surveillance for delayed systemic effects of respiratory diphtheria?",
+      "options": [
+        "Lens and retina exclusively",
+        "Cardiac and nervous systems",
+        "Joints and teeth only",
+        "Skin and hair follicles only"
+      ],
+      "answer": 1,
+      "explanation": "تعد أذية القلب والأعصاب من أبرز المضاعفات الجهازية وقد تتأخر عن العلامات البلعومية. (المحاضرة 9، الشريحة 12)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Why might the same species name appear in reports of both classical toxin-mediated illness and uncomplicated carriage?",
+      "options": [
+        "All clinical differences reflect patient age alone",
+        "The capacity for toxin-associated disease can vary within a species",
+        "All colonization is invasive by definition",
+        "Carriage always entails airway obstruction"
+      ],
+      "answer": 1,
+      "explanation": "قد تختلف الصفات الوراثية ذات الصلة بالمرض بين السلالات، كما تتفاوت قابلية المضيف للإصابة. (المحاضرة 9، الشريحة 13)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "At what broad stage of protein production does impaired peptide-chain elongation occur?",
+      "options": [
+        "Chromosome segregation",
+        "Transcription",
+        "Translation",
+        "DNA repair"
+      ],
+      "answer": 2,
+      "explanation": "تجري استطالة السلسلة الببتيدية خلال ترجمة الرنا الرسول إلى بروتين على الريبوسوم. (المحاضرة 9، الشريحة 14)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "A child has low-grade fever and a firmly adherent gray pharyngeal membrane. Which syndrome is most concerning?",
+      "options": [
+        "Streptococcal impetigo",
+        "Scarlet fever",
+        "Respiratory diphtheria",
+        "Cutaneous diphtheria"
+      ],
+      "answer": 2,
+      "explanation": "الغشاء الرمادي الملتصق في البلعوم مع حرارة خفيفة علامة إنذار للخناق التنفسي ويستدعي تقييماً عاجلاً. (المحاضرة 9، الشريحة 15)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "What accounts for the pseudomembrane in classic respiratory diphtheria?",
+      "options": [
+        "A normal layer of keratin",
+        "An isolated blood clot from trauma",
+        "A loose collection of saliva alone",
+        "Fibrinous inflammation and mucosal necrosis"
+      ],
+      "answer": 3,
+      "explanation": "تشترك الأذية النسيجية والالتهاب الليفيني في تكوين غشاء كاذب شديد الالتصاق بالمخاطية. (المحاضرة 9، الشريحة 15)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "Why is forceful removal of a suspected diphtheritic membrane hazardous?",
+      "options": [
+        "It can cause bleeding from injured underlying tissue",
+        "It prevents any further airway swelling",
+        "It immediately reverses cardiac injury",
+        "It reveals an intact, avascular surface"
+      ],
+      "answer": 0,
+      "explanation": "يرتبط الغشاء بنسيج ملتهب وهش وقد ينزف عند العبث به، لذا يحتاج المريض إلى رعاية عاجلة مختصة. (المحاضرة 9، الشريحة 15)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "What explains the bull-neck appearance in severe respiratory diphtheria?",
+      "options": [
+        "Isolated thyroid enlargement",
+        "Cervical lymphadenopathy with marked soft-tissue edema",
+        "Paralysis of the legs",
+        "Permanent skeletal deformity"
+      ],
+      "answer": 1,
+      "explanation": "يسبب تضخم العقد اللمفية الرقبية مع الوذمة الشديدة امتلاء العنق وقد تتأثر سلامة مجرى الهواء. (المحاضرة 9، الشريحة 16)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "A patient with extensive neck swelling develops inspiratory stridor. Which immediate complication is most likely?",
+      "options": [
+        "Acute glomerulonephritis",
+        "Peripheral neuropathy",
+        "Upper airway obstruction",
+        "Myocarditis"
+      ],
+      "answer": 2,
+      "explanation": "الصوت الشهيقي الحاد مع تورم العنق يوحي بتضيق الطريق الهوائي العلوي، وهو خطر إسعافي. (المحاضرة 9، الشريحة 16)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "A new conduction disturbance occurs during diphtheria despite improvement in the throat. Which complication is most concerning?",
+      "options": [
+        "Acute glomerulonephritis",
+        "Upper airway obstruction",
+        "Myocarditis",
+        "Peripheral neuropathy"
+      ],
+      "answer": 2,
+      "explanation": "يمكن للأذية الذيفانية لعضلة القلب أن تسبب اضطراب النظم أو التوصيل بعد تحسن العلامات الموضعية. (المحاضرة 9، الشريحة 17)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Which finding is a systemic rather than local manifestation of diphtheria?",
+      "options": [
+        "Cardiac arrhythmia",
+        "Adherent tonsillar membrane",
+        "Cervical swelling alone",
+        "Local mucosal necrosis"
+      ],
+      "answer": 0,
+      "explanation": "يدل اضطراب النظم على أثر بعيد في القلب، أما الغشاء والتنخر الموضعي وتورم العنق فترتبط بالإصابة الموضعية والإقليمية. (المحاضرة 9، الشريحة 17)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Which antibody function best explains the purpose of circulating diphtheria antitoxin?",
+      "options": [
+        "Dissolution of a pseudomembrane",
+        "Neutralization of unbound toxin",
+        "Direct replacement of injured cardiac cells",
+        "Stimulation of bacterial cell division"
+      ],
+      "answer": 1,
+      "explanation": "ترتبط الأجسام المضادة بالذيفان الحر فتحيد أثره، ولا تعوض الخلايا التي أصيبت سابقاً. (المحاضرة 9، الشريحة 17)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "A chronic nonhealing wound has a membrane and little evidence of systemic toxicity. Which presentation of diphtheria is described?",
+      "options": [
+        "Cutaneous diphtheria",
+        "Respiratory diphtheria",
+        "Scarlet fever",
+        "Streptococcal impetigo"
+      ],
+      "answer": 0,
+      "explanation": "قد يظهر الخناق الجلدي كجرح مزمن مغطى بغشاء مع آثار جهازية محدودة. (المحاضرة 9، الشريحة 18)",
+      "figure": "b-wound"
+    },
+    {
+      "q": "Why are systemic manifestations often less prominent in localized cutaneous diphtheria?",
+      "options": [
+        "The patient necessarily has lifelong immunity",
+        "The skin contains no blood vessels",
+        "The cutaneous illness is always noninfectious",
+        "Systemic absorption of toxin is often limited"
+      ],
+      "answer": 3,
+      "explanation": "قد تكون كمية الذيفان الممتصة من الآفة الجلدية قليلة، فتخف المظاهر الجهازية في حالات كثيرة. (المحاضرة 9، الشريحة 18)",
+      "figure": "b-wound"
+    },
+    {
+      "q": "Weeks after a throat illness, a patient develops nasal speech, dysphagia and limb weakness. Which late complication fits?",
+      "options": [
+        "Acute glomerulonephritis",
+        "Upper airway obstruction",
+        "Peripheral neuropathy",
+        "Myocarditis"
+      ],
+      "answer": 2,
+      "explanation": "ضعف البلع والكلام والأطراف المتأخر يتماشى مع إصابة الأعصاب بعد الخناق. (المحاضرة 9، الشريحة 19)",
+      "figure": "b-neuro"
+    },
+    {
+      "q": "Why should low-grade fever not reassure a clinician faced with worsening dyspnea and an adherent throat membrane?",
+      "options": [
+        "Mechanical obstruction can become severe regardless of fever intensity",
+        "The membrane cannot affect the airway",
+        "Dyspnea proves a benign viral illness",
+        "Mild fever excludes bacterial infection"
+      ],
+      "answer": 0,
+      "explanation": "شدة انسداد مجرى الهواء لا تتناسب بالضرورة مع مقدار الحمى، وضيق التنفس علامة خطر. (المحاضرة 9، الشريحة 19)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "An image caption mentions metachromatic granules. Which conclusion does the image alone support?",
+      "options": [
+        "A specific treatment has succeeded",
+        "The patient has protective antibody levels",
+        "There are distinct intracellular inclusions",
+        "The patient has toxin-induced myocarditis"
+      ],
+      "answer": 2,
+      "explanation": "الصورة تبين بنى داخل خلوية ولا تكفي للحكم على الأذية الجهازية أو المناعة أو نجاح العلاج. (المحاضرة 9، الشريحة 20)",
+      "figure": "b-granules"
+    },
+    {
+      "q": "A historical report uses the terms gravis, mitis and intermedius. What do these terms denote here?",
+      "options": [
+        "Stages of heart failure",
+        "Three anatomical sites of infection",
+        "Three vaccine components",
+        "Biotypes of C. diphtheriae"
+      ],
+      "answer": 3,
+      "explanation": "هذه أسماء أنماط حيوية استعملت تاريخياً وليست درجات لشدة مرض المريض أو مواضع الإصابة. (المحاضرة 9، الشريحة 21)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "Why might public-health reference laboratory assessment be relevant when C. diphtheriae is reported?",
+      "options": [
+        "Species identity always proves toxin activity",
+        "Antitoxin is a routine screening stain",
+        "The clinical significance depends in part on toxigenicity",
+        "The species can never be carried without symptoms"
+      ],
+      "answer": 2,
+      "explanation": "يتطلب تفسير الحالة التمييز بين وجود الجرثومة والصفة الذيفانية، وهي مسألة تختص بها مختبرات مرجعية. (المحاضرة 9، الشريحة 22)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "Which broad immunologic principle underlies a precipitation reaction in the diagnostic overview?",
+      "options": [
+        "An antigen–antibody reaction",
+        "A measurement of red-cell size",
+        "A microscopic cell count",
+        "A test of drug metabolism"
+      ],
+      "answer": 0,
+      "explanation": "ينشأ الترسيب المناعي عند تفاعل مستضد ذائب مع أضداده النوعية، وهو مبدأ يختلف عن العد المجهري. (المحاضرة 9، الشريحة 23)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "Why is early specialist-directed antitoxin treatment important in suspected respiratory diphtheria?",
+      "options": [
+        "It replaces the need for airway assessment",
+        "It acts only after symptoms have completely resolved",
+        "Antitoxin cannot reliably reverse toxin effects already established inside cells",
+        "It reverses every late neurologic deficit immediately"
+      ],
+      "answer": 2,
+      "explanation": "يحيّد مضاد الذيفان الجزء الحر، لذلك قد يسمح التأخير بارتباط المزيد منه بالأنسجة وحدوث أذية لا يعكسها المضاد. (المحاضرة 9، الشريحة 24)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "What distinguishes the purpose of antibiotics from that of antitoxin in respiratory diphtheria?",
+      "options": [
+        "Antibiotics target the bacteria while antitoxin neutralizes free toxin",
+        "Both solely repair injured nerves",
+        "Antitoxin eliminates all bacterial carriage by itself",
+        "Antibiotics provide lifelong active immunity"
+      ],
+      "answer": 0,
+      "explanation": "تستهدف المضادات الجرثومة وتحد من انتقالها بينما يحيّد مضاد الذيفان الذيفان الحر، ولكل منهما دور مختلف. (المحاضرة 9، الشريحة 24)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Which vaccine component targets diphtheria in DTaP?",
+      "options": [
+        "Human antitoxin antibodies",
+        "Diphtheria toxoid",
+        "Purified bacterial ribosomes",
+        "Live virulent bacteria"
+      ],
+      "answer": 1,
+      "explanation": "يستعمل اللقاح ذوفاناً معطلاً يحتفظ بالقدرة على تحفيز المناعة الواقية. (المحاضرة 9، الشريحة 25)",
+      "figure": "b-vaccine"
+    },
+    {
+      "q": "What does the lowercase a in DTaP signify?",
+      "options": [
+        "Attenuated tetanus bacteria",
+        "Acellular pertussis",
+        "Active diphtheria toxin",
+        "Antibody infusion"
+      ],
+      "answer": 1,
+      "explanation": "يشير الحرف الصغير إلى مكوّن السعال الديكي اللاخلوي مع ذوفاني الخناق والكزاز. (المحاضرة 9، الشريحة 25)",
+      "figure": "b-vaccine"
+    },
+    {
+      "q": "Why can vaccinated people still sometimes carry C. diphtheriae?",
+      "options": [
+        "Carriage always proves severe vaccine failure",
+        "Protection against toxin-mediated disease need not provide sterilizing mucosal immunity",
+        "Vaccination supplies no immune memory",
+        "The vaccine contains only antibiotics"
+      ],
+      "answer": 1,
+      "explanation": "يهدف الذوفان أساساً إلى منع المرض الذيفاني وقد لا يمنع كل حمل بلعومي للجرثومة. (المحاضرة 9، الشريحة 25)",
+      "figure": "b-vaccine"
+    },
+    {
+      "q": "What structural feature distinguishes Listeria from group B streptococci despite their overlapping neonatal presentations?",
+      "options": [
+        "Only group B streptococci are Gram positive",
+        "Listeria is an enveloped virus",
+        "Only Listeria lacks a nucleus",
+        "Listeria consists of short rods rather than cocci"
+      ],
+      "answer": 3,
+      "explanation": "قد يتشابه المرض عند الوليد لكن الليستيريا عصيات قصيرة والعقديات مكورات. (المحاضرة 9، الشريحة 26)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "Which statement best fits the ecology of L. monocytogenes?",
+      "options": [
+        "Animal and environmental reservoirs can contribute to food contamination",
+        "It occurs only in cardiac tissue",
+        "Humans are its only reservoir",
+        "Food has no role in transmission"
+      ],
+      "answer": 0,
+      "explanation": "قد توجد الليستيريا في الحيوان والبيئة وتصل إلى الإنسان عبر طعام ملوث. (المحاضرة 9، الشريحة 26)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "What does tumbling refer to in a general description of Listeria?",
+      "options": [
+        "Formation of an endospore",
+        "A form of antibody binding",
+        "A characteristic pattern of bacterial movement",
+        "A pattern of human muscle weakness"
+      ],
+      "answer": 2,
+      "explanation": "تصف الكلمة حركة تقلبية للجرثومة ولا تشير إلى عرض عصبي عند المريض. (المحاضرة 9، الشريحة 27)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "Which exposure belongs in a food history for suspected listeriosis?",
+      "options": [
+        "Recent exposure to a patient with scarlet fever",
+        "A dental filling alone",
+        "A new heart valve alone",
+        "Unpasteurized dairy or contaminated ready-to-eat food"
+      ],
+      "answer": 3,
+      "explanation": "تشمل المصادر المحتملة الألبان غير المبسترة وبعض الأطعمة الجاهزة الملوثة. (المحاضرة 9، الشريحة 28)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "Which form of listeriosis best fits diarrhea, abdominal cramps and fever without evidence of invasive disease?",
+      "options": [
+        "Meningitis",
+        "Bacteremia",
+        "Febrile gastroenteritis",
+        "Placental infection"
+      ],
+      "answer": 2,
+      "explanation": "يرجح الإسهال مع الحمى والمغص من دون علامات غزو جهازي صورة التهاب المعدة والأمعاء الحموي. (المحاضرة 9، الشريحة 28)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Fever, severe headache and neck stiffness in an older immunocompromised adult raise concern for which manifestation?",
+      "options": [
+        "Meningitis",
+        "Bacteremia",
+        "Febrile gastroenteritis",
+        "Placental infection"
+      ],
+      "answer": 0,
+      "explanation": "علامات تهيج السحايا مع الحمى تثير الاشتباه بالتهاب السحايا، وتدخل الليستيريا ضمن الاحتمالات في هذه الفئة. (المحاضرة 9، الشريحة 28)",
+      "figure": "b-brain"
+    },
+    {
+      "q": "Which site explains how mild maternal listeriosis can have a disproportionately serious fetal outcome?",
+      "options": [
+        "Placental infection",
+        "Meningitis",
+        "Bacteremia",
+        "Febrile gastroenteritis"
+      ],
+      "answer": 0,
+      "explanation": "قد تصاب المشيمة وينتقل المرض إلى الجنين رغم قلة الأعراض لدى الأم. (المحاضرة 9، الشريحة 28)",
+      "figure": "b-placenta"
+    },
+    {
+      "q": "Which term specifically denotes bacteria in the bloodstream without by itself establishing sepsis-related organ dysfunction?",
+      "options": [
+        "Febrile gastroenteritis",
+        "Meningitis",
+        "Bacteremia",
+        "Placental infection"
+      ],
+      "answer": 2,
+      "explanation": "تجرثم الدم يعني وجود البكتيريا في الدوران، أما الإنتان السريري فيرتبط بخلل وظيفي للأعضاء نتيجة العدوى. (المحاضرة 9، الشريحة 28)",
+      "figure": "b-blood"
+    },
+    {
+      "q": "Why is refrigeration alone insufficient evidence that a recalled ready-to-eat food is safe from Listeria?",
+      "options": [
+        "Refrigeration does not reliably eliminate Listeria",
+        "All cold foods are sterile by definition",
+        "Cold storage neutralizes every foodborne pathogen",
+        "Refrigeration prevents all cross-contamination"
+      ],
+      "answer": 0,
+      "explanation": "قد تبقى الليستيريا في الأغذية المبردة فلا يلغي التبريد الحاجة للالتزام بتحذيرات سحب الأغذية. (المحاضرة 9، الشريحة 29)",
+      "figure": "b-fridge"
+    },
+    {
+      "q": "A chilled ready-to-eat product looks and smells normal but is under an official Listeria recall. Which conclusion is sound?",
+      "options": [
+        "Normal appearance cannot establish microbiological safety",
+        "Only visible mold matters",
+        "Packaging guarantees the absence of pathogens",
+        "Odor excludes contamination"
+      ],
+      "answer": 0,
+      "explanation": "لا تكشف الحواس التلوث الجرثومي دائماً، لذلك تُتبع إرشادات السحب الرسمية حتى مع المظهر الطبيعي. (المحاضرة 9، الشريحة 29)",
+      "figure": "b-fridge"
+    },
+    {
+      "q": "Why is impaired T-cell function relevant to the risk of invasive listeriosis?",
+      "options": [
+        "T cells are required for milk pasteurization",
+        "All T cells are red blood cells",
+        "Cell-mediated immunity contributes to control of intracellular infection",
+        "Listeria is controlled only by gastric acid"
+      ],
+      "answer": 2,
+      "explanation": "لدفاعات المناعة الخلوية دور مهم في احتواء الممرضات القادرة على العيش داخل الخلايا. (المحاضرة 9، الشريحة 30)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "Why can a history of products from apparently healthy animals still be relevant?",
+      "options": [
+        "A healthy appearance proves pasteurization",
+        "Animal-derived foods are always sterile",
+        "Only visibly ill animals can be carriers",
+        "Animals may carry the organism without obvious illness"
+      ],
+      "answer": 3,
+      "explanation": "قد يوجد حمل جرثومي عند حيوانات تبدو سليمة، فلا يكفي مظهر الحيوان للحكم على سلامة الطعام. (المحاضرة 9، الشريحة 30)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "What does facultative intracellular mean in the context of Listeria?",
+      "options": [
+        "It is confined to red blood cells",
+        "It survives only outside host cells",
+        "It depends absolutely on a living host cell for replication",
+        "It can live inside host cells without being restricted to them"
+      ],
+      "answer": 3,
+      "explanation": "تعني الصفة إمكان العيش داخل الخلية وخارجها، بخلاف الاعتماد المطلق على داخل الخلايا. (المحاضرة 9، الشريحة 31)",
+      "figure": "b-cell"
+    },
+    {
+      "q": "Which organ system is the usual portal of entry in foodborne listeriosis?",
+      "options": [
+        "Gastrointestinal tract",
+        "Middle ear",
+        "Synovial cavity",
+        "Urinary tract"
+      ],
+      "answer": 0,
+      "explanation": "يصل العامل عبر الطعام الملوث إلى السبيل الهضمي قبل احتمال ظهور إصابة جهازية. (المحاضرة 9، الشريحة 31)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Which host structure contains the actin filaments mentioned in the lecture?",
+      "options": [
+        "Nuclear genome",
+        "Extracellular antibody coat",
+        "Bacterial capsule",
+        "Cytoskeleton"
+      ],
+      "answer": 3,
+      "explanation": "الأكتين بروتين من مكونات الهيكل الخلوي للمضيف ويسهم في تنظيم شكل الخلية وحركتها. (المحاضرة 9، الشريحة 32)",
+      "figure": "b-cell"
+    },
+    {
+      "q": "What does congenital transmission imply in a maternal–fetal history?",
+      "options": [
+        "Infection was acquired only in the school years",
+        "The disorder must be genetically inherited",
+        "The mother must have had severe meningitis",
+        "Infection has been acquired before birth"
+      ],
+      "answer": 3,
+      "explanation": "يمكن أن تنتقل العدوى للجنين قبل الولادة، وكلمة خلقي لا تعني بالضرورة مرضاً وراثياً. (المحاضرة 9، الشريحة 32)",
+      "figure": "b-placenta"
+    },
+    {
+      "q": "A pregnant patient has only an influenza-like illness. Which outcome remains possible in maternal listeriosis?",
+      "options": [
+        "No fetal consequences are possible",
+        "Only maternal skin disease",
+        "Preterm delivery or fetal loss",
+        "Permanent fetal immunity in every case"
+      ],
+      "answer": 2,
+      "explanation": "قد تكون أعراض الأم بسيطة مع إمكان إصابة المشيمة والجنين وحدوث ولادة مبكرة أو فقد الحمل. (المحاضرة 9، الشريحة 33)",
+      "figure": "b-placenta"
+    },
+    {
+      "q": "How can neonatal listeriosis involve both blood and meninges?",
+      "options": [
+        "Meningeal infection always excludes bacteremia",
+        "The two sites require unrelated organisms",
+        "Bloodstream infection can precede meningeal involvement",
+        "The meninges are part of the intestine"
+      ],
+      "answer": 2,
+      "explanation": "يمكن أن تصل الجرثومة من الدم إلى السحايا، لذلك قد يترافق تجرثم الدم والتهاب السحايا عند الوليد. (المحاضرة 9، الشريحة 33)",
+      "figure": "b-baby"
+    },
+    {
+      "q": "Which medical history most strongly increases concern for invasive listeriosis after a foodborne exposure?",
+      "options": [
+        "Healed ankle sprain",
+        "Organ transplantation with immunosuppressive therapy",
+        "Corrected refractive error",
+        "An uncomplicated dental filling"
+      ],
+      "answer": 1,
+      "explanation": "تضعف المعالجة المثبطة للمناعة بعد الزرع دفاعات مهمة للسيطرة على الليستيريا. (المحاضرة 9، الشريحة 33)",
+      "figure": "b-target"
+    },
+    {
+      "q": "A neonate has sepsis after a maternal febrile gastrointestinal illness. The report describes a short Gram-positive rod linked to foodborne disease. Which organism fits best?",
+      "options": [
+        "Corynebacterium diphtheriae",
+        "Listeria monocytogenes",
+        "Staphylococcus epidermidis",
+        "Streptococcus agalactiae"
+      ],
+      "answer": 1,
+      "explanation": "تجمع الليستيريا بين التعرض الغذائي لدى الأم وشكل العصيات القصيرة وإمكان حدوث إنتان الوليد. (المحاضرة 9، الشريحة 33)",
+      "figure": "b-baby"
+    },
+    {
+      "q": "Which symptom pattern most closely matches the lecture’s description of listerial gastroenteritis?",
+      "options": [
+        "Persistent stridor with a gray membrane",
+        "An isolated purulent joint effusion",
+        "Isolated vomiting without fever or cramps",
+        "Watery diarrhea, fever, myalgia and little vomiting"
+      ],
+      "answer": 3,
+      "explanation": "يغلب الإسهال المائي مع الحمى والآلام العضلية والمغص، ويكون القيء أقل بروزاً في الصورة المذكورة. (المحاضرة 9، الشريحة 34)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Which feature favors a febrile intestinal infection over a typical abrupt emetic food intoxication?",
+      "options": [
+        "Complete recovery immediately after one emesis",
+        "Prominent fever and myalgias accompanying diarrhea",
+        "Absence of systemic symptoms",
+        "Vomiting as the only symptom in the first hours"
+      ],
+      "answer": 1,
+      "explanation": "ترجح الحمى والأعراض العامة مع الإسهال صورة التهابية، ولا تكفي وحدها لتحديد نوع الجرثومة. (المحاضرة 9، الشريحة 34)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "Why is dismissing every diphtheroid-like rod in a clinically significant specimen a diagnostic pitfall?",
+      "options": [
+        "Every such finding proves respiratory diphtheria",
+        "Listeria may resemble coryneform organisms",
+        "All Gram-positive rods are contaminants",
+        "Listeria is always a Gram-negative coccus"
+      ],
+      "answer": 1,
+      "explanation": "قد تشبه الليستيريا بعض الوتديات شكلياً، لذلك تفسر النتيجة مع موضع الإصابة وعوامل خطورة المريض. (المحاضرة 9، الشريحة 35)",
+      "figure": "b-rods"
+    },
+    {
+      "q": "Which beta-lactam listed in the lecture is a usual backbone of treatment for invasive listeriosis?",
+      "options": [
+        "Cefotaxime",
+        "Ceftriaxone",
+        "Cefazolin",
+        "Ampicillin"
+      ],
+      "answer": 3,
+      "explanation": "الأمبيسيلين أساس شائع لعلاج العدوى الغازية بالليستيريا ويحدد الفريق المختص الخطة بحسب الحالة. (المحاضرة 9، الشريحة 36)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Which agent mentioned in the lecture can be considered as an alternative for invasive listeriosis when an appropriate beta-lactam cannot be used?",
+      "options": [
+        "Metronidazole alone",
+        "Trimethoprim–sulfamethoxazole",
+        "Ceftriaxone alone",
+        "Oral vancomycin alone"
+      ],
+      "answer": 1,
+      "explanation": "قد يُستخدم تريميثوبريم مع سلفاميثوكسازول بديلاً في حالات مختارة بعد تقييم الموانع وعوامل المريض. (المحاضرة 9، الشريحة 36)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Why should uncomplicated self-limited intestinal illness in a healthy adult be distinguished from invasive listeriosis?",
+      "options": [
+        "Invasive disease resolves with food avoidance alone",
+        "Meningitis is a mild intestinal symptom",
+        "Both always require identical management",
+        "The latter requires urgent assessment and targeted systemic treatment"
+      ],
+      "answer": 3,
+      "explanation": "قد تكفي الرعاية الداعمة للحالة المعوية الخفيفة عند سليم المناعة، بينما تتطلب إصابة الدم أو السحايا علاجاً عاجلاً. (المحاضرة 9، الشريحة 36)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Which prevention measure is particularly relevant during pregnancy given the absence of a routine human Listeria vaccine?",
+      "options": [
+        "Rely on DTaP for Listeria protection",
+        "Choose pasteurized dairy products and follow food-safety advice",
+        "Assume refrigeration eliminates every risk",
+        "Use appearance alone to judge food safety"
+      ],
+      "answer": 1,
+      "explanation": "يقلل اختيار الألبان المبسترة والالتزام بسلامة الغذاء التعرض، ولا يوجد لقاح بشري روتيني لليستيريا. (المحاضرة 9، الشريحة 37)",
+      "figure": "b-vaccine"
+    },
+    {
+      "q": "Which pairing best separates the two main illnesses in this lecture?",
+      "options": [
+        "Neonatal foodborne meningitis with diphtheria, bull neck with listeriosis",
+        "Rheumatic fever with diphtheria, tetanus with listeriosis",
+        "Scarlet fever with diphtheria, dental plaque with listeriosis",
+        "Adherent pharyngeal membrane with diphtheria, foodborne maternal–fetal disease with listeriosis"
+      ],
+      "answer": 3,
+      "explanation": "الغشاء البلعومي الملتصق علامة تقليدية للخناق، بينما تبرز العدوى الغذائية التي تهدد الحمل في الليستيريا. (المحاضرة 9، الشريحة 38)",
+      "figure": "b-branch"
+    }
+  ]
+}

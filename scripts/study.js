@@ -14,7 +14,7 @@ const subjectInfo = {
   physiology: ['Physiology', 'فسلجة فسيولوجيا'],
   physical_pharmacy: ['Physical Pharmacy', 'فيزياء صيدلانية فيزيا'],
   organic_chemistry: ['Organic Chemistry', 'كيمياء عضوية اوركانك اورغانيك'],
-  microbiology: ['Medical Microbiology', 'مايكرو ميكرو احياء مجهرية']
+  microbiology: ['Medical Microbiology', 'مايكرو ميكرو مايكروبيولوجي احياء مجهرية']
 };
 
 // Search in either language without changing the titles supplied by the catalog.
@@ -50,6 +50,12 @@ const synonyms = [
   [/growth/i, 'نمو النمو'],
   [/genetics/i, 'وراثة الوراثة طفرات'],
   [/rdna/i, 'حمض نووي نقل'],
+  [/reproduction & spores/i, 'تكاثر بكتيري انشطار تبرعم تجزؤ أبواغ تبوغ إنبات إعادة تركيب وراثي fission sporulation germination recombination'],
+  [/sterilization/i, 'تعقيم تطهير تنظيف مطهرات علاج كيميائي مضادات حيوية disinfection antisepsis antibiotics MIC MBC'],
+  [/staphylococci/i, 'المكورات الموجبة عنقوديات عقديات عنقودية عقدية معوية staphylococcus streptococcus enterococcus MRSA GAS GBS'],
+  [/corynebacterium/i, 'عصيات غير مكونة للأبواغ وتديات خناق دفتيريا دفتريا لستيريا ليستيريا diphtheria listeriosis'],
+  [/^Lec 10: Bacillus/i, 'عصيات مكونة للأبواغ باسيلس جمرة خبيثة تسمم غذائي anthrax anthracis cereus food poisoning'],
+  [/clinical cases: microbiology/i, 'تطبيقية مراجعة'],
   [/سريرية|تطبيقات|تطبيقية/, 'سريري تطبيقي clinical applied']
 ];
 const paths = {
@@ -203,7 +209,7 @@ function fetchQuiz(entry) {
 async function checkShell() {
   if (!('serviceWorker' in navigator)) return false;
   const sw = navigator.serviceWorker;
-  const workerUrl = new URL('./sw.js?v=7', document.baseURI).href;
+  const workerUrl = new URL('./sw.js?v=8', document.baseURI).href;
   const registration = await sw.register(workerUrl, { updateViaCache:'none' })
     .catch(() => sw.getRegistration());
   const worker = registration?.installing || registration?.waiting || registration?.active;
@@ -389,7 +395,7 @@ function renderResults() {
     const rows = s.files.map((f,i) => {
       const number = f.title.match(/^(?:Ch \d+ · )?Lec (\d+)/i)?.[1] || '';
       const aliases = synonyms.filter(([pattern]) => pattern.test(f.title)).map(([,text]) => text).join(' ');
-      const order = ['', 'الاولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'الثامنة'][number] || '';
+      const order = ['', 'الاولى', 'الثانية', 'الثالثة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'الثامنة', 'التاسعة', 'العاشرة'][number] || '';
       return matches(`${subjectName} ${f.title} ${aliases} ${number ? 'محاضرة ' + number + ' ' + order : ''}`) ? lectureRow(f,i) : '';
     }).join('');
     if (rows) groups.push(`<div class="result-group" data-subject="${esc(s.id)}">
@@ -573,7 +579,7 @@ function updateScore() {
 // Keep calculations such as 100 − 91 = 9 in reading order inside an Arabic explanation.
 function explanationText(q) {
   const safe = esc(q.exp);
-  if (!q.figure?.startsWith('p-')) return safe;
+  if (!/^[pb]-/.test(q.figure)) return safe;
   return safe.replace(/[^\u0600-\u06ff]+/g, part => {
     const formula = part.trim().replace(/\.$/, '');
     if (!/[\dA-Za-zπρ]/.test(formula) || !/[=÷×−+\/√^≈⁻]/.test(formula)) return part;

@@ -196,6 +196,36 @@
           "file": "micro_lec5.json",
           "title": "Lec 5: rDNA Technology & Transduction",
           "count": 76
+        },
+        {
+          "file": "micro_lec6.json",
+          "title": "Lec 6: Bacterial Reproduction & Spores",
+          "count": 69
+        },
+        {
+          "file": "micro_lec7.json",
+          "title": "Lec 7: Sterilization & Chemotherapy",
+          "count": 76
+        },
+        {
+          "file": "micro_lec8.json",
+          "title": "Lec 8: Staphylococci & Streptococci",
+          "count": 84
+        },
+        {
+          "file": "micro_lec9.json",
+          "title": "Lec 9: Corynebacterium & Listeria",
+          "count": 67
+        },
+        {
+          "file": "micro_lec10.json",
+          "title": "Lec 10: Bacillus & Clinical Syndromes",
+          "count": 65
+        },
+        {
+          "file": "micro_clinical.json",
+          "title": "Clinical Cases: Microbiology (Lec 6–10)",
+          "count": 39
         }
       ]
     }

@@ -1,0 +1,833 @@
+{
+  "title": "Lec 6: Bacterial Reproduction & Spores",
+  "questions": [
+    {
+      "q": "Who is credited with observing bacteria in 1676 in the historical account?",
+      "options": [
+        "Antonie van Leeuwenhoek",
+        "Robert Koch",
+        "Louis Pasteur",
+        "Paul Ehrlich"
+      ],
+      "answer": 0,
+      "explanation": "تعود مشاهدات البكتيريا المجهرية المبكرة سنة 1676 إلى أنطوني فان ليفينهوك. (المحاضرة 6، الشريحة 3)",
+      "figure": "b-history"
+    },
+    {
+      "q": "In the historical five-kingdom scheme, which kingdom included bacteria?",
+      "options": [
+        "Monera",
+        "Protista",
+        "Plantae",
+        "Fungi"
+      ],
+      "answer": 0,
+      "explanation": "جمع التصنيف الخماسي القديم بدائيات النوى ضمن مملكة مونيرا، وتختلف عنه التصنيفات الحديثة. (المحاضرة 6، الشريحة 3)",
+      "figure": "b-history"
+    },
+    {
+      "q": "A lineage doubles in number without receiving external DNA. Which inference is strongest?",
+      "options": [
+        "Two parents contributed equally to each cell",
+        "Recombination must precede every division",
+        "Asexual multiplication can account for the increase",
+        "The increase proves a new allele appeared"
+      ],
+      "answer": 2,
+      "explanation": "يكفي انقسام الخلية الأم لزيادة العدد، ولا يشترط اكتساب مادة وراثية جديدة. (المحاضرة 6، الشريحة 4)",
+      "figure": "b-twin"
+    },
+    {
+      "q": "Which outcome distinguishes successful genetic recombination from simple clonal expansion?",
+      "options": [
+        "A reversible change in gene expression",
+        "An increase in the number of identical copies",
+        "An increase in biomass without a change in alleles",
+        "A novel combination of inherited sequences"
+      ],
+      "answer": 3,
+      "explanation": "تعيد عملية التأشيب جمع تسلسلات وراثية بتوليفة جديدة، وقد يحدث ذلك دون زيادة فورية بالعدد. (المحاضرة 6، الشريحة 4)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "Which event could introduce a heritable sequence difference between descendants of a single clone?",
+      "options": [
+        "Separation of two genetically identical daughter cells",
+        "Mutations can arise during later divisions",
+        "Ordinary partitioning of identical DNA copies",
+        "Transient changes in cell volume"
+      ],
+      "answer": 1,
+      "explanation": "الأصل الوراثي واحد لكن احتمال حدوث طفرات أثناء الانقسامات اللاحقة يبقى قائماً. (المحاضرة 6، الشريحة 4)",
+      "figure": "b-twin"
+    },
+    {
+      "q": "Why is the lecture’s term sexual reproduction potentially misleading for bacterial gene exchange?",
+      "options": [
+        "Genetic exchange need not produce an additional cell",
+        "Gametes fuse to form a bacterial zygote",
+        "Exchange occurs only in multicellular organisms",
+        "Every exchange creates exactly two daughters"
+      ],
+      "answer": 0,
+      "explanation": "يقصد به هنا تبادل المادة الوراثية، وهو يختلف عن اتحاد الأمشاج ولا يفرض زيادة عدد الخلايا. (المحاضرة 6، الشريحة 4)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "Two identical daughter cells each have a full genome. Relative to their parent, what has changed most directly?",
+      "options": [
+        "Ploidy of each daughter necessarily",
+        "Cell number",
+        "Number of parental lineages",
+        "Number of distinct genotypes necessarily"
+      ],
+      "answer": 1,
+      "explanation": "نتجت خليتان من سلف واحد ويمكن أن يبقى النمط الوراثي واحداً إذا لم تحدث طفرة. (المحاضرة 6، الشريحة 4)",
+      "figure": "b-twin"
+    },
+    {
+      "q": "Which set contains only vegetative modes of bacterial reproduction in the lecture?",
+      "options": [
+        "Fragmentation, transduction and fission",
+        "Fission, transformation and budding",
+        "Fission, budding and fragmentation",
+        "Budding, conjugation and transduction"
+      ],
+      "answer": 2,
+      "explanation": "الانشطار والتبرعم والتجزؤ طرق تكاثر خضري، بينما تندرج المصطلحات الأخرى ضمن انتقال المادة الوراثية. (المحاضرة 6، الشريحة 5)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which member of the list belongs with genetic exchange instead of the three vegetative modes?",
+      "options": [
+        "Fragmentation",
+        "Conjugation",
+        "Budding",
+        "Binary fission"
+      ],
+      "answer": 1,
+      "explanation": "الاقتران وسيلة تبادل وراثي بين الخلايا، أما الطرق الخضرية فتعطي أفراداً جدداً. (المحاضرة 6، الشريحة 5)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which term describes genetic change associated with uptake of free extracellular DNA?",
+      "options": [
+        "Transduction",
+        "Transformation",
+        "Conjugation",
+        "Binary fission"
+      ],
+      "answer": 1,
+      "explanation": "التحول يرتبط بالمادة الوراثية الحرة خارج الخلية، بخلاف النقل بالعاثية أو الاقتران. (المحاضرة 6، الشريحة 6)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "Which class of genetic exchange is defined by the involvement of a bacteriophage?",
+      "options": [
+        "Transduction",
+        "Conjugation",
+        "Binary fission",
+        "Transformation"
+      ],
+      "answer": 0,
+      "explanation": "النقل بالعاثيات هو انتقال مادة وراثية بوساطة فيروس يصيب البكتيريا. (المحاضرة 6، الشريحة 6)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "A genetics case describes DNA transfer by direct contact between donor and recipient without a viral intermediary. Which term fits this exchange?",
+      "options": [
+        "Conjugation",
+        "Transformation",
+        "Binary fission",
+        "Transduction"
+      ],
+      "answer": 0,
+      "explanation": "يميز الاتصال بين المانح والمستقبل الاقتران عن الانتقال بوساطة العاثيات. (المحاضرة 6، الشريحة 6)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "Which pair differs primarily in whether the transferred DNA is free or phage-associated?",
+      "options": [
+        "Fission and budding",
+        "Transformation and transduction",
+        "Budding and conjugation",
+        "Fragmentation and fission"
+      ],
+      "answer": 1,
+      "explanation": "في التحول يكون الحمض النووي حراً خارج الخلية، بينما يرتبط النقل بالعاثيات بناقل فيروسي. (المحاضرة 6، الشريحة 6)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "Which process partitions a single bacterial cell into two approximately equal daughters?",
+      "options": [
+        "Fragmentation",
+        "Conjugation",
+        "Budding",
+        "Binary fission"
+      ],
+      "answer": 3,
+      "explanation": "يتكون حاجز يقسم الخلية الأم عادة إلى بنتين متقاربتين بالحجم في الانشطار الثنائي. (المحاضرة 6، الشريحة 7)",
+      "figure": "b-split"
+    },
+    {
+      "q": "In a schematic of binary fission, what is the cross-wall between daughter compartments called?",
+      "options": [
+        "Exosporium",
+        "Capsule",
+        "Septum",
+        "Cortex"
+      ],
+      "answer": 2,
+      "explanation": "الحاجز العرضي (Septum) يفصل حجرتي الخليتين البنتين. (المحاضرة 6، الشريحة 7)",
+      "figure": "b-split"
+    },
+    {
+      "q": "If chromosomes replicate but fail to segregate, which outcome of normal fission is most directly threatened?",
+      "options": [
+        "Attachment of a phage to the cell",
+        "Presence of a capsule around the parent",
+        "Formation of new alleles by recombination",
+        "Inheritance of a complete genome by each daughter"
+      ],
+      "answer": 3,
+      "explanation": "يضمن افتراق النسختين وصول مادة وراثية كاملة إلى كل خلية بنت. (المحاضرة 6، الشريحة 7)",
+      "figure": "b-split"
+    },
+    {
+      "q": "Which event alone is insufficient evidence that cytokinesis has finished?",
+      "options": [
+        "Separation into two individual daughters",
+        "Physical separation of the daughter cytoplasms",
+        "Completion of division into two cells",
+        "Replication of the chromosome"
+      ],
+      "answer": 3,
+      "explanation": "يتضاعف الصبغي قبل اكتمال انقسام السيتوبلازم، لذلك لا يكفي رصد نسختين لإثبات اكتمال الانقسام. (المحاضرة 6، الشريحة 7)",
+      "figure": "b-twin"
+    },
+    {
+      "q": "Which comparison is accurate for typical binary fission and mitosis in a human cell?",
+      "options": [
+        "Both require fusion of two haploid cells",
+        "Only fission distributes DNA",
+        "Both distribute DNA but only the latter involves division of a true nucleus",
+        "Both require a nuclear envelope around the bacterial chromosome"
+      ],
+      "answer": 2,
+      "explanation": "توزع العمليتان المادة الوراثية، لكن البكتيريا لا تملك نواة محاطة بغشاء لتنقسم انقساماً نووياً. (المحاضرة 6، الشريحة 7)",
+      "figure": "b-split"
+    },
+    {
+      "q": "A smaller cellular outgrowth enlarges at one pole of a larger cell. Which process best explains the asymmetry?",
+      "options": [
+        "Conjugation",
+        "Binary fission",
+        "Budding",
+        "Fragmentation"
+      ],
+      "answer": 2,
+      "explanation": "ينمو البرعم من أحد طرفي الأم فيظهر اختلاف الحجم في البداية مقارنة بالانشطار المتناظر. (المحاضرة 6، الشريحة 8)",
+      "figure": "b-bud"
+    },
+    {
+      "q": "Which feature of a bacterial bud best explains its ability to become an independent daughter?",
+      "options": [
+        "It lacks cytoplasm",
+        "It remains attached permanently",
+        "It inherits a genome copy",
+        "It receives only cell wall material"
+      ],
+      "answer": 2,
+      "explanation": "امتلاك نسخة من الجينوم ضروري لتولي الخلية الجديدة وظائفها بعد انفصالها. (المحاضرة 6، الشريحة 8)",
+      "figure": "b-bud"
+    },
+    {
+      "q": "A mother cell retains its outline while a smaller daughter separates. Which feature distinguishes this from typical binary fission?",
+      "options": [
+        "Formation of many equivalent fragments",
+        "Unequal initial partition of cell mass",
+        "Obligatory genetic recombination",
+        "Absence of any DNA replication"
+      ],
+      "answer": 1,
+      "explanation": "تنشأ البنت كجزء أصغر من الأم في التبرعم، بينما يكون التقسيم أقرب للتساوي في الانشطار. (المحاضرة 6، الشريحة 8)",
+      "figure": "b-bud"
+    },
+    {
+      "q": "In the model described, several small units arise by compartmentalization of a parent body. What is the process?",
+      "options": [
+        "Fragmentation",
+        "Budding",
+        "Binary fission",
+        "Conjugation"
+      ],
+      "answer": 0,
+      "explanation": "يعطي التجزؤ وحدات متعددة نتيجة تقسيم جسم الخلية إلى أجزاء. (المحاضرة 6، الشريحة 9)",
+      "figure": "b-fragments"
+    },
+    {
+      "q": "What name does the lecture give to the small bodies resulting from fragmentation?",
+      "options": [
+        "Gonidia",
+        "Forespores",
+        "Gametes",
+        "Plasmids"
+      ],
+      "answer": 0,
+      "explanation": "تسمي المحاضرة النواتج الصغيرة للتجزؤ بالغونيديا وهي وحدات خلوية. (المحاضرة 6، الشريحة 9)",
+      "figure": "b-fragments"
+    },
+    {
+      "q": "What explains the need for multiple genome copies in a parent that gives rise to several viable fragments?",
+      "options": [
+        "The fragments are extracellular DNA molecules",
+        "Each fragment must receive a host nucleus",
+        "Each viable fragment requires genetic information",
+        "Only one fragment is genetically active by definition"
+      ],
+      "answer": 2,
+      "explanation": "لكي تكون الأجزاء قابلة للعيش مستقلة يلزم أن يحتوي كل جزء على المعلومات الوراثية اللازمة. (المحاضرة 6، الشريحة 9)",
+      "figure": "b-fragments"
+    },
+    {
+      "q": "What distinguishes a typical bacterial endospore from a reproductive spore that increases numbers?",
+      "options": [
+        "It lacks genetic material",
+        "It is a rapidly dividing structure",
+        "One cell gives one dormant unit without numerical multiplication",
+        "It is a second active daughter alongside the parent"
+      ],
+      "answer": 2,
+      "explanation": "تُحفظ السلالة في بنية كامنة واحدة، فلا يزيد عدد الأفراد بتكوين البوغ الداخلي. (المحاضرة 6، الشريحة 10)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "Which pair of genera is classically associated with bacterial endospores?",
+      "options": [
+        "Streptococcus and Enterococcus",
+        "Staphylococcus and Listeria",
+        "Bacillus and Clostridium",
+        "Listeria and Corynebacterium"
+      ],
+      "answer": 2,
+      "explanation": "العصويات من جنسي باسيلس وكلوستريديوم هي الأمثلة التقليدية المذكورة للأبواغ الداخلية. (المحاضرة 6، الشريحة 10)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "A student calls a resting spore a dead cell. Which observation best refutes the claim?",
+      "options": [
+        "It possesses an outer covering",
+        "Its metabolism is currently very low",
+        "It lacks measurable division during dormancy",
+        "It retains potential for renewed metabolic activity"
+      ],
+      "answer": 3,
+      "explanation": "الكمون حالة قابلة للعودة إلى النشاط، أما الموت فيعني فقدان القدرة الحيوية بصورة غير عكوسة. (المحاضرة 6، الشريحة 11)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "Which combination best describes a vegetative cell relative to a dormant endospore?",
+      "options": [
+        "Permanent dormancy and no biosynthesis",
+        "Active metabolism and capacity for growth",
+        "Absence of enzymes and nucleic acids",
+        "A coat without cellular contents"
+      ],
+      "answer": 1,
+      "explanation": "تكون الخلية الخضرية نشطة استقلابياً وقادرة على النمو خلافاً للأبواغ الساكنة. (المحاضرة 6، الشريحة 12)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "Which term describes the transition toward the resting state rather than the return from it?",
+      "options": [
+        "Germination",
+        "Sporulation",
+        "Binary fission",
+        "Outgrowth"
+      ],
+      "answer": 1,
+      "explanation": "التبوغ هو تكوين البوغ بينما يصف الإنبات بدء عودته من السكون. (المحاضرة 6، الشريحة 12)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "Which distinction is encoded by the prefixes endo- and exo- in the lecture?",
+      "options": [
+        "Gram-stain color",
+        "Position relative to the parent cell",
+        "Presence or absence of a genome",
+        "Number of chromosomes"
+      ],
+      "answer": 1,
+      "explanation": "يشير الأول إلى تكون البنية في الداخل والثاني إلى تكونها خارج الجسم الخلوي أو على سطحه. (المحاضرة 6، الشريحة 13)",
+      "figure": "b-inner"
+    },
+    {
+      "q": "A spherical structure lies at the pole but remains enclosed by the parent boundary. Which description is most precise?",
+      "options": [
+        "Central endospore",
+        "External bud by definition",
+        "Free exospore",
+        "Terminal endospore"
+      ],
+      "answer": 3,
+      "explanation": "وجودها عند الطرف يحدد الموقع، وبقاؤها داخل حدود الأم يحدد أنها داخلية. (المحاضرة 6، الشريحة 13)",
+      "figure": "b-inner"
+    },
+    {
+      "q": "Where are the spore chromosome, ribosomes and pre-existing enzymes concentrated?",
+      "options": [
+        "Core",
+        "Septum",
+        "Cortex",
+        "Spore coat"
+      ],
+      "answer": 0,
+      "explanation": "اللب هو الحيز الداخلي الذي يحتوي على المادة الوراثية والريبوسومات وبعض الإنزيمات. (المحاضرة 6، الشريحة 14)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "A spore contains ribosomes despite very low measured metabolism. Which conclusion is justified?",
+      "options": [
+        "It must be dividing rapidly",
+        "All ribosomes are outside the spore",
+        "The particle is a virus",
+        "Cellular machinery can be present without being highly active"
+      ],
+      "answer": 3,
+      "explanation": "وجود الآلات الخلوية لا يثبت أنها تعمل حالياً بمعدل مرتفع. (المحاضرة 6، الشريحة 14)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "When present, which covering surrounds the protein coat most externally?",
+      "options": [
+        "Core",
+        "Spore coat",
+        "Exosporium",
+        "Septum"
+      ],
+      "answer": 2,
+      "explanation": "الغلاف الخارجي المسمى إكسوسبوريوم يحيط بالكساء البروتيني في الأبواغ التي تمتلكه. (المحاضرة 6، الشريحة 15)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which named region is composed primarily of modified peptidoglycan?",
+      "options": [
+        "Spore coat",
+        "Core",
+        "Cortex",
+        "Septum"
+      ],
+      "answer": 2,
+      "explanation": "القشرة تتكون من ببتيدوغليكان متخصص، بينما يغلب البروتين على الكساء. (المحاضرة 6، الشريحة 15)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which covering immediately outside the cortex is mainly proteinaceous?",
+      "options": [
+        "Septum",
+        "Spore coat",
+        "Core",
+        "Cortex"
+      ],
+      "answer": 1,
+      "explanation": "يحيط الكساء البروتيني بالقشرة ويختلف عنها في التركيب الكيميائي. (المحاضرة 6، الشريحة 15)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which pair correctly contrasts the major material in the cortex with that of the coat?",
+      "options": [
+        "Lipid and chromosomal DNA",
+        "DNA and phospholipid",
+        "Peptidoglycan and protein",
+        "Protein and RNA"
+      ],
+      "answer": 2,
+      "explanation": "القشرة بنية ببتيدوغليكانية أما الكساء المحيط بها فبروتيني بالدرجة الأولى. (المحاضرة 6، الشريحة 15)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which abbreviation refers to small acid-soluble spore proteins?",
+      "options": [
+        "DPA",
+        "ATP",
+        "SASP",
+        "rRNA"
+      ],
+      "answer": 2,
+      "explanation": "يرمز SASP إلى فئة بروتينات صغيرة ذائبة في الحمض توجد في لب البوغ. (المحاضرة 6، الشريحة 16)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which substance is abbreviated DPA in the description of endospores?",
+      "options": [
+        "Deoxyribonucleic acid",
+        "Diaminopimelic acid",
+        "Diacylglycerol phosphate",
+        "Dipicolinic acid"
+      ],
+      "answer": 3,
+      "explanation": "الاختصار DPA في سياق الأبواغ يشير لحمض الديبيكولينيك، ويختلف عن حمض الديامينوبيميليك. (المحاضرة 6، الشريحة 16)",
+      "figure": "b-layers"
+    },
+    {
+      "q": "Which physical description best fits the cytoplasm of a dormant spore core?",
+      "options": [
+        "Relatively dehydrated and gel-like",
+        "More dilute than vegetative cytoplasm",
+        "An empty gas-filled space",
+        "A liquid compartment without macromolecules"
+      ],
+      "answer": 0,
+      "explanation": "قلة الماء الحر في اللب تعطيه قواماً أقرب للهلام مع بقاء المكونات الخلوية. (المحاضرة 6، الشريحة 16)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "A patient develops lockjaw and painful spasms after a neglected wound. Which illness best fits?",
+      "options": [
+        "Emetic food poisoning",
+        "Tetanus",
+        "Pseudomembranous colitis",
+        "Botulism"
+      ],
+      "answer": 1,
+      "explanation": "الكزاز يسبب تيبس الفك وتشنجات عضلية مؤلمة، ويميزه ذلك عن الشلل الرخو. (المحاضرة 6، الشريحة 17)",
+      "figure": "b-neuro"
+    },
+    {
+      "q": "Which disease is most consistent with symmetric descending flaccid paralysis and cranial nerve signs?",
+      "options": [
+        "Anthrax",
+        "Botulism",
+        "Pseudomembranous colitis",
+        "Emetic food poisoning"
+      ],
+      "answer": 1,
+      "explanation": "التسمم الوشيقي يسبب ضعفاً رخواً نازلاً وقد يبدأ باضطرابات الأعصاب القحفية. (المحاضرة 6، الشريحة 17)",
+      "figure": "b-neuro"
+    },
+    {
+      "q": "Which diagnosis links recent broad-spectrum antibiotic exposure with inflammatory diarrhea and colonic plaques?",
+      "options": [
+        "Tetanus",
+        "Pseudomembranous colitis",
+        "Clostridial myonecrosis",
+        "Emetic food poisoning"
+      ],
+      "answer": 1,
+      "explanation": "التهاب القولون الغشائي الكاذب يرتبط بالمطثية العسيرة بعد اضطراب النبيت المعوي بفعل المضادات. (المحاضرة 6، الشريحة 17)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Severe pain, tissue gas and rapidly progressive muscle necrosis most strongly suggest which syndrome?",
+      "options": [
+        "Clostridial myonecrosis",
+        "Tetanus",
+        "Botulism",
+        "Pseudomembranous colitis"
+      ],
+      "answer": 0,
+      "explanation": "النخر العضلي السريع مع الغاز في النسج يرجح الغرغرينا الغازية وهي حالة إسعافية. (المحاضرة 6، الشريحة 17)",
+      "figure": "b-wound"
+    },
+    {
+      "q": "Which group in the overview includes species associated with both tetanus and botulism?",
+      "options": [
+        "Bacillus",
+        "Corynebacterium",
+        "Listeria",
+        "Clostridium"
+      ],
+      "answer": 3,
+      "explanation": "ينتمي مسبب الكزاز ومسبب التسمم الوشيقي إلى جنس المطثيات وفق التسمية التقليدية. (المحاضرة 6، الشريحة 18)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "What must be compared to decide whether a spore distends its parent cell?",
+      "options": [
+        "Number of spores and number of ribosomes",
+        "Spore length and chromosome length",
+        "Coat color and cytoplasm color",
+        "Spore width and adjacent cell width"
+      ],
+      "answer": 3,
+      "explanation": "يُقيّم الانتفاخ بمقارنة القطر العرضي عند البوغ بقطر الخلية في المنطقة المجاورة. (المحاضرة 6، الشريحة 19)",
+      "figure": "b-position"
+    },
+    {
+      "q": "Which pair describes shape and position, in that order?",
+      "options": [
+        "Oval and subterminal",
+        "Central and terminal",
+        "Spherical and oval",
+        "Terminal and oval"
+      ],
+      "answer": 0,
+      "explanation": "البيضاوي وصف للشكل وشبه الطرفي وصف للموقع، وهما خاصيتان مستقلتان. (المحاضرة 6، الشريحة 19)",
+      "figure": "b-position"
+    },
+    {
+      "q": "In the diagram, which labeled cell contains a central inclusion?",
+      "options": [
+        "Cell I",
+        "Cell II",
+        "Cell III",
+        "All three"
+      ],
+      "answer": 0,
+      "explanation": "يقع مركز الجسم الداخلي في منتصف المحور الطولي للخلية الأولى. (المحاضرة 6، الشريحة 20)",
+      "figure": "b-position"
+    },
+    {
+      "q": "In the diagram, which cell illustrates a subterminal position, near but short of the tip?",
+      "options": [
+        "Cell II",
+        "Cell III",
+        "Cell I",
+        "Both I and III"
+      ],
+      "answer": 0,
+      "explanation": "توجد في الخلية الثانية مسافة قصيرة بين الجسم الداخلي ونهاية الخلية، لذلك يسمى شبه طرفي. (المحاضرة 6، الشريحة 21)",
+      "figure": "b-position"
+    },
+    {
+      "q": "Which inference is unsafe from a terminal position alone?",
+      "options": [
+        "The structure lies near an end",
+        "Shape still needs a separate description",
+        "Central placement is unlikely",
+        "The species is established with certainty"
+      ],
+      "answer": 3,
+      "explanation": "الموقع صفة وصفية لا تكفي بمفردها للجزم بالنوع أو تفسير الحالة السريرية. (المحاضرة 6، الشريحة 21)",
+      "figure": "b-position"
+    },
+    {
+      "q": "How does an asymmetric septum differ from the septum in ordinary symmetric fission?",
+      "options": [
+        "It lies exactly at the midpoint",
+        "It contains no boundary material",
+        "It always indicates two mature daughter cells",
+        "It separates compartments of unequal size"
+      ],
+      "answer": 3,
+      "explanation": "ينتج الحاجز اللامتناظر حجرتين مختلفتين بالحجم، ولا يعني ذلك بالضرورة حدوث تكاثر. (المحاضرة 6، الشريحة 22)",
+      "figure": "b-split"
+    },
+    {
+      "q": "Which name denotes the smaller developing internal compartment in the lecture’s anatomical diagrams?",
+      "options": [
+        "Extracellular bud",
+        "Gonidium",
+        "Forespore",
+        "Mature daughter colony"
+      ],
+      "answer": 2,
+      "explanation": "البوغ الأولي هو الاسم التشريحي للحجيرة الداخلية الصغيرة ضمن الخلية الأم. (المحاضرة 6، الشريحة 23)",
+      "figure": "b-inner"
+    },
+    {
+      "q": "Why would counting an internal compartment and its surrounding cell as two independent bacteria be misleading?",
+      "options": [
+        "Every compartment lacks DNA",
+        "A bounded internal region is not necessarily an independent offspring",
+        "Both are free external cells",
+        "The larger cell must be a virus"
+      ],
+      "answer": 1,
+      "explanation": "وجود حدود داخلية لا يكفي لإثبات وجود فردين مستقلين أو تضاعف العدد. (المحاضرة 6، الشريحة 24)",
+      "figure": "b-inner"
+    },
+    {
+      "q": "Which part of a bacterial life-cycle diagram actually increases the number of independent cells?",
+      "options": [
+        "Entry into dormancy",
+        "Return of a single spore to one cell",
+        "Persistence as a single resting unit",
+        "Vegetative division"
+      ],
+      "answer": 3,
+      "explanation": "يحصل التكاثر العددي بالانقسام الخضري، أما الانتقال من خلية إلى بوغ واحد ثم عودتها فيحفظ العدد. (المحاضرة 6، الشريحة 25)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "A resting spore gives rise to one vegetative cell. What is the net numerical increase attributable to this transition alone?",
+      "options": [
+        "Two",
+        "One",
+        "It equals the number of coat layers",
+        "Zero"
+      ],
+      "answer": 3,
+      "explanation": "بدأ الانتقال بوحدة واحدة وانتهى بوحدة واحدة، لذا لا تحصل زيادة صافية. (المحاضرة 6، الشريحة 26)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "Which term in the lecture specifically denotes renewed cellular growth following loss of dormancy?",
+      "options": [
+        "Transduction",
+        "Septation",
+        "Sporulation",
+        "Outgrowth"
+      ],
+      "answer": 3,
+      "explanation": "يصف النمو اللاحق استعادة بناء المكونات والنمو الخضري بعد زوال السكون. (المحاضرة 6، الشريحة 27)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "Why is return from dormancy conceptually different from fragmentation?",
+      "options": [
+        "It removes all inherited DNA",
+        "It restores activity to a single unit instead of generating several units",
+        "It requires fusion of gametes",
+        "It is a form of genetic exchange"
+      ],
+      "answer": 1,
+      "explanation": "تعود الوحدة الكامنة إلى نشاطها، بينما يصف التجزؤ ظهور وحدات عديدة من جسم واحد. (المحاضرة 6، الشريحة 28)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "What is the broad role of a bacterial sigma factor?",
+      "options": [
+        "Linking amino acids on a ribosome",
+        "Joining daughter cells after division",
+        "Helping RNA polymerase recognize selected promoters",
+        "Transporting oxygen in plasma"
+      ],
+      "answer": 2,
+      "explanation": "يساعد عامل سيغما إنزيم بلمرة الرنا على التعرف إلى المحفزات المناسبة وبدء النسخ. (المحاضرة 6، الشريحة 29)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "A cell changes which genes it transcribes without changing its DNA sequence. What category best describes this?",
+      "options": [
+        "Regulation of gene expression",
+        "Acquisition of foreign DNA",
+        "Loss of all promoters",
+        "Chromosomal mutation"
+      ],
+      "answer": 0,
+      "explanation": "يمكن تبديل برنامج التعبير الجيني عبر تنظيم النسخ مع بقاء تسلسل المادة الوراثية ثابتاً. (المحاضرة 6، الشريحة 29)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "Why is swelling of one dormant structure insufficient evidence of cell multiplication?",
+      "options": [
+        "Metabolic activity cannot change cell volume",
+        "Swelling is identical to fission",
+        "Size can change without a new independent cell appearing",
+        "Increased volume establishes chromosome segregation"
+      ],
+      "answer": 2,
+      "explanation": "تغير حجم الوحدة يختلف عن زيادة عدد الوحدات المستقلة، وهي معيار التكاثر العددي. (المحاضرة 6، الشريحة 30)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "Which term best describes a spore formed externally on a parent surface in the lecture’s comparison?",
+      "options": [
+        "Nucleoid",
+        "Endospore",
+        "Internal septum",
+        "Exospore"
+      ],
+      "answer": 3,
+      "explanation": "يصف البوغ الخارجي بنية تتشكل على السطح الخارجي للأم. (المحاضرة 6، الشريحة 31)",
+      "figure": "b-inner"
+    },
+    {
+      "q": "A drawing shows a projection continuous with the outer cell contour. Which additional observation most supports external development?",
+      "options": [
+        "The projection extends beyond the original parent boundary",
+        "The projection is smaller than the parent",
+        "The structure is oval",
+        "The parent contains DNA"
+      ],
+      "answer": 0,
+      "explanation": "الامتداد خارج الحد الأصلي هو القرينة المكانية، أما الشكل والحجم فلا يحسمان وحدهما موضع التكون. (المحاضرة 6، الشريحة 32)",
+      "figure": "b-bud"
+    },
+    {
+      "q": "Which example belongs to the lecture’s group of external spore producers?",
+      "options": [
+        "Streptomyces",
+        "Listeria",
+        "Enterococcus",
+        "Staphylococcus"
+      ],
+      "answer": 0,
+      "explanation": "تذكر المقارنة بعض البكتيريا الشعاعية مثل ستربتوميسس ضمن أمثلة الأبواغ الخارجية. (المحاضرة 6، الشريحة 33)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "Which contrast best explains a possible role for exospores in dispersal?",
+      "options": [
+        "External units lack hereditary information",
+        "Several external units can come from one organism",
+        "External units are always more resistant than endospores",
+        "Each external unit is always an internal compartment"
+      ],
+      "answer": 1,
+      "explanation": "إمكان تكوّن وحدات خارجية عديدة يساهم في الانتشار، بخلاف الصورة المعتادة للبوغ الداخلي الواحد. (المحاضرة 6، الشريحة 33)",
+      "figure": "b-inner"
+    },
+    {
+      "q": "A product kills vegetative bacteria but carries no sporicidal claim. Which statement is justified?",
+      "options": [
+        "Every bacterial form is equally susceptible",
+        "All dormant spores must have been removed",
+        "Disinfection and sterilization are equivalent",
+        "Sterilization has not been demonstrated"
+      ],
+      "answer": 3,
+      "explanation": "الفعالية على الخلايا الخضرية لا تثبت تحقيق التعقيم الشامل الذي يشمل الأبواغ. (المحاضرة 6، الشريحة 34)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "Why can a dormant spore respond differently from an actively dividing cell to a drug targeting new cell-wall synthesis?",
+      "options": [
+        "Dormant spores have no hereditary material",
+        "Every dormant spore is a virus",
+        "The targeted biosynthetic activity is minimal during dormancy",
+        "Dormancy causes permanent death"
+      ],
+      "answer": 2,
+      "explanation": "يعتمد أثر بعض الأدوية على نشاط عمليات البناء التي تنخفض بشدة خلال الكمون. (المحاضرة 6، الشريحة 34)",
+      "figure": "b-rest"
+    },
+    {
+      "q": "What does a biological indicator assess in sterilization quality assurance?",
+      "options": [
+        "The severity of the patient’s fever",
+        "The chemical identity of a drug",
+        "The concentration of antibodies in serum",
+        "Whether a process met a defined biological challenge"
+      ],
+      "answer": 3,
+      "explanation": "المؤشر الحيوي وسيلة للتحقق من أداء عملية التعقيم وفق تحدٍ محدد ضمن نظام ضبط الجودة. (المحاضرة 6، الشريحة 35)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "Which observation supports genetic diversification but does not itself prove population growth?",
+      "options": [
+        "A new combination of alleles in an existing recipient",
+        "A larger volume of the same parent",
+        "An increased count of identical daughter cells",
+        "A single dormant cell with an intact coat"
+      ],
+      "answer": 0,
+      "explanation": "قد يكتسب المستقبل توليفة أليلات جديدة دون أن ينقسم أو يزداد عدد الخلايا. (المحاضرة 6، الشريحة 36)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "A visibly clean surgical item has not undergone validated sterilization. What is the key limitation of visual inspection?",
+      "options": [
+        "It proves absence of dormant forms",
+        "It cannot exclude microscopic viable forms",
+        "It measures all microorganisms quantitatively",
+        "It distinguishes every viable cell from a dead one"
+      ],
+      "answer": 1,
+      "explanation": "النظافة الظاهرية لا تكشف الكائنات المجهرية الحية ولا تثبت عقم الأداة. (المحاضرة 6، الشريحة 37)",
+      "figure": "b-shield"
+    }
+  ]
+}

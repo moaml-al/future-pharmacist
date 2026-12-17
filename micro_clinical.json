@@ -1,0 +1,473 @@
+{
+  "title": "Clinical Cases: Microbiology (Lec 6–10)",
+  "questions": [
+    {
+      "q": "Two wound patients have weakness. One has rigid muscles and painful spasms triggered by minor stimuli. Which diagnosis best explains the rigid pattern?",
+      "options": [
+        "Poststreptococcal glomerulonephritis",
+        "Diphtheritic neuropathy",
+        "Botulism",
+        "Tetanus"
+      ],
+      "answer": 3,
+      "explanation": "التيبس والتشنجات المؤلمة مع قصة جرح يوجهان للكزاز، بخلاف الضعف الرخو في التسمم الوشيقي. (تطبيق سريري على المحاضرة 6، الشريحة 17)",
+      "figure": "b-neuro"
+    },
+    {
+      "q": "An alert patient has double vision, difficulty swallowing and progressive symmetric weakness descending from the face. Sensation is preserved. Which syndrome fits best?",
+      "options": [
+        "Botulism",
+        "Poststreptococcal glomerulonephritis",
+        "Diphtheritic neuropathy",
+        "Tetanus"
+      ],
+      "answer": 0,
+      "explanation": "تتابع الأعراض القحفية والشلل الرخو النازل مع بقاء الحس يوجه للتسمم الوشيقي ويستدعي تقييماً إسعافياً. (تطبيق سريري على المحاضرة 6، الشريحة 17)",
+      "figure": "b-neuro"
+    },
+    {
+      "q": "A hospitalized adult develops watery diarrhea after antibiotics. A report describes colonic pseudomembranes. What most strongly separates this from pharyngeal diphtheria?",
+      "options": [
+        "The presence of mucosal inflammation alone",
+        "The word pseudomembrane alone",
+        "The possibility of fever alone",
+        "The affected site and preceding antibiotic exposure"
+      ],
+      "answer": 3,
+      "explanation": "توجه إصابة القولون بعد المضادات إلى المطثية العسيرة. مصطلح الغشاء الكاذب يصف مظهراً ولا يحدد العامل بمفرده. (تطبيق سريري على المحاضرة 6، الشريحة 17)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "Rapid loss of muscle viability and gas in tissue follow a traumatic injury. Which feature favors clostridial myonecrosis over simple erysipelas?",
+      "options": [
+        "Local superficial swelling alone",
+        "Fever alone",
+        "A red advancing skin border alone",
+        "Deep muscular destruction with gas"
+      ],
+      "answer": 3,
+      "explanation": "تكون الأذية عميقة وتمس العضلات في النخر العضلي المطثي، بينما تكون الحمرة أقرب للجلد والأوعية اللمفية السطحية. (تطبيق سريري على المحاضرة 6، الشريحة 17)",
+      "figure": "b-wound"
+    },
+    {
+      "q": "A clinic has documented visible cleaning and ordinary disinfection of an instrument intended for sterile tissue. What evidence is still missing?",
+      "options": [
+        "Documentation of a second ordinary disinfection step",
+        "Verification that the surface looks clean a second time",
+        "Completion of an appropriate validated sterilization process",
+        "A statement of bacteriostatic activity alone"
+      ],
+      "answer": 2,
+      "explanation": "تتطلب الأدوات الداخلة إلى نسيج عقيم دليلاً على التعقيم المعتمد، ولا يقدمه التنظيف والتطهير العاديان وحدهما. (تطبيق سريري على المحاضرة 6، الشريحة 34)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "Two labels state antimicrobial activity. One is approved for skin and the other for hard surfaces. Which term matches the first use and then the second?",
+      "options": [
+        "Sterilization then cleaning",
+        "Cleaning then pasteurization",
+        "Disinfection then antisepsis",
+        "Antisepsis then disinfection"
+      ],
+      "answer": 3,
+      "explanation": "تُراعى طبيعة السطح الملامس للمادة، فيسمى استعمال المستحضر الملائم للجلد تطهير الأنسجة الحية وللأسطح الجامدة تطهير الأسطح. (تطبيق سريري على المحاضرة 7، الشريحة 7)",
+      "figure": "b-hand"
+    },
+    {
+      "q": "A pharmacist reviewing a heat-sensitive sterile solution finds proof of microbial retention but no data on dissolved contaminants. Which conclusion is appropriate?",
+      "options": [
+        "All dissolved molecules are too large to pass",
+        "Every retained organism was chemically destroyed",
+        "The product must be free of every toxin",
+        "Retention alone cannot establish absence of dissolved contaminants"
+      ],
+      "answer": 3,
+      "explanation": "عملية الاحتجاز الفيزيائي تستهدف جسيمات بحجم معين، فلا تغني عن التحقق من الأخطار الذائبة ذات الصلة. (تطبيق سريري على المحاضرة 7، الشريحة 15)",
+      "figure": "b-filter"
+    },
+    {
+      "q": "A teaching report lists an MIC of 2 and an MBC of 16 in the same units. Using only the lecture’s ≤4 ratio rule, which interpretation follows?",
+      "options": [
+        "The ratio is 4 and meets the cutoff",
+        "The ratio is 8 and does not meet the bactericidal cutoff",
+        "The ratio is 14 and indicates sterilization",
+        "The ratio is 0.125 and proves clinical cure"
+      ],
+      "answer": 1,
+      "explanation": "نقسم 16 على 2 فنحصل على 8، وهي أكبر من الحد التعليمي 4. لا يحسم هذا المؤشر وحده النتيجة السريرية. (تطبيق سريري على المحاضرة 7، الشريحة 27)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "An antibiogram reports MIC₉₀ for 80 isolates. A student claims this means 90% of cells in each patient were killed. What is the correct reading?",
+      "options": [
+        "At least 72 isolates were inhibited at that concentration",
+        "Exactly 72 patients were cured",
+        "Exactly 8 isolates were killed",
+        "Each isolate lost 90% of viable cells"
+      ],
+      "answer": 0,
+      "explanation": "المقياس يخص تثبيط نسبة من مجموعة عزلات، و90 بالمئة من 80 تساوي 72. لا يقيس الشفاء أو القتل داخل المريض. (تطبيق سريري على المحاضرة 7، الشريحة 27)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "Drug A has a toxic dose of 180 units and an effective dose of 15. Drug B has values of 120 and 5. Which comparison is correct under the lecture definition?",
+      "options": [
+        "A is safer solely because its toxic dose is larger",
+        "Both indices are 12",
+        "B has twice the therapeutic index of A",
+        "A has twice the therapeutic index of B"
+      ],
+      "answer": 2,
+      "explanation": "معامل A يساوي 180/15 أي 12، ومعامل B يساوي 120/5 أي 24، فتكون النسبة للثاني ضعف الأول. (تطبيق سريري على المحاضرة 7، الشريحة 28)",
+      "figure": "b-scale"
+    },
+    {
+      "q": "Two patients have the same documented infection. One is pregnant and has impaired kidney function. Why might antimicrobial plans differ?",
+      "options": [
+        "The MIC alone determines safety in pregnancy",
+        "Host safety and drug elimination differ",
+        "The pathogen’s genus changes with pregnancy",
+        "All drugs leave the body at an identical rate"
+      ],
+      "answer": 1,
+      "explanation": "تؤثر حالة الحمل في ملاءمة الدواء كما قد يتغير طرحه عند ضعف وظائف الكلى، لذلك لا يحسم اسم المسبب الاختيار. (تطبيق سريري على المحاضرة 7، الشريحة 29)",
+      "figure": "b-target"
+    },
+    {
+      "q": "A drug has excellent activity in a report but reaches the cerebrospinal fluid poorly. Which limitation matters most in meningitis?",
+      "options": [
+        "Low potency against the organism despite adequate exposure",
+        "A broad antimicrobial spectrum in isolation",
+        "Inadequate exposure at the site of infection",
+        "Excessive local exposure despite poor penetration"
+      ],
+      "answer": 2,
+      "explanation": "يجب أن يصل الدواء إلى موضع الإصابة بتركيز مناسب، فلا تكفي الفعالية المخبرية مع ضعف الوصول إلى السائل الدماغي الشوكي. (تطبيق سريري على المحاضرة 7، الشريحة 32)",
+      "figure": "b-brain"
+    },
+    {
+      "q": "In a model where treatment A contributes 20 response units and B contributes 25, the additive expectation is 45. The combined response is 65. What is the interaction?",
+      "options": [
+        "Synergy",
+        "Additivity",
+        "Antagonism",
+        "No measurable interaction"
+      ],
+      "answer": 0,
+      "explanation": "يتجاوز الأثر المشترك القيمة الجمعية المتوقعة بعشرين وحدة، وهذا تآزر ضمن النموذج المعطى. (تطبيق سريري على المحاضرة 7، الشريحة 33)",
+      "figure": "b-combo"
+    },
+    {
+      "q": "A patient initially improves from influenza, then develops high fever and rapidly destructive pneumonia. A report describes Gram-positive cocci in clusters. Which cause best fits both clues?",
+      "options": [
+        "Staphylococcus epidermidis",
+        "Streptococcus agalactiae",
+        "Staphylococcus aureus",
+        "Staphylococcus saprophyticus"
+      ],
+      "answer": 2,
+      "explanation": "يلائم التدهور الرئوي السريع بعد الإنفلونزا مع تجمعات المكورات عدوى العنقودية الذهبية أكثر من بقية الخيارات. (تطبيق سريري على المحاضرة 8، الشريحة 9)",
+      "figure": "b-lung"
+    },
+    {
+      "q": "A child has a painful swollen knee. Imaging locates the infection in adjacent bone marrow rather than the joint cavity. Which diagnosis should replace an initial label of septic arthritis?",
+      "options": [
+        "Erysipelas",
+        "Rheumatic carditis",
+        "Osteomyelitis",
+        "Superficial impetigo"
+      ],
+      "answer": 2,
+      "explanation": "الموقع هو الدليل الفاصل، فوجود الالتهاب داخل العظم والنقي يوجه لالتهاب العظم والنقي حتى لو تمركز الألم قرب المفصل. (تطبيق سريري على المحاضرة 8، الشريحة 9)",
+      "figure": "b-bone"
+    },
+    {
+      "q": "A patient with an artificial joint has persistent pain and repeated concordant reports of coagulase-negative skin cocci from clinically relevant samples. Which species is most likely?",
+      "options": [
+        "Staphylococcus epidermidis",
+        "Streptococcus agalactiae",
+        "Staphylococcus aureus",
+        "Staphylococcus saprophyticus"
+      ],
+      "answer": 0,
+      "explanation": "ارتباط الشكوى بمفصل مزروع وتكرار النتيجة يدعمان دلالة العنقودية البشروية كعامل ممرض مرتبط بالغشاء الحيوي. (تطبيق سريري على المحاضرة 8، الشريحة 12)",
+      "figure": "b-device"
+    },
+    {
+      "q": "A healthy young woman with no catheter develops dysuria and frequency. A coagulase-negative staphylococcus is considered significant. Which species best fits the setting?",
+      "options": [
+        "Streptococcus agalactiae",
+        "Staphylococcus saprophyticus",
+        "Staphylococcus aureus",
+        "Staphylococcus epidermidis"
+      ],
+      "answer": 1,
+      "explanation": "تشير الأعراض البولية المكتسبة من المجتمع عند شابة من دون قثطار إلى العنقودية الرمية ضمن الأنواع سالبة التخثر. (تطبيق سريري على المحاضرة 8، الشريحة 13)",
+      "figure": "b-urine"
+    },
+    {
+      "q": "A schoolchild has fever, exudative tonsillitis and a diffuse sandpaper-like eruption without skin peeling at onset. Which syndrome integrates the throat and skin findings?",
+      "options": [
+        "Erysipelas",
+        "Scarlet fever",
+        "Staphylococcal scalded skin syndrome",
+        "Impetigo"
+      ],
+      "answer": 1,
+      "explanation": "يجمع هذا النمط بين التهاب البلعوم العقدي وأثر الذيفان المسبب للطفح الخشن في الحمى القرمزية. (تطبيق سريري على المحاضرة 8، الشريحة 20)",
+      "figure": "b-fever"
+    },
+    {
+      "q": "An older adult develops fever and a warm raised red area on one leg. The sharply defined border advances over hours. Which diagnosis best fits?",
+      "options": [
+        "Impetigo",
+        "Staphylococcal scalded skin syndrome",
+        "Scarlet fever",
+        "Erysipelas"
+      ],
+      "answer": 3,
+      "explanation": "تشير الحافة المرتفعة الواضحة والوذمة المتقدمة إلى الحمرة، بخلاف القوباء القشرية أو الطفح العام. (تطبيق سريري على المحاضرة 8، الشريحة 21)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "Two weeks after a skin infection, a child has hypertension, cola-colored urine and low complement. Which condition best unifies the findings?",
+      "options": [
+        "Staphylococcal septic arthritis",
+        "Poststreptococcal glomerulonephritis",
+        "Rheumatic fever",
+        "Viridans endocarditis"
+      ],
+      "answer": 1,
+      "explanation": "يدعم انخفاض المتممة مع الوذمة أو ارتفاع الضغط والبول الداكن أذية كبيبية مناعية بعد العدوى العقدية. (تطبيق سريري على المحاضرة 8، الشريحة 22)",
+      "figure": "b-kidney"
+    },
+    {
+      "q": "A child has a new murmur and migratory large-joint inflammation after an untreated sore throat. There is no evidence of ongoing bacteremia. What is the most likely diagnosis?",
+      "options": [
+        "Rheumatic fever",
+        "Poststreptococcal glomerulonephritis",
+        "Staphylococcal septic arthritis",
+        "Viridans endocarditis"
+      ],
+      "answer": 0,
+      "explanation": "التهاب المفاصل المتنقل والتهاب القلب بعد التهاب البلعوم يرجحان الحمى الروماتيزمية المناعية أكثر من عدوى الصمام المباشرة. (تطبيق سريري على المحاضرة 8، الشريحة 22)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "A patient with an abnormal valve develops weeks of malaise after a dental procedure. Repeated reports identify oral alpha-hemolytic streptococci in blood. Which diagnosis is most likely?",
+      "options": [
+        "Poststreptococcal glomerulonephritis",
+        "Viridans endocarditis",
+        "Rheumatic fever",
+        "Staphylococcal septic arthritis"
+      ],
+      "answer": 1,
+      "explanation": "يجتمع مصدر فموي ومسار بطيء وصمام متأذٍ مع تجرثم الدم، فتُرجح إصابة الشغاف بالعقديات المخضرة. (تطبيق سريري على المحاضرة 8، الشريحة 29)",
+      "figure": "b-tooth"
+    },
+    {
+      "q": "A newborn has respiratory distress and sepsis on day two. The mother had genital colonization and the report describes Gram-positive cocci in chains. Which organism is most likely?",
+      "options": [
+        "Staphylococcus saprophyticus",
+        "Corynebacterium diphtheriae",
+        "Listeria monocytogenes",
+        "Streptococcus agalactiae"
+      ],
+      "answer": 3,
+      "explanation": "يجتمع البدء المبكر مع الحمل الجرثومي لدى الأم ووجود المكورات المتسلسلة فيرجح مرض عقديات المجموعة B. (تطبيق سريري على المحاضرة 8، الشريحة 27)",
+      "figure": "b-baby"
+    },
+    {
+      "q": "A patient with a hospital-acquired UTI has an Enterococcus report. The team asks why a cephalosporin that covers many Gram-positive cocci may still be unsuitable. Which explanation fits?",
+      "options": [
+        "The report proves an allergy to the drug",
+        "Intrinsic lack of reliable enterococcal coverage",
+        "All urinary infections require identical treatment",
+        "All Gram-positive cocci share one susceptibility pattern"
+      ],
+      "answer": 1,
+      "explanation": "الطيف العام لا يضمن تغطية كل الأجناس، فالمكورات المعوية ذات مقاومة طبيعية للسيفالوسبورينات. (تطبيق سريري على المحاضرة 8، الشريحة 32)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "A child with incomplete vaccination develops mild fever, a gray adherent pharyngeal membrane, marked neck edema and noisy breathing. Which illness demands urgent evaluation?",
+      "options": [
+        "Inhalational anthrax",
+        "Respiratory diphtheria",
+        "Invasive listeriosis",
+        "Staphylococcal food intoxication"
+      ],
+      "answer": 1,
+      "explanation": "ينذر اجتماع الغشاء الملتصق ووذمة العنق والتنفس الصاخب بخناق تنفسي قد يهدد مجرى الهواء. (تطبيق سريري على المحاضرة 9، الشريحة 16)",
+      "figure": "b-throat"
+    },
+    {
+      "q": "A child recovering from a membranous pharyngitis develops a new arrhythmia without a new murmur or persistent bacteremia. Which mechanism best explains the change?",
+      "options": [
+        "Toxin-associated myocardial injury",
+        "Plaque formation on tooth enamel",
+        "Deposition of immune complexes in the kidney",
+        "An isolated injury to pharyngeal mucosa"
+      ],
+      "answer": 0,
+      "explanation": "يدعم سياق الخناق واضطراب النظم أذية العضلة القلبية بالذيفان أكثر من إصابة صمامية مباشرة. (تطبيق سريري على المحاضرة 9، الشريحة 17)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "A recovering patient had a gray adherent throat membrane three weeks ago. New nasal speech and poor palatal movement appear. What complication best explains the delay?",
+      "options": [
+        "Tetanus",
+        "Poststreptococcal glomerulonephritis",
+        "Diphtheritic neuropathy",
+        "Botulism"
+      ],
+      "answer": 2,
+      "explanation": "تتوافق إصابة أعصاب الحنك المتأخرة مع اعتلال الأعصاب التالي للخناق، وتساعد قصة الغشاء السابق في التفريق. (تطبيق سريري على المحاضرة 9، الشريحة 19)",
+      "figure": "b-neuro"
+    },
+    {
+      "q": "A patient with suspected respiratory diphtheria receives antibiotics. Why does the team still urgently assess the need for antitoxin?",
+      "options": [
+        "Antitoxin prevents all future infections permanently",
+        "Antibiotics immediately repair all injured cells",
+        "Both treatments have exactly the same target",
+        "Eliminating bacteria does not neutralize toxin already circulating"
+      ],
+      "answer": 3,
+      "explanation": "قد يبقى ذيفان حر في الدم رغم بدء العلاج المضاد للبكتيريا، ولهذا لا يؤدي المضاد الحيوي وظيفة مضاد الذيفان. (تطبيق سريري على المحاضرة 9، الشريحة 24)",
+      "figure": "b-immune"
+    },
+    {
+      "q": "A vaccinated contact is surprised that public-health follow-up is still needed. Which statement best explains this?",
+      "options": [
+        "Carriage necessarily means severe myocarditis",
+        "Vaccination always causes disease",
+        "DTaP provides only passive antibodies",
+        "Protection from clinical toxin effects can coexist with carriage"
+      ],
+      "answer": 3,
+      "explanation": "يقلل اللقاح احتمال المرض الذيفاني ولا يلغي إمكان الحمل الجرثومي، لذا تبقى متابعة المخالطين مهمة. (تطبيق سريري على المحاضرة 9، الشريحة 25)",
+      "figure": "b-vaccine"
+    },
+    {
+      "q": "A pregnant patient recalls an unpasteurized dairy product and a mild febrile illness before preterm delivery. A short Gram-positive rod is implicated in neonatal sepsis. Which agent fits?",
+      "options": [
+        "Listeria monocytogenes",
+        "Corynebacterium diphtheriae",
+        "Staphylococcus saprophyticus",
+        "Streptococcus agalactiae"
+      ],
+      "answer": 0,
+      "explanation": "يدعم التعرض الغذائي ومرض الأم الخفيف مع إصابة الوليد بعصيات قصيرة احتمال الليستيريا. (تطبيق سريري على المحاضرة 9، الشريحة 28)",
+      "figure": "b-placenta"
+    },
+    {
+      "q": "A transplant recipient develops fever followed by meningism after a foodborne illness. The report describes Gram-positive rods. Which diagnosis is most coherent?",
+      "options": [
+        "Staphylococcal food intoxication",
+        "Inhalational anthrax",
+        "Respiratory diphtheria",
+        "Invasive listeriosis"
+      ],
+      "answer": 3,
+      "explanation": "تزيد المناعة الخلوية الضعيفة خطر الليستيريا الغازية، ويجمع التشخيص بين التعرض الهضمي وإصابة السحايا وشكل العصيات. (تطبيق سريري على المحاضرة 9، الشريحة 33)",
+      "figure": "b-brain"
+    },
+    {
+      "q": "Several diners have watery diarrhea, fever, muscle aches and headache after a dairy-linked outbreak. Vomiting is minor. Which pattern best fits?",
+      "options": [
+        "Staphylococcal food intoxication",
+        "Listerial gastroenteritis",
+        "Diarrheal B. cereus illness",
+        "Emetic B. cereus illness"
+      ],
+      "answer": 1,
+      "explanation": "الحمى والآلام العامة مع الإسهال وقلة القيء تجعل التهاب المعدة والأمعاء بالليستيريا أقرب من التسمم القيئي السريع. (تطبيق سريري على المحاضرة 9، الشريحة 34)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "A patient has a painless dark eschar with striking adjacent edema after occupational animal exposure. Which differential deserves urgent consideration?",
+      "options": [
+        "Staphylococcal scalded skin syndrome",
+        "Scarlet fever",
+        "Cutaneous anthrax",
+        "Uncomplicated impetigo"
+      ],
+      "answer": 2,
+      "explanation": "القرحة قليلة الألم والجلبة السوداء والوذمة مع القصة المهنية تثير الشك بالجمرة الجلدية وتستوجب إحالة عاجلة للتقييم. (تطبيق سريري على المحاضرة 10، الشريحة 14)",
+      "figure": "b-skin"
+    },
+    {
+      "q": "Flu-like illness progresses to shock and pleural effusions in a worker with a relevant animal-product exposure. Imaging shows mediastinal widening. Which diagnosis is the urgent concern?",
+      "options": [
+        "Inhalational anthrax",
+        "Invasive listeriosis",
+        "Respiratory diphtheria",
+        "Staphylococcal food intoxication"
+      ],
+      "answer": 0,
+      "explanation": "اتساع المنصف والانصباب الجنبي والتدهور السريع مع القصة المهنية قرائن إنذار للشكل الاستنشاقي تستدعي تقييماً إسعافياً. (تطبيق سريري على المحاضرة 10، الشريحة 15)",
+      "figure": "b-chest"
+    },
+    {
+      "q": "A patient thought to have mild food poisoning develops bloody stools, persistent fever and worsening abdominal pain. What is the safest clinical interpretation?",
+      "options": [
+        "This confirms an uncomplicated emetic syndrome",
+        "The symptoms prove one particular species",
+        "The new red flags warrant urgent reassessment for serious disease",
+        "All food poisoning resolves without assessment"
+      ],
+      "answer": 2,
+      "explanation": "تغير الصورة إلى إسهال دموي وحمى وألم متزايد يستوجب إعادة تقييم عاجلة ولا يثبت مسبباً واحداً. (تطبيق سريري على المحاضرة 10، الشريحة 16)",
+      "figure": "b-bowel"
+    },
+    {
+      "q": "After a shared meal, vomiting dominates within hours and most diners recover by the next day. Which two possibilities remain especially difficult to separate from timing alone?",
+      "options": [
+        "Endocarditis and osteomyelitis",
+        "GBS meningitis and listerial meningitis",
+        "Emetic B. cereus and staphylococcal food intoxication",
+        "Rheumatic fever and poststreptococcal nephritis"
+      ],
+      "answer": 2,
+      "explanation": "يشترك السببان الغذائيان في سرعة ظهور القيء وقصر مدة الأعراض، فلا يكفي الزمن وحده للجزم بالمسبب. (تطبيق سريري على المحاضرة 10، الشريحة 27)",
+      "figure": "b-clock"
+    },
+    {
+      "q": "After a shared meal, one patient develops mostly watery stools and cramps the following day, with no fever and little nausea. In the lecture’s B. cereus comparison, which form fits best?",
+      "options": [
+        "Staphylococcal food intoxication",
+        "Diarrheal B. cereus illness",
+        "Listerial gastroenteritis",
+        "Emetic B. cereus illness"
+      ],
+      "answer": 1,
+      "explanation": "بدء الإسهال غير الدموي والمغص بعد فترة أطول مع غياب الحمى وقلة القيء يميل للصورة الإسهالية. (تطبيق سريري على المحاضرة 10، الشريحة 28)",
+      "figure": "b-meal"
+    },
+    {
+      "q": "After a metal fragment injures the eye, a patient develops worsening pain and blurred vision. A colleague dismisses a B. cereus report because no one has diarrhea. What is the key error?",
+      "options": [
+        "Overlooking a serious post-traumatic ocular infection",
+        "Mistaking a short food incubation period for a long one",
+        "Overestimating the frequency of delayed gastrointestinal symptoms",
+        "Confusing watery diarrhea with dysentery"
+      ],
+      "answer": 0,
+      "explanation": "قد تصيب العصوية الشمعية العين بعد الرض من دون أعراض معوية، والألم وتغير البصر يستدعيان تقييماً عيونياً عاجلاً. (تطبيق سريري على المحاضرة 10، الشريحة 29)",
+      "figure": "b-eye"
+    },
+    {
+      "q": "An immunocompromised patient with a central venous catheter has repeated B. cereus bloodstream reports and fever. Why is routine management of uncomplicated food poisoning inappropriate?",
+      "options": [
+        "All Bacillus reports are clinically irrelevant",
+        "A catheter rules out bloodstream infection",
+        "The findings suggest an invasive catheter-associated infection",
+        "Foodborne vomiting must precede bacteremia"
+      ],
+      "answer": 2,
+      "explanation": "تكرار تجرثم الدم مع الحمى والقثطار وضعف المناعة يدعم احتمال عدوى غازية تحتاج تقييماً وعلاجاً متخصصين. (تطبيق سريري على المحاضرة 10، الشريحة 30)",
+      "figure": "b-device"
+    }
+  ]
+}

@@ -1,0 +1,917 @@
+{
+  "title": "Lec 7: Sterilization & Chemotherapy",
+  "questions": [
+    {
+      "q": "Which property separates a sterilant from an ordinary surface disinfectant?",
+      "options": [
+        "An exclusively physical mechanism",
+        "Suitability for intact skin",
+        "A validated ability to eliminate viable microbial forms including spores",
+        "A stronger odor"
+      ],
+      "answer": 2,
+      "explanation": "يشمل هدف التعقيم جميع الأشكال الميكروبية الحية بما فيها الأبواغ، بصرف النظر عن طبيعة الوسيلة. (المحاضرة 7، الشريحة 3)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "Which group contains only physical approaches to microbial control?",
+      "options": [
+        "Heat, filtration and radiation",
+        "Heat, alcohol and radiation",
+        "Filtration, halogens and heat",
+        "Radiation, phenols and aldehydes"
+      ],
+      "answer": 0,
+      "explanation": "الحرارة والترشيح والإشعاع وسائل فيزيائية، أما الكحولات والهالوجينات والفينولات فهي عوامل كيميائية. (المحاضرة 7، الشريحة 4)",
+      "figure": "b-branch"
+    },
+    {
+      "q": "An item must be free of viable microorganisms including bacterial spores. What is the required endpoint?",
+      "options": [
+        "Cleaning",
+        "Pasteurization",
+        "Sterilization",
+        "Disinfection"
+      ],
+      "answer": 2,
+      "explanation": "التعقيم هو الهدف الذي يشمل الخلايا الخضرية والأبواغ الحية معاً. (المحاضرة 7، الشريحة 5)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "What is a chemical agent capable of achieving sterilization under validated conditions called?",
+      "options": [
+        "Chemical sterilant",
+        "Bacteriostatic preservative",
+        "Skin cleanser",
+        "Ordinary detergent"
+      ],
+      "answer": 0,
+      "explanation": "يطلق اسم المعقم الكيميائي على العامل الذي يحقق متطلبات التعقيم في شروط استعماله المعتمدة. (المحاضرة 7، الشريحة 5)",
+      "figure": "b-bottle"
+    },
+    {
+      "q": "A hospital bed rail is treated to eliminate most pathogenic microbes without a claim of spore elimination. Which term most specifically fits this endpoint?",
+      "options": [
+        "Pasteurization",
+        "Decontamination",
+        "Antisepsis",
+        "Disinfection"
+      ],
+      "answer": 3,
+      "explanation": "التطهير يستهدف الميكروبات الممرضة على الأسطح الجامدة ولا يضمن دوماً القضاء على الأبواغ. (المحاضرة 7، الشريحة 6)",
+      "figure": "b-surface"
+    },
+    {
+      "q": "Two products both labeled disinfectant have different lists of susceptible organisms. Which property differs?",
+      "options": [
+        "Number of bacterial chromosomes",
+        "Therapeutic index in humans",
+        "Spectrum of activity",
+        "Anatomical route"
+      ],
+      "answer": 2,
+      "explanation": "يتباين طيف الفعالية بين المطهرات لذلك لا تعني التسمية الواحدة تماثل التغطية. (المحاضرة 7، الشريحة 6)",
+      "figure": "b-surface"
+    },
+    {
+      "q": "Which term is most specific for antimicrobial treatment of intact skin before venipuncture?",
+      "options": [
+        "Sterilization",
+        "Antisepsis",
+        "Cleaning",
+        "Decontamination"
+      ],
+      "answer": 1,
+      "explanation": "استعمال مادة ملائمة للنسيج الحي لتقليل خطر العدوى يدخل ضمن تطهير الأنسجة الحية. (المحاضرة 7، الشريحة 7)",
+      "figure": "b-hand"
+    },
+    {
+      "q": "Which broad term can include removal of chemical, radioactive and microbial hazards to make an item safe?",
+      "options": [
+        "Disinfection",
+        "Sterilization",
+        "Antisepsis",
+        "Decontamination"
+      ],
+      "answer": 3,
+      "explanation": "إزالة التلوث مفهوم واسع يهدف لجعل التعامل آمناً وقد يشمل أخطاراً غير ميكروبية. (المحاضرة 7، الشريحة 7)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "Why is a hard-surface disinfectant not automatically suitable for hands?",
+      "options": [
+        "Antiseptics act only on spores",
+        "Its tissue safety may not have been established",
+        "Skin carries no microorganisms",
+        "Hands always require sterilization"
+      ],
+      "answer": 1,
+      "explanation": "يجب أن تكون المادة المخصصة للجلد آمنة على الأنسجة بالتركيز والاستعمال المعتمدين. (المحاضرة 7، الشريحة 7)",
+      "figure": "b-hand"
+    },
+    {
+      "q": "A worker removes visible blood and debris from an instrument. Which term describes the removal step alone?",
+      "options": [
+        "Pasteurization",
+        "Cleaning",
+        "Sterilization",
+        "Antisepsis"
+      ],
+      "answer": 1,
+      "explanation": "التنظيف يزيل الأوساخ والمواد العضوية، ولا يثبت بمفرده الوصول إلى التعقيم. (المحاضرة 7، الشريحة 8)",
+      "figure": "b-surface"
+    },
+    {
+      "q": "Why does removal of soil matter even if the final process is antimicrobial?",
+      "options": [
+        "Cleaning converts all spores to vegetative cells",
+        "Residues can interfere with contact between an agent and a surface",
+        "Visible cleanliness proves complete microbial killing",
+        "Soil is always sterile"
+      ],
+      "answer": 1,
+      "explanation": "قد تحجب الرواسب بعض السطح أو تعيق تأثير المطهر، فيؤثر التنظيف في موثوقية المعالجة اللاحقة. (المحاضرة 7، الشريحة 8)",
+      "figure": "b-surface"
+    },
+    {
+      "q": "An agent stops bacterial multiplication while the exposed cells remain viable. What is its observed effect?",
+      "options": [
+        "Sterilizing",
+        "Bactericidal",
+        "Sporicidal",
+        "Bacteriostatic"
+      ],
+      "answer": 3,
+      "explanation": "التأثير المثبط يوقف التكاثر مع بقاء الخلايا حية، بينما يشترط التأثير القاتل فقدان الحيوية. (المحاضرة 7، الشريحة 8)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "A report describes bacterial killing but makes no claim about spores. Which term requires the fewest assumptions?",
+      "options": [
+        "Bacteriostatic",
+        "Bactericidal",
+        "Sterilizing",
+        "Sporicidal"
+      ],
+      "answer": 1,
+      "explanation": "يثبت الوصف قتل البكتيريا المستهدفة فقط، فلا يصح استنتاج قتل الأبواغ أو التعقيم الشامل. (المحاضرة 7، الشريحة 8)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Which component accounts for much of the antimicrobial action attributed to sunlight?",
+      "options": [
+        "Visible red light alone",
+        "Atmospheric pressure",
+        "Ultraviolet radiation",
+        "Radio waves"
+      ],
+      "answer": 2,
+      "explanation": "يسهم الجزء فوق البنفسجي في الأثر المضاد للميكروبات، والتعرض للشمس لا يضمن العقم. (المحاضرة 7، الشريحة 9)",
+      "figure": "b-radiation"
+    },
+    {
+      "q": "Why can the same nominal temperature give different outcomes in two heat treatments?",
+      "options": [
+        "All materials transmit heat identically",
+        "Exposure duration, heat type and biological load also matter",
+        "Heat has no effect on proteins",
+        "Temperature is the only relevant variable"
+      ],
+      "answer": 1,
+      "explanation": "يعتمد الأثر الحراري على نوع الحرارة والمدة وطبيعة الحمل الميكروبي إضافة إلى الحرارة نفسها. (المحاضرة 7، الشريحة 9)",
+      "figure": "b-heat"
+    },
+    {
+      "q": "Which broad category includes flaming and heating a metal item to redness?",
+      "options": [
+        "Moist heat",
+        "Dry heat",
+        "Ionizing radiation",
+        "Filtration"
+      ],
+      "answer": 1,
+      "explanation": "يدخل اللهب والتسخين حتى الاحمرار في تصنيف الحرارة الجافة. (المحاضرة 7، الشريحة 10)",
+      "figure": "b-heat"
+    },
+    {
+      "q": "Which method destroys the article itself by combustion rather than preserving it for reuse?",
+      "options": [
+        "Incineration",
+        "Nonionizing radiation",
+        "Moist heat",
+        "Ionizing radiation"
+      ],
+      "answer": 0,
+      "explanation": "الترميد يحول المادة القابلة للاحتراق إلى بقايا ولا يحافظ على الأداة لإعادة استخدامها. (المحاضرة 7، الشريحة 11)",
+      "figure": "b-heat"
+    },
+    {
+      "q": "Why is a hot-air oven classified differently from a steam chamber?",
+      "options": [
+        "Hot air is the heating medium instead of moist steam",
+        "Both rely on condensing steam as the primary heating medium",
+        "The oven removes organisms by sieving",
+        "Steam treatment is a dry oxidation method"
+      ],
+      "answer": 0,
+      "explanation": "يستعمل الفرن الهواء الساخن الجاف بينما تستعمل حجرة البخار حرارة رطبة. (المحاضرة 7، الشريحة 11)",
+      "figure": "b-heat"
+    },
+    {
+      "q": "Why do oils and powders appear under dry-heat examples in the lecture?",
+      "options": [
+        "Steam penetrates all oily materials better than air",
+        "All oily materials are volatile at room temperature",
+        "Water or steam may be incompatible with the material",
+        "Heating makes every powder water soluble"
+      ],
+      "answer": 2,
+      "explanation": "تُراعى موافقة وسيلة المعالجة لطبيعة المادة، فقد لا تلائم الرطوبة بعض الزيوت والمساحيق. (المحاضرة 7، الشريحة 11)",
+      "figure": "b-heat"
+    },
+    {
+      "q": "Which statement unites pasteurization, boiling and steam treatment without overstating their effectiveness?",
+      "options": [
+        "All rely exclusively on oxidation in dry air",
+        "All are forms of ionizing radiation",
+        "All guarantee sterilization",
+        "All involve moist heat but have different endpoints"
+      ],
+      "answer": 3,
+      "explanation": "تشترك في استخدام الحرارة الرطبة، لكن قدرتها على إزالة الأخطار الميكروبية وغايتها تختلف. (المحاضرة 7، الشريحة 12)",
+      "figure": "b-heat"
+    },
+    {
+      "q": "What molecular change is especially associated with moist heat?",
+      "options": [
+        "Thymine dimer formation",
+        "Protein denaturation and coagulation",
+        "Physical sieving of cells",
+        "Competitive antagonism at a receptor"
+      ],
+      "answer": 1,
+      "explanation": "تؤدي الحرارة الرطبة إلى اضطراب بنية البروتينات وتخثرها فتفقد وظائفها. (المحاضرة 7، الشريحة 13)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "Milk is processed to reduce pathogens while retaining food quality, without claiming sterility. Which term fits?",
+      "options": [
+        "Pasteurization",
+        "Disinfection",
+        "Sterilization",
+        "Antisepsis"
+      ],
+      "answer": 0,
+      "explanation": "تهدف البسترة إلى تقليل الأخطار المنقولة بالحليب مع الحفاظ على خواصه، ولا تجعل المنتج معقماً بالضرورة. (المحاضرة 7، الشريحة 13)",
+      "figure": "b-milk"
+    },
+    {
+      "q": "Which relationship distinguishes the Holder and flash concepts of pasteurization?",
+      "options": [
+        "The flash approach uses higher heat for a shorter interval",
+        "Both require identical exposure times",
+        "Holder treatment relies only on ultraviolet light",
+        "Flash treatment is mechanical filtration"
+      ],
+      "answer": 0,
+      "explanation": "يقارن الدرس بين معالجة أطول بحرارة أخفض ومعالجة سريعة بحرارة أعلى لتحقيق هدف البسترة. (المحاضرة 7، الشريحة 13)",
+      "figure": "b-milk"
+    },
+    {
+      "q": "Why can steam in a pressurized chamber reach a higher equilibrium temperature than boiling water in an open vessel?",
+      "options": [
+        "Pressure lowers the boiling point",
+        "Steam becomes nonionizing radiation",
+        "Pressure permanently destroys water molecules",
+        "Increased pressure raises the boiling point"
+      ],
+      "answer": 3,
+      "explanation": "يتطلب الغليان تساوي ضغط البخار مع الضغط المحيط، ورفع الضغط يرفع درجة الغليان. (المحاضرة 7، الشريحة 14)",
+      "figure": "b-heat"
+    },
+    {
+      "q": "Which objection best addresses the statement that boiling guarantees sterility?",
+      "options": [
+        "Some bacterial spores may remain viable",
+        "Only chemicals can sterilize",
+        "Boiling never affects vegetative cells",
+        "Steam has no antimicrobial effect"
+      ],
+      "answer": 0,
+      "explanation": "قد يقتل الغليان كثيراً من الأشكال الخضرية دون ضمان زوال جميع الأبواغ. (المحاضرة 7، الشريحة 14)",
+      "figure": "b-shield"
+    },
+    {
+      "q": "Which physical process relies primarily on separating microorganisms from a fluid rather than killing them in place?",
+      "options": [
+        "Filtration",
+        "Incineration",
+        "Ionizing radiation",
+        "Nonionizing radiation"
+      ],
+      "answer": 0,
+      "explanation": "يعتمد الترشيح على الاحتجاز والفصل الفيزيائي، لذلك لا يعني غياب الجسيم من الراشح أنه مات. (المحاضرة 7، الشريحة 15)",
+      "figure": "b-filter"
+    },
+    {
+      "q": "Why can filtration be relevant to a heat-sensitive pharmaceutical solution?",
+      "options": [
+        "It increases the therapeutic dose",
+        "It avoids exposing the product to destructive heat",
+        "It neutralizes every dissolved toxin",
+        "It necessarily kills all retained organisms"
+      ],
+      "answer": 1,
+      "explanation": "يسمح الفصل الفيزيائي بالحفاظ على مكونات حساسة للحرارة ولا يضمن إزالة كل مادة ذائبة. (المحاضرة 7، الشريحة 15)",
+      "figure": "b-filter"
+    },
+    {
+      "q": "A liquid has undergone validated bacterial filtration. Which further claim is not established by that fact alone?",
+      "options": [
+        "The method may suit a heat-labile product",
+        "The liquid is free of soluble bacterial products",
+        "The barrier has a specified retention range",
+        "The process used a physical barrier"
+      ],
+      "answer": 1,
+      "explanation": "قد تمر بعض الجزيئات الذائبة عبر حاجز يحتجز الخلايا، لذلك تختلف متطلبات إزالة الذيفانات عن إزالة الخلايا. (المحاضرة 7، الشريحة 15)",
+      "figure": "b-filter"
+    },
+    {
+      "q": "Which class contains both X-rays and gamma rays?",
+      "options": [
+        "Nonionizing radiation",
+        "Incineration",
+        "Moist heat",
+        "Ionizing radiation"
+      ],
+      "answer": 3,
+      "explanation": "الأشعة السينية وأشعة غاما من الإشعاعات المؤينة ذات الطاقة الكافية لإحداث التأين. (المحاضرة 7، الشريحة 16)",
+      "figure": "b-radiation"
+    },
+    {
+      "q": "How is ultraviolet light classified in the lecture’s comparison with gamma radiation?",
+      "options": [
+        "Moist heat",
+        "Filtration",
+        "Dry heat",
+        "Nonionizing radiation"
+      ],
+      "answer": 3,
+      "explanation": "يصنف الإشعاع فوق البنفسجي المستخدم في التطهير ضمن الإشعاع غير المؤين في هذه المقارنة. (المحاضرة 7، الشريحة 16)",
+      "figure": "b-radiation"
+    },
+    {
+      "q": "Which lesion links ultraviolet exposure to interference with DNA replication?",
+      "options": [
+        "Peptide bond cleavage only",
+        "Thymine dimers",
+        "Formation of additional ribosomes",
+        "Loss of the lipid bilayer alone"
+      ],
+      "answer": 1,
+      "explanation": "قد تتكون روابط بين قواعد ثايمين متجاورة فتشوّه بنية الدنا وتعيق نسخه. (المحاضرة 7، الشريحة 16)",
+      "figure": "b-dna"
+    },
+    {
+      "q": "Why are penetrating forms of radiation relevant to commercially prepackaged disposable devices?",
+      "options": [
+        "They can reach material inside suitable intact packaging",
+        "Disposable devices are naturally sterile",
+        "Radiation requires removal of all packaging",
+        "UV light penetrates all packaging equally"
+      ],
+      "answer": 0,
+      "explanation": "يمكن للإشعاع المؤين المناسب أن يخترق عبوات متوافقة ضمن عملية صناعية معتمدة، على عكس محدودية اختراق الأشعة فوق البنفسجية. (المحاضرة 7، الشريحة 16)",
+      "figure": "b-radiation"
+    },
+    {
+      "q": "Which variable is measured by thermal death time at a specified temperature and under defined conditions?",
+      "options": [
+        "Time to double the number of organisms",
+        "Minimum inhibitory drug concentration",
+        "The highest tolerable human dose",
+        "Minimum time to reach the specified killing endpoint"
+      ],
+      "answer": 3,
+      "explanation": "زمن الموت الحراري مقياس زمني مرتبط بدرجة حرارة ووسط ونقطة نهاية محددة. (المحاضرة 7، الشريحة 17)",
+      "figure": "b-clock"
+    },
+    {
+      "q": "Why is comparing two thermal death times without the test environment misleading?",
+      "options": [
+        "The surrounding material can change the observed effect of heat",
+        "Thermal death time measures drug potency",
+        "Time and temperature are interchangeable units",
+        "All suspensions have identical thermal behavior"
+      ],
+      "answer": 0,
+      "explanation": "قد تغير المكونات العضوية والوسط تأثير الحرارة، لذلك يلزم معرفة ظروف القياس للمقارنة. (المحاضرة 7، الشريحة 17)",
+      "figure": "b-clock"
+    },
+    {
+      "q": "Which property is used to separate the lecture’s liquid and gaseous agent categories?",
+      "options": [
+        "Site of bacterial DNA replication",
+        "Host immune response",
+        "Physical state of the agent in use",
+        "Organism shape"
+      ],
+      "answer": 2,
+      "explanation": "يقسم الجدول العوامل أولاً بحسب حالتها الفيزيائية عند الاستعمال ثم بحسب فئتها الكيميائية. (المحاضرة 7، الشريحة 18)",
+      "figure": "b-bottle"
+    },
+    {
+      "q": "To which chemical class do ethanol and isopropanol belong?",
+      "options": [
+        "Alcohols",
+        "Oxidizing agents",
+        "Halogens",
+        "Metallic salts"
+      ],
+      "answer": 0,
+      "explanation": "الإيثانول والأيزوبروبانول من الكحولات ويختلفان عن الفينولات والهالوجينات. (المحاضرة 7، الشريحة 19)",
+      "figure": "b-bottle"
+    },
+    {
+      "q": "Why may an aqueous alcohol formulation be more effective for skin antisepsis than absolute alcohol?",
+      "options": [
+        "Water facilitates protein denaturation",
+        "Absolute alcohol cannot evaporate",
+        "Water makes the formulation universally sporicidal",
+        "Water converts alcohol to a halogen"
+      ],
+      "answer": 0,
+      "explanation": "تسهم نسبة الماء في تمسخ البروتينات، لذلك لا تعني زيادة تركيز الكحول دائماً زيادة الفعالية. (المحاضرة 7، الشريحة 19)",
+      "figure": "b-hand"
+    },
+    {
+      "q": "Which group includes silver nitrate in the historical examples of chemical control?",
+      "options": [
+        "Metallic salts",
+        "Alkylating agents",
+        "Alcohols",
+        "Surface-active agents"
+      ],
+      "answer": 0,
+      "explanation": "نترات الفضة ملح فلزي ويوردها الدرس مثالاً تاريخياً ضمن مركبات المعادن. (المحاضرة 7، الشريحة 19)",
+      "figure": "b-bottle"
+    },
+    {
+      "q": "Which classification is correct for chlorhexidine in a product approved for intact skin preparation?",
+      "options": [
+        "Heavy-metal salt",
+        "Antiseptic biguanide",
+        "Systemic beta-lactam",
+        "Gaseous sterilant"
+      ],
+      "answer": 1,
+      "explanation": "الكلورهكسيدين من البيغوانيدات ويستعمل في مستحضرات مخصصة لتطهير الجلد. (المحاضرة 7، الشريحة 19)",
+      "figure": "b-hand"
+    },
+    {
+      "q": "Which class best describes hydrogen peroxide in the disinfectant list?",
+      "options": [
+        "Halogens",
+        "Alkylating agents",
+        "Oxidizing agents",
+        "Metallic salts"
+      ],
+      "answer": 2,
+      "explanation": "بيروكسيد الهيدروجين من العوامل المؤكسدة ويختلف عن مركبات الألكلة. (المحاضرة 7، الشريحة 20)",
+      "figure": "b-bottle"
+    },
+    {
+      "q": "Which periodic-table family includes the active elements in iodine- and chlorine-based disinfectants?",
+      "options": [
+        "Alkylating agents",
+        "Halogens",
+        "Oxidizing agents",
+        "Metallic salts"
+      ],
+      "answer": 1,
+      "explanation": "اليود والكلور من الهالوجينات وتندرج مركباتهما المطهرة ضمن هذه المجموعة. (المحاضرة 7، الشريحة 20)",
+      "figure": "b-bottle"
+    },
+    {
+      "q": "Which chemical action links ethylene oxide and formaldehyde in the lecture classification?",
+      "options": [
+        "Alkylating agents",
+        "Metallic salts",
+        "Oxidizing agents",
+        "Alcohols"
+      ],
+      "answer": 0,
+      "explanation": "يصنف الدرس هاتين المادتين ضمن العوامل المؤلكلة القادرة على تعديل الجزيئات الحيوية. (المحاضرة 7، الشريحة 20)",
+      "figure": "b-bottle"
+    },
+    {
+      "q": "Which category includes detergent-like quaternary ammonium compounds?",
+      "options": [
+        "Halogens",
+        "Surface-active agents",
+        "Alkylating agents",
+        "Phenolics"
+      ],
+      "answer": 1,
+      "explanation": "مركبات الأمونيوم الرباعية من المواد الكاتيونية الفعالة سطحياً. (المحاضرة 7، الشريحة 20)",
+      "figure": "b-surface"
+    },
+    {
+      "q": "Which pair of properties explains both rapid evaporation and a fire hazard for some disinfectants?",
+      "options": [
+        "Solubility and opacity",
+        "Viscosity and ionization",
+        "Volatility and flammability",
+        "Potency and selectivity"
+      ],
+      "answer": 2,
+      "explanation": "التطاير يفسر سرعة التبخر وقابلية الاشتعال تفسر خطر الحريق، وهما مستقلان عن طيف التأثير. (المحاضرة 7، الشريحة 21)",
+      "figure": "b-bottle"
+    },
+    {
+      "q": "Which investigator is linked with selective chemotherapy and the 1908 Nobel Prize in immunology?",
+      "options": [
+        "Louis Pasteur",
+        "Antonie van Leeuwenhoek",
+        "Paul Ehrlich",
+        "Robert Hooke"
+      ],
+      "answer": 2,
+      "explanation": "يرتبط بول إرليخ بمفهوم العلاج الكيميائي الانتقائي وتقاسم جائزة الطب سنة 1908 لأعمال المناعة. (المحاضرة 7، الشريحة 22)",
+      "figure": "b-history"
+    },
+    {
+      "q": "Which term explicitly includes natural, semisynthetic and fully synthetic anti-infective substances?",
+      "options": [
+        "Antiseptic only",
+        "Natural antibiotic only",
+        "Cytotoxic anticancer agent only",
+        "Antimicrobial agent"
+      ],
+      "answer": 3,
+      "explanation": "العامل المضاد للميكروبات أوسع من التعريف التاريخي للمضاد الحيوي الطبيعي ويشمل المواد المصنعة. (المحاضرة 7، الشريحة 22)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "A drug targets a microbial structure absent from human cells. Which desirable property does this illustrate?",
+      "options": [
+        "Pharmacokinetics",
+        "Therapeutic index",
+        "Spectrum of activity",
+        "Selective toxicity"
+      ],
+      "answer": 3,
+      "explanation": "تسمح الفروق بين الميكروب وخلايا الإنسان بتوجيه التأثير للميكروب وتقليل أذية المضيف. (المحاضرة 7، الشريحة 22)",
+      "figure": "b-target"
+    },
+    {
+      "q": "Which property describes antimicrobial activity per unit mass of a drug?",
+      "options": [
+        "Potency",
+        "Pharmacokinetics",
+        "Spectrum of activity",
+        "Therapeutic index"
+      ],
+      "answer": 0,
+      "explanation": "تعبر القوة الدوائية عن مقدار النشاط لكل وحدة كتلة ولا تصف بالضرورة اتساع الطيف أو الأمان. (المحاضرة 7، الشريحة 22)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Why can the term chemotherapy refer to both infectious disease and oncology?",
+      "options": [
+        "Chemotherapy refers only to external disinfection",
+        "All infections arise from cancer",
+        "It encompasses drug treatment directed at disease-causing agents or malignant cells",
+        "All anticancer agents are antibiotics"
+      ],
+      "answer": 2,
+      "explanation": "المفهوم واسع ويشمل استهداف العوامل الممرضة أو الخلايا الخبيثة بمواد دوائية. (المحاضرة 7، الشريحة 23)",
+      "figure": "b-target"
+    },
+    {
+      "q": "Which endpoint refers to at least a 99.9% reduction in viable bacteria under specified conditions?",
+      "options": [
+        "Post-antibiotic effect",
+        "MBC",
+        "MAC",
+        "MIC"
+      ],
+      "answer": 1,
+      "explanation": "التركيز الأدنى القاتل يرتبط بانخفاض عدد الخلايا الحية بمقدار 99.9 بالمئة على الأقل وفق تعريف الاختبار. (المحاضرة 7، الشريحة 24)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "Why can a drug prevent visible growth without meeting the bactericidal endpoint?",
+      "options": [
+        "Growth and death are identical endpoints",
+        "Any inhibitory effect proves sterility",
+        "Only viruses can remain viable",
+        "Viable cells may remain despite inhibited multiplication"
+      ],
+      "answer": 3,
+      "explanation": "يثبت غياب النمو الظاهر التثبيط، أما الحكم على القتل فيتطلب دليلاً على فقد الحيوية. (المحاضرة 7، الشريحة 24)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "Which abbreviation does this lecture use for the concentration associated with a tenfold reduction in growth?",
+      "options": [
+        "MBC",
+        "Post-antibiotic effect",
+        "MAC",
+        "MIC"
+      ],
+      "answer": 2,
+      "explanation": "تستخدم المحاضرة اختصار MAC لهذا التعريف الدراسي، وهو مختلف عن التركيز المثبط الأدنى وعن القاتل الأدنى. (المحاضرة 7، الشريحة 24)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "Which set is typically classified as bactericidal in the lecture?",
+      "options": [
+        "Chloramphenicol, sulfonamides and beta-lactams",
+        "Tetracyclines, aminoglycosides and sulfonamides",
+        "Beta-lactams, aminoglycosides and fluoroquinolones",
+        "Sulfonamides, tetracyclines and chloramphenicol"
+      ],
+      "answer": 2,
+      "explanation": "هذه الفئات الثلاث توصف عادة بالتأثير القاتل، مع إمكان اختلاف الأثر الفعلي حسب الدواء والممرض. (المحاضرة 7، الشريحة 25)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Why does the lecture emphasize bactericidal activity in infective endocarditis?",
+      "options": [
+        "Bacteriostatic drugs are never absorbed",
+        "Bactericidal drugs lack host toxicity",
+        "Every bactericidal drug reaches every site",
+        "Host clearance within vegetations may be limited"
+      ],
+      "answer": 3,
+      "explanation": "قد يصعب على دفاعات المضيف التخلص من الجراثيم داخل النباتات الصمامية، فتزداد أهمية العلاج القاتل المناسب. (المحاضرة 7، الشريحة 25)",
+      "figure": "b-heart"
+    },
+    {
+      "q": "Which pair is commonly classified as bacteriostatic in the lecture?",
+      "options": [
+        "Fluoroquinolones and penicillins",
+        "Sulfonamides and chloramphenicol",
+        "Cephalosporins and aminoglycosides",
+        "Penicillins and aminoglycosides"
+      ],
+      "answer": 1,
+      "explanation": "السلفوناميدات والكلورامفينيكول مثالان تقليديان للتثبيط القابل للعكس في كثير من السياقات. (المحاضرة 7، الشريحة 26)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Suppression persists after the antibiotic concentration falls below the MIC. What is this called?",
+      "options": [
+        "MIC",
+        "MIC₉₀",
+        "Post-antibiotic effect",
+        "MBC"
+      ],
+      "answer": 2,
+      "explanation": "تسمى فترة استمرار كبح النمو بعد هبوط التركيز دون الحد المثبط بالأثر التالي للمضاد. (المحاضرة 7، الشريحة 26)",
+      "figure": "b-clock"
+    },
+    {
+      "q": "Why may immune status influence the clinical response to a bacteriostatic agent?",
+      "options": [
+        "The drug acts only on human antibodies",
+        "Growth inhibition guarantees immediate eradication",
+        "Immunity determines the tablet strength",
+        "Host defenses help clear organisms whose multiplication has been suppressed"
+      ],
+      "answer": 3,
+      "explanation": "يسمح إيقاف التكاثر لدفاعات المضيف بالمساهمة في التخلص من الجراثيم الباقية. (المحاضرة 7، الشريحة 26)",
+      "figure": "b-target"
+    },
+    {
+      "q": "Which value is the lowest concentration preventing visible growth for the organism being considered?",
+      "options": [
+        "Post-antibiotic effect",
+        "MBC",
+        "MIC",
+        "MIC₉₀"
+      ],
+      "answer": 2,
+      "explanation": "التركيز المثبط الأدنى هو أقل تركيز يمنع النمو المرئي وفق الشروط المحددة. (المحاضرة 7، الشريحة 27)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "Which measure summarizes the inhibitory threshold covering at least 90% of a collection of isolates?",
+      "options": [
+        "MAC",
+        "MBC",
+        "Post-antibiotic effect",
+        "MIC₉₀"
+      ],
+      "answer": 3,
+      "explanation": "يعبر MIC₉₀ عن تغطية تسعين بالمئة من مجموعة عزلات، ولا يعني قتل تسعين بالمئة من خلايا عزلة واحدة. (المحاضرة 7، الشريحة 27)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "A report gives MIC₉₀ for 200 isolates. At least how many isolates are inhibited at that concentration?",
+      "options": [
+        "90",
+        "199.8",
+        "180",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "نضرب 200 في 0.90 فيكون الحد الأدنى 180 عزلة. (المحاضرة 7، الشريحة 27)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "Drug X has an MBC/MIC ratio of 4. Using the lecture’s inclusive cutoff of ≤4, how is it classified?",
+      "options": [
+        "Bacteriostatic because 4 is excluded",
+        "Ineffective because the values differ",
+        "Bactericidal by this criterion",
+        "Sporicidal by definition"
+      ],
+      "answer": 2,
+      "explanation": "يتضمن الحد المذكور الرقم أربعة نفسه، وهذا تصنيف مخبري تقريبي لا يضمن الفعالية السريرية. (المحاضرة 7، الشريحة 27)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "A hypothetical drug has a maximum tolerated dose of 240 units and minimum curative dose of 30 units. What is its chemotherapeutic index?",
+      "options": [
+        "8",
+        "270",
+        "0.125",
+        "210"
+      ],
+      "answer": 0,
+      "explanation": "نحسب نسبة الجرعة القصوى المحتملة إلى الجرعة الدنيا الشافية أي 240 ÷ 30 = 8. (المحاضرة 7، الشريحة 28)",
+      "figure": "b-scale"
+    },
+    {
+      "q": "Which comparison supports a wider therapeutic margin, all else being equal?",
+      "options": [
+        "A toxic dose equal to the effective dose",
+        "A smaller separation between toxic and effective doses",
+        "A lower toxic dose at the same effective dose",
+        "A toxic-to-effective dose ratio of 12 rather than 3"
+      ],
+      "answer": 3,
+      "explanation": "كلما اتسعت المسافة النسبية بين الجرعة الفعالة والسامة زاد هامش الأمان عادة. (المحاضرة 7، الشريحة 28)",
+      "figure": "b-scale"
+    },
+    {
+      "q": "Which item belongs primarily to the host side of antimicrobial selection?",
+      "options": [
+        "Target organism identity",
+        "Drug acquisition cost",
+        "Intrinsic spectrum of the drug",
+        "Pregnancy"
+      ],
+      "answer": 3,
+      "explanation": "الحمل من خصائص المريض التي قد تغير سلامة الاختيار، أما الطيف والتكلفة فمن خصائص العلاج. (المحاضرة 7، الشريحة 29)",
+      "figure": "b-target"
+    },
+    {
+      "q": "Which property links route of administration, distribution to the infection site and drug elimination?",
+      "options": [
+        "Potency",
+        "Selective toxicity",
+        "Pharmacokinetics",
+        "Therapeutic index"
+      ],
+      "answer": 2,
+      "explanation": "تدرس الحرائك الدوائية الامتصاص والتوزيع والاستقلاب والإطراح، وتحدد التعرض في موقع الإصابة. (المحاضرة 7، الشريحة 29)",
+      "figure": "b-target"
+    },
+    {
+      "q": "Which three participants form the chemotherapeutic triangle?",
+      "options": [
+        "Dose, route and cost",
+        "Skin, mucosa and bloodstream",
+        "Drug, package and shelf life",
+        "Host, pathogen and drug"
+      ],
+      "answer": 3,
+      "explanation": "تربط العلاقة الثلاثية دفاعات المضيف وإمراضية العامل المسبب وفعالية الدواء وسميته. (المحاضرة 7، الشريحة 30)",
+      "figure": "b-triangle"
+    },
+    {
+      "q": "The organism is susceptible, but the patient develops dose-related toxicity. Which edge of the triangle best explains the limitation?",
+      "options": [
+        "Host–pathogen only",
+        "Drug–host",
+        "Drug–pathogen only",
+        "Pathogen–pathogen"
+      ],
+      "answer": 1,
+      "explanation": "تنشأ السمية من تأثير الدواء في المضيف حتى لو كان تأثيره على الممرض مناسباً. (المحاضرة 7، الشريحة 30)",
+      "figure": "b-triangle"
+    },
+    {
+      "q": "Which anticancer class includes doxorubicin?",
+      "options": [
+        "Anthracyclines",
+        "Taxanes",
+        "Epothilones",
+        "Kinase inhibitors"
+      ],
+      "answer": 0,
+      "explanation": "الدوكسوروبيسين مثال للأنثراسيكلينات الواردة ضمن أدوية الأورام. (المحاضرة 7، الشريحة 31)",
+      "figure": "b-drugs"
+    },
+    {
+      "q": "Which group in the chemotherapy overview disrupts cytoskeletal dynamics through microtubules?",
+      "options": [
+        "Sulfonamides",
+        "Halogens",
+        "Beta-lactams",
+        "Taxanes"
+      ],
+      "answer": 3,
+      "explanation": "ترتبط التاكسانات بالأنيبيبات الدقيقة وتؤثر في ديناميكيتها اللازمة للانقسام. (المحاضرة 7، الشريحة 31)",
+      "figure": "b-protein"
+    },
+    {
+      "q": "An organism is reported susceptible but drug exposure at the infected site is inadequate. What principle was missed?",
+      "options": [
+        "Only the laboratory result matters",
+        "Effective local concentration for an appropriate duration",
+        "All agents have identical tissue distribution",
+        "Greater spectrum always guarantees success"
+      ],
+      "answer": 1,
+      "explanation": "لا يكفي تقرير الحساسية من دون وصول الدواء للموقع بتركيز ومدة مناسبين للحالة. (المحاضرة 7، الشريحة 32)",
+      "figure": "b-chart"
+    },
+    {
+      "q": "Which measure is particularly relevant to a time-dependent antimicrobial effect?",
+      "options": [
+        "Tablet mass alone",
+        "Peak concentration alone regardless of duration",
+        "Time that free drug concentration exceeds the MIC",
+        "Number of available formulations"
+      ],
+      "answer": 2,
+      "explanation": "يرتبط التأثير المعتمد على الزمن بمدة بقاء التركيز الحر فوق الحد المثبط، وتختلف الأهداف حسب الدواء. (المحاضرة 7، الشريحة 32)",
+      "figure": "b-clock"
+    },
+    {
+      "q": "Combined activity exceeds the expected additive effect. Which interaction is present?",
+      "options": [
+        "Additivity",
+        "Antagonism",
+        "Post-antibiotic effect",
+        "Synergism"
+      ],
+      "answer": 3,
+      "explanation": "التآزر يعني أن التأثير المشترك تجاوز التأثير الجمعي المتوقع. (المحاضرة 7، الشريحة 33)",
+      "figure": "b-combo"
+    },
+    {
+      "q": "The observed response to a pair equals the expected sum in the specified model. Which interaction fits?",
+      "options": [
+        "Additivity",
+        "Synergism",
+        "Antagonism",
+        "Post-antibiotic effect"
+      ],
+      "answer": 0,
+      "explanation": "الإضافة تعني أن الفعل المشترك يساوي الأثر المتوقع بجمع المساهمتين وفق النموذج. (المحاضرة 7، الشريحة 33)",
+      "figure": "b-combo"
+    },
+    {
+      "q": "One antimicrobial reduces the effect expected from another. Which interaction is illustrated?",
+      "options": [
+        "Post-antibiotic effect",
+        "Antagonism",
+        "Synergism",
+        "Additivity"
+      ],
+      "answer": 1,
+      "explanation": "التضاد يعني أن أحد العاملين ينقص أثر الآخر مقارنة بالمتوقع. (المحاضرة 7، الشريحة 33)",
+      "figure": "b-combo"
+    },
+    {
+      "q": "A skin preparation and a countertop product contain related active chemicals. What determines whether the term antisepsis applies?",
+      "options": [
+        "Use of an appropriate preparation on living tissue",
+        "The chemical name alone",
+        "Whether the product is in a spray bottle",
+        "Absence of a fragrance"
+      ],
+      "answer": 0,
+      "explanation": "يرتبط المفهوم بموضع التطبيق على نسيج حي وبسلامة المستحضر لهذا الغرض. (المحاضرة 7، الشريحة 34)",
+      "figure": "b-hand"
+    },
+    {
+      "q": "A drug is very active per milligram but toxic near its effective dose. How should it be described?",
+      "options": [
+        "Broad spectrum with guaranteed safety",
+        "Low potency with no host effects",
+        "High potency with a narrow safety margin",
+        "Low potency with a wide safety margin"
+      ],
+      "answer": 2,
+      "explanation": "قوة الدواء لكل وحدة كتلة لا تحدد هامش أمانه، وتقارب الجرعتين الفعالة والسامة يضيّق الهامش. (المحاضرة 7، الشريحة 35)",
+      "figure": "b-scale"
+    }
+  ]
+}
