@@ -1,5 +1,6 @@
 {
   "title": "Lec 5: Adaptive Immune Response",
+  "revision": 2,
   "questions": [
     {
       "q": "Which comparison correctly links the two adaptive branches to their major targets?",
@@ -101,7 +102,7 @@
       "explanation": "يُدخل اللقاح مستضدًا أو يتيح للجسم إنتاجه لتحفيز استجابة مناعية ذاتية، فتكون المناعة اصطناعية فعالة. (المحاضرة 5، الشريحة 4)"
     },
     {
-      "q": "Which branch of the cell lineage diagram contains both plasma cells and memory B cells?",
+      "q": "Which hematopoietic lineage branch gives rise to both plasma cells and memory B cells?",
       "options": [
         "T-cell progenitor branch",
         "Granulocyte branch",
@@ -486,7 +487,7 @@
       "explanation": "يُضاعف التكاثر النسيلي عدد الخلايا البائية الموافقة للمستضد قبل أن تتمايز إلى خلايا منفّذة وأخرى للذاكرة. (المحاضرة 5، الشريحة 14)"
     },
     {
-      "q": "In the activation diagram, which signal travels from the activated helper T cell to the B cell?",
+      "q": "Which soluble signals can activated helper T cells send to B cells during activation?",
       "options": [
         "C3b deposits",
         "Cytokines",
@@ -497,7 +498,7 @@
       "explanation": "تُفرز الخلية التائية المساعدة سيتوكينات تدعم نمو الخلية البائية وتمايزها عند تلقي إشارات التنشيط المناسبة. (المحاضرة 5، الشريحة 14)"
     },
     {
-      "q": "Which two molecules coat the bacterium in the opsonization diagram?",
+      "q": "Which pair of opsonins can coat a bacterium and promote phagocytosis?",
       "options": [
         "IgG and C3b",
         "IgA and perforin",
@@ -508,7 +509,7 @@
       "explanation": "يعمل IgG والجزء C3b كواسمين على سطح البكتيريا، ويملك كل منهما مستقبلًا مناسبًا على البلعمية. (المحاضرة 5، الشريحة 15)"
     },
     {
-      "q": "Which receptor is labeled CD16 on the macrophage in the diagram?",
+      "q": "What type of receptor is CD16 on a macrophage?",
       "options": [
         "A C3b receptor",
         "An Fc receptor for IgG",
@@ -516,7 +517,7 @@
         "A receptor for IL-2"
       ],
       "answer": 1,
-      "explanation": "يرمز CD16 في الرسم إلى مستقبل يتعرّف على الجزء الثابت Fc من IgG المرتبط بالهدف. (المحاضرة 5، الشريحة 15)"
+      "explanation": "يرمز CD16 إلى مستقبل يتعرّف على الجزء الثابت Fc من IgG المرتبط بالهدف. (المحاضرة 5، الشريحة 15)"
     },
     {
       "q": "A bacterium carries C3b but no antibody. Which receptor can still support its uptake by a macrophage?",
@@ -574,7 +575,7 @@
       "explanation": "تتخصّص الخلية البلازمية بالإفراز الكثيف، بينما تبقى خلية الذاكرة البائية جاهزة للاستجابة السريعة عند عودة المستضد. (المحاضرة 5، الشريحة 16)"
     },
     {
-      "q": "In the viral neutralization diagram, which interaction is blocked by antibodies?",
+      "q": "Which interaction can neutralizing antibodies block to prevent a coronavirus from attaching to an ACE2-expressing host cell?",
       "options": [
         "CD4 binding to MHC II",
         "IL-2 binding to a T-cell receptor for IL-2",
@@ -585,7 +586,7 @@
       "explanation": "تغطي الأجسام المضادة المعادِلة موقع الارتباط على البروتين الشوكي، فتعيق اتصاله بمستقبل ACE2 على خلية الإنسان. (المحاضرة 5، الشريحة 17)"
     },
     {
-      "q": "At what stage does the illustrated neutralizing antibody exert its direct effect?",
+      "q": "At what stage can a neutralizing antibody targeting a viral surface protein prevent infection?",
       "options": [
         "Before the free virus attaches to its host cell",
         "During MHC I synthesis inside the host cell",
@@ -593,10 +594,10 @@
         "After a cytotoxic T cell releases granules"
       ],
       "answer": 0,
-      "explanation": "يوضّح الرسم تعطيل ارتباط الفيروس الحر بالخلية قبل دخوله، وتختلف هذه الخطوة عن قتل الخلايا المصابة. (المحاضرة 5، الشريحة 17)"
+      "explanation": "تمنع هذه الأجسام المضادة التصاق الفيروس الحر بالخلية قبل دخوله، وتختلف هذه الخطوة عن قتل الخلايا المصابة. (المحاضرة 5، الشريحة 17)"
     },
     {
-      "q": "Which signal from Th1 cells is shown acting on both B cells and macrophages?",
+      "q": "Which Th1 cytokine acts on both B cells and macrophages?",
       "options": [
         "IFN-γ",
         "IL-5",
@@ -607,7 +608,7 @@
       "explanation": "يدعم الإنترفيرون غاما تنشيط البلعميات وتكوين أنواع من IgG تساعد في وسم الميكروبات. (المحاضرة 5، الشريحة 18)"
     },
     {
-      "q": "What antibody property is highlighted on the B-cell side of the Th1 diagram?",
+      "q": "Which antibody response can Th1 cells promote to help phagocytes clear bacteria?",
       "options": [
         "IgG that promotes opsonization and complement binding",
         "IgA that directly kills infected host cells",
@@ -615,7 +616,7 @@
         "IgD that acts only as a soluble toxin"
       ],
       "answer": 0,
-      "explanation": "يبيّن الرسم إنتاج أنماط من IgG ترتبط بالمتممة وتسهّل التقاط البكتيريا بواسطة مستقبلات Fc على البلعميات. (المحاضرة 5، الشريحة 18)"
+      "explanation": "تعزّز استجابة Th1 إنتاج أنماط من IgG ترتبط بالمتممة وتسهّل التقاط البكتيريا بواسطة مستقبلات Fc على البلعميات. (المحاضرة 5، الشريحة 18)"
     },
     {
       "q": "What is the result of classical macrophage activation in the Th1 pathway?",
@@ -629,7 +630,7 @@
       "explanation": "تزيد إشارات Th1، ولا سيما الإنترفيرون غاما، قدرة البلعميات على قتل الميكروبات التي ابتلعتها. (المحاضرة 5، الشريحة 18)"
     },
     {
-      "q": "Which cell first contains Mycobacterium tuberculosis in the granuloma diagram?",
+      "q": "Which cell initially harbors Mycobacterium tuberculosis during granuloma formation?",
       "options": [
         "T lymphocyte",
         "Plasma cell",
@@ -637,10 +638,10 @@
         "Eosinophil"
       ],
       "answer": 2,
-      "explanation": "يبدأ تسلسل الرسم ببلعمية كبيرة تحمل المتفطّرة السلية، ثم تتجمع خلايا أخرى حولها. (المحاضرة 5، الشريحة 19)"
+      "explanation": "تحتوي البلعمية الكبيرة على المتفطّرة السلية في البداية، ثم تتجمع خلايا أخرى حولها. (المحاضرة 5، الشريحة 19)"
     },
     {
-      "q": "Which sequence follows the stages of granuloma development illustrated in the lecture?",
+      "q": "Which sequence describes the stages of granuloma development in the lecture model?",
       "options": [
         "Innate granuloma → chronic granuloma → infection → immune granuloma",
         "Infection → innate granuloma → immune granuloma → chronic granuloma",
@@ -659,10 +660,10 @@
         "Erythrocytes"
       ],
       "answer": 0,
-      "explanation": "تُمثّل النقاط الداكنة في الرسم خلايا تائية تتجمع حول البلعميات والوحيدات والعدلات والخلايا المتغصنة مع بدء الاستجابة النوعية. (المحاضرة 5، الشريحة 19)"
+      "explanation": "تتجمع الخلايا التائية حول البلعميات والوحيدات والعدلات والخلايا المتغصنة مع بدء الاستجابة المناعية النوعية. (المحاضرة 5، الشريحة 19)"
     },
     {
-      "q": "Which features distinguish the chronic granuloma in the final panel?",
+      "q": "Which features distinguish a chronic granuloma from an earlier immune granuloma?",
       "options": [
         "An isolated infected macrophage without other cells",
         "Fibrotic encapsulation with foamy and epithelioid macrophages",
@@ -684,7 +685,7 @@
       "explanation": "تُعالج الخلية العارضة البروتينات الفيروسية إلى ببتيدات قصيرة، وتعرضها على MHC II للتعرّف المساعد. (المحاضرة 5، الشريحة 20)"
     },
     {
-      "q": "In the antiviral response diagram, which cytokine from an activated helper T cell supports cytotoxic T-cell expansion?",
+      "q": "During an antiviral response, which cytokine from an activated helper T cell supports cytotoxic T-cell expansion?",
       "options": [
         "IL-5",
         "IL-2",
@@ -706,7 +707,7 @@
       "explanation": "تمنع الأجسام المضادة الفيروس الحر من دخول خلايا جديدة، وتتولى الخلايا التائية السامة إزالة الخلايا التي أُصيبت بالفعل. (المحاضرة 5، الشريحة 20)"
     },
     {
-      "q": "Which memory populations appear downstream of antiviral activation in the diagram?",
+      "q": "Which memory cell populations can develop after an adaptive antiviral response?",
       "options": [
         "Memory plasma cells and mast cells only",
         "Memory CD4+ cells, memory CD8+ cells and memory B cells",
@@ -714,7 +715,7 @@
         "Memory basophils and monocytes only"
       ],
       "answer": 1,
-      "explanation": "يبين الرسم تفرّع خلايا ذاكرة من المسارات التائية المساعدة والتائية السامة والبائية، ما يدعم سرعة الاستجابة اللاحقة. (المحاضرة 5، الشريحة 20)"
+      "explanation": "تنشأ خلايا الذاكرة من المسارات التائية المساعدة والتائية السامة والبائية، ما يدعم سرعة الاستجابة اللاحقة. (المحاضرة 5، الشريحة 20)"
     },
     {
       "q": "What provides antigen specificity on both CD4+ and CD8+ T lymphocytes?",
@@ -981,7 +982,7 @@
       "explanation": "تحتوي حبيبات الخلايا التائية السامة على بيرفورين يساعد على دخول الغرانزيمات، وإنزيمات غرانزيم تحفّز موت الخلية. (المحاضرة 5، الشريحة 25)"
     },
     {
-      "q": "In the cytotoxic T-cell diagram, which molecule forms pores that facilitate granzyme entry?",
+      "q": "Which molecule released by cytotoxic T cells forms pores that facilitate granzyme entry?",
       "options": [
         "Caspase",
         "IL-12",
@@ -992,7 +993,7 @@
       "explanation": "يُحدث البيرفورين مسامًا غشائية تساعد الغرانزيمات على الوصول إلى داخل الخلية المستهدفة. (المحاضرة 5، الشريحة 26)"
     },
     {
-      "q": "What intracellular enzymes are activated by granzymes in the illustrated killing pathway?",
+      "q": "Which intracellular enzymes do granzymes activate during target-cell killing?",
       "options": [
         "Interleukins",
         "Caspases",
@@ -1003,7 +1004,7 @@
       "explanation": "تنشّط الغرانزيمات إنزيمات الكاسبيز داخل الخلية، فتبدأ سلسلة تفكيك منظّم لمكوّناتها. (المحاضرة 5، الشريحة 26)"
     },
     {
-      "q": "What is the final outcome of the perforin–granzyme pathway shown in the figure?",
+      "q": "What is the final outcome of the perforin–granzyme pathway?",
       "options": [
         "Antibody secretion by the target cell",
         "Clonal expansion of the target cell",
@@ -1025,7 +1026,7 @@
       "explanation": "تحدّ الخلايا التائية التنظيمية من نشاط التائيات المساعدة CD4+ والتائيات السامة CD8+، وتسمى أيضًا الخلايا الكابحة. (المحاضرة 5، الشريحة 27)"
     },
     {
-      "q": "If regulatory T-cell activity falls, what is the most direct expected change in the pathways shown?",
+      "q": "If regulatory T-cell activity falls, what is the most direct expected change in effector T-cell responses?",
       "options": [
         "Loss of the capacity of IgG to bind antigen",
         "Less inhibition of CD4+ and CD8+ effector responses",
@@ -1036,7 +1037,7 @@
       "explanation": "يخفّ الكبح الذي تمارسه الخلايا التنظيمية عند نقص نشاطها، وقد تنشط الاستجابة التائية المنفّذة بشكل مفرط. (المحاضرة 5، الشريحة 27)"
     },
     {
-      "q": "Which immunoglobulin acts as a monomeric surface receptor during the B-cell induction step illustrated here?",
+      "q": "Which of these immunoglobulins acts as a monomeric surface receptor on a naive B cell?",
       "options": [
         "IgM",
         "IgE",
@@ -1069,7 +1070,7 @@
       "explanation": "يلتقط مستقبل الخلية البائية المستضد، ثم تعرض الخلية ببتيدات منه على التائية المساعدة لتتلقى إشارات الدعم. (المحاضرة 5، الشريحة 28)"
     },
     {
-      "q": "In the B-cell fate diagram, which daughter population retains surface receptors for future antigen encounters?",
+      "q": "After B-cell activation, which daughter population retains surface receptors for future antigen encounters?",
       "options": [
         "Memory B cells",
         "Cytotoxic T cells",
@@ -1124,7 +1125,7 @@
       "explanation": "تختلف بنية المناطق المتغيّرة بين الأجسام المضادة، فتحدد شكل موقع الارتباط والمحدّد المستضدي الملائم له. (المحاضرة 5، الشريحة 30)"
     },
     {
-      "q": "Which chains form the stem of the Y-shaped antibody shown in the lecture?",
+      "q": "Which chains form the stem of a Y-shaped antibody?",
       "options": [
         "One heavy and one light chain",
         "Two free secretory components",
@@ -1132,7 +1133,7 @@
         "The two light chains"
       ],
       "answer": 2,
-      "explanation": "يُظهر الرسم استمرار السلسلتين الثقيلتين في الساق، بينما تقتصر السلسلتان الخفيفتان على الذراعين. (المحاضرة 5، الشريحة 30)"
+      "explanation": "تمتد السلسلتان الثقيلتان لتشكّلا الساق، بينما تقتصر السلسلتان الخفيفتان على الذراعين. (المحاضرة 5، الشريحة 30)"
     },
     {
       "q": "Which arrangement describes the common secreted form of IgM?",
@@ -1157,7 +1158,7 @@
       "explanation": "تتألف الصيغة الإفرازية الشائعة لـ IgA من وحدتين مع مكوّن إفرازي، وتحمل أربع نقاط ارتباط محتملة. (المحاضرة 5، الشريحة 31)"
     },
     {
-      "q": "Which three antibody classes are shown as monomers with two antigen-binding sites each?",
+      "q": "Which three antibody classes typically circulate as monomers with two antigen-binding sites each?",
       "options": [
         "IgM, IgG and secretory IgA",
         "Pentameric IgM, IgE and IgG",
@@ -1165,7 +1166,7 @@
         "IgG, IgE and IgD"
       ],
       "answer": 3,
-      "explanation": "تظهر IgG وIgE وIgD كوحدات أحادية ثنائية الارتباط، بخلاف الشكلين المرسومين لـ IgM وIgA الإفرازي. (المحاضرة 5، الشريحة 31)"
+      "explanation": "توجد IgG وIgE وIgD عادة كوحدات أحادية ثنائية الارتباط، بخلاف IgM الخماسي وIgA الإفرازي الثنائي. (المحاضرة 5، الشريحة 31)"
     },
     {
       "q": "Which heavy-chain symbols correspond to IgM, IgG and IgA, in that order?",
@@ -1322,7 +1323,7 @@
       "explanation": "تحتاج الاستجابة الثانوية إلى ذاكرة سابقة للمستضد نفسه. لا يُعدّ التعرّض السابق لمستضد مختلف تهيئة نوعية له. (المحاضرة 5، الشريحة 32)"
     },
     {
-      "q": "Which antibody curve begins rising first after the first antigen exposure in the graph?",
+      "q": "During a primary antibody response, in which order do serum antibody levels typically start to rise?",
       "options": [
         "IgE before IgA",
         "IgD before IgM",
@@ -1333,7 +1334,7 @@
       "explanation": "يبدأ منحنى IgM بالارتفاع أولًا في الاستجابة الأولية، ثم يتبعه منحنى IgG ويستمر مدة أطول. (المحاضرة 5، الشريحة 33)"
     },
     {
-      "q": "At approximately what day does the primary IgG curve peak in the lecture graph?",
+      "q": "In the lecture example, on approximately which day after first exposure does the primary IgG response peak?",
       "options": [
         "Day 7",
         "Day 35",
@@ -1341,10 +1342,10 @@
         "Day 1"
       ],
       "answer": 2,
-      "explanation": "تقع ذروة IgG الأولية المرسومة قرب اليوم الحادي والعشرين، وهي قراءة تقريبية لهذا الرسم. (المحاضرة 5، الشريحة 33)"
+      "explanation": "ثلاثة أسابيع تساوي 21 يوماً، وهو التوقيت التقريبي لذروة الاستجابة الأولية لـ IgG في مثال المحاضرة. (المحاضرة 5، الشريحة 33)"
     },
     {
-      "q": "Which change is most striking after the second exposure in the graph?",
+      "q": "Which change in the antibody response is most striking after a second exposure to the same antigen?",
       "options": [
         "A longer delay before any IgG appears",
         "Complete disappearance of the IgM response",
@@ -1352,10 +1353,10 @@
         "A much higher and more sustained IgG curve"
       ],
       "answer": 3,
-      "explanation": "يُظهر الرسم ارتفاعًا كبيرًا ومستمرًا في IgG بعد التعرّض الثاني، مع بقاء استجابة IgM أصغر نسبيًا. (المحاضرة 5، الشريحة 33)"
+      "explanation": "يرتفع مستوى IgG بصورة أكبر وتدوم استجابته مدة أطول بعد التعرّض الثاني، وتبقى استجابة IgM أصغر نسبياً. (المحاضرة 5، الشريحة 33)"
     },
     {
-      "q": "How does the second IgM peak compare with the first in the illustrated response?",
+      "q": "In the lecture example, how does the second IgM peak compare with the first?",
       "options": [
         "It appears only after day 35",
         "It vanishes completely",
@@ -1363,7 +1364,7 @@
         "It remains of broadly similar magnitude"
       ],
       "answer": 3,
-      "explanation": "تتقارب ذروتا IgM في الرسم، في حين يكون التغيّر الأوضح في مقدار IgG بعد التعرّض الثاني. (المحاضرة 5، الشريحة 33)"
+      "explanation": "تتقارب ذروتا IgM في مثال المحاضرة، في حين يكون التغيّر الأوضح في مقدار IgG بعد التعرّض الثاني. (المحاضرة 5، الشريحة 33)"
     },
     {
       "q": "Which lag periods before detectable antibody match the primary and secondary responses, respectively?",
@@ -1476,7 +1477,7 @@
       "explanation": "يرتبط C1q بالمناطق الثابتة المتقاربة على الأجسام المضادة المرتبطة بالهدف، ويبدأ تنشيط مركّب C1. (المحاضرة 5، الشريحة 36)"
     },
     {
-      "q": "Which two components accompany C1q in the classical C1 complex diagram?",
+      "q": "Which two components accompany C1q in the classical C1 complex?",
       "options": [
         "C3a and C3b",
         "C1r and C1s",
@@ -1484,7 +1485,7 @@
         "C4a and C4b"
       ],
       "answer": 1,
-      "explanation": "يظهر C1q في الرسم مع البروتينين الإنزيميين C1r وC1s اللذين ينقلان التنشيط في بداية المسار الكلاسيكي. (المحاضرة 5، الشريحة 36)"
+      "explanation": "يرتبط C1q بالبروتينين الإنزيميين C1r وC1s اللذين ينقلان التنشيط في بداية المسار الكلاسيكي. (المحاضرة 5، الشريحة 36)"
     },
     {
       "q": "What does MAC stand for in the complement-mediated lysis pathway?",
@@ -1498,7 +1499,7 @@
       "explanation": "معقّد الهجوم الغشائي هو البنية النهائية التي تكوّن مسامًا في غشاء الخلية المستهدفة وقد تسبّب تحلّلها. (المحاضرة 5، الشريحة 36)"
     },
     {
-      "q": "How do the outcomes of opsonization followed by macrophage uptake and NK-cell ADCC differ in the diagram?",
+      "q": "How do the outcomes of opsonization followed by macrophage uptake and NK-cell ADCC differ?",
       "options": [
         "Memory formation versus antigen presentation",
         "Complement cleavage versus class switching",
@@ -1531,7 +1532,7 @@
       "explanation": "ترتبط أذرع Fab بالمستضد السطحي على الهدف، ويبقى Fc متاحًا لمستقبل الخلية المنفّذة فتتصل الخليتان. (المحاضرة 5، الشريحة 37)"
     },
     {
-      "q": "Which effector is shown releasing perforin and granzymes against an IgG-coated target in ADCC?",
+      "q": "Which effector releases perforin and granzymes against an IgG-coated target during ADCC?",
       "options": [
         "Natural killer cell",
         "Helper T cell",
@@ -1542,7 +1543,7 @@
       "explanation": "تتعرف الخلية القاتلة الطبيعية على IgG عبر مستقبل Fc، ثم تطلق البيرفورين والغرانزيمات المتسببة بموت الهدف. (المحاضرة 5، الشريحة 37)"
     },
     {
-      "q": "Besides NK cells, which effector cells appear around the antibody-coated target in the ADCC figure?",
+      "q": "Besides NK cells, which effector cells can participate in antibody-dependent cellular cytotoxicity (ADCC)?",
       "options": [
         "Helper T cell, cytotoxic T cell and B cell",
         "Neutrophil, macrophage and eosinophil",
@@ -1550,10 +1551,10 @@
         "Plasma cell, B cell and thymocyte"
       ],
       "answer": 1,
-      "explanation": "يضم الرسم إلى جانب الخلية القاتلة الطبيعية عدلة وبلعمية كبيرة وحمضة تحمل مستقبلات للجزء Fc. (المحاضرة 5، الشريحة 37)"
+      "explanation": "يمكن للعدلات والبلعميات الكبيرة والحمضات أن تشارك في الاستجابة للهدف المغطى بالأجسام المضادة عبر مستقبلات Fc. (المحاضرة 5، الشريحة 37)"
     },
     {
-      "q": "Which mediator is shown alongside lytic enzymes on the macrophage side of the ADCC diagram?",
+      "q": "Which inflammatory mediator can macrophages release alongside lytic enzymes during antibody-dependent cellular cytotoxicity?",
       "options": [
         "IL-4",
         "Immunoglobulin D",
@@ -1561,7 +1562,7 @@
         "Thymosin"
       ],
       "answer": 2,
-      "explanation": "يشير مفتاح الرسم إلى عامل نخر الورم باللون البنفسجي، ويظهر بجوار الإنزيمات الحالّة التي تطلقها البلعمية. (المحاضرة 5، الشريحة 37)"
+      "explanation": "قد تطلق البلعميات الكبيرة عامل نخر الورم (TNF) إلى جانب الإنزيمات الحالّة أثناء الاستجابة للهدف المغطى بالأجسام المضادة. (المحاضرة 5، الشريحة 37)"
     },
     {
       "q": "Which finding would most directly indicate impaired adaptive cellular immunity with preserved humoral neutralization?",

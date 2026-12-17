@@ -178,17 +178,20 @@ async function syncCatalog(manual = false) {
 
 // Opening a quiz and the background download share the same in-flight request.
 const pending = new Map();
-function validQuiz(quiz, expected) {
-  return Array.isArray(quiz?.questions) && quiz.questions.length === expected &&
+function validQuiz(quiz, {count, revision}) {
+  // A text-only update may change a question without changing the question count.
+  if (revision !== undefined && quiz?.revision !== revision) return false;
+  return Array.isArray(quiz?.questions) && quiz.questions.length === count &&
     quiz.questions.every(q => typeof q?.q === 'string' && Array.isArray(q.options) &&
       q.options.length === 4 && (q.correct !== undefined
         ? q.options.includes(q.correct)
         : Number.isInteger(q.answer) && q.answer >= 0 && q.answer < 4));
 }
-function downloadQuiz({file, count}) {
+function downloadQuiz(entry) {
+  const {file} = entry;
   if (!pending.has(file)) {
     const request = getJSON(file).then(data => {
-      if (!validQuiz(data, count)) throw new Error('Incomplete quiz');
+      if (!validQuiz(data, entry)) throw new Error('Incomplete quiz');
       save(FILE_PREFIX + file, JSON.stringify(data));
       return data;
     }).finally(() => pending.delete(file));
@@ -198,7 +201,7 @@ function downloadQuiz({file, count}) {
 }
 function fetchQuiz(entry) {
   const local = cached(FILE_PREFIX + entry.file);
-  if (validQuiz(local, entry.count)) {
+  if (validQuiz(local, entry)) {
     if (navigator.onLine !== false) downloadQuiz(entry).catch(() => {});
     return local;
   }
@@ -209,7 +212,7 @@ function fetchQuiz(entry) {
 async function checkShell() {
   if (!('serviceWorker' in navigator)) return false;
   const sw = navigator.serviceWorker;
-  const workerUrl = new URL('./sw.js?v=8', document.baseURI).href;
+  const workerUrl = new URL('./sw.js?v=9', document.baseURI).href;
   const registration = await sw.register(workerUrl, { updateViaCache:'none' })
     .catch(() => sw.getRegistration());
   const worker = registration?.installing || registration?.waiting || registration?.active;
@@ -250,7 +253,7 @@ let offlineRun = 0;
 async function prepareOffline() {
   const run = ++offlineRun;
   const files = catalog.subjects.flatMap(s => s.files);
-  const stored = entry => validQuiz(cached(FILE_PREFIX + entry.file), entry.count);
+  const stored = entry => validQuiz(cached(FILE_PREFIX + entry.file), entry);
   const missing = files.filter(entry => !stored(entry));
   const catalogText = JSON.stringify(catalog);
   let storageFailed = read(CATALOG_KEY) !== catalogText && !save(CATALOG_KEY, catalogText);
@@ -485,8 +488,10 @@ async function openExam(button, id, index) {
     const quizzes = await Promise.all(files.map(fetchQuiz));
     if (request !== loadId) return;
     drawer.close();
-    const pool = quizzes.flatMap((quiz,i) => quiz.questions.map((q,j) => ({
-      ...q, lecTag: files[i].title, figure: q.figure || immuneFigures[files[i].file]?.[j]
+    const pool = quizzes.flatMap((quiz,i) => quiz.questions.map(q => ({
+      ...q, lecTag: files[i].title,
+      // Older offline copies of physiology quizzes can still carry diagram IDs.
+      figure: id === 'physiology' ? undefined : q.figure
     })));
     const title = combined ? 'امتحان شامل — ' + s.name : quizzes[0].title || files[0].title;
     exam = { id, combined, title, pool };

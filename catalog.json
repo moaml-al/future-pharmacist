@@ -24,22 +24,26 @@
         {
           "file": "physio_lec4.json",
           "title": "Lec 4: Immune System",
-          "count": 128
+          "count": 128,
+          "revision": 2
         },
         {
           "file": "physio_lec5.json",
           "title": "Lec 5: Adaptive Immune Response",
-          "count": 148
+          "count": 148,
+          "revision": 2
         },
         {
           "file": "physio_lec6.json",
           "title": "Lec 6: Reproductive Physiology",
-          "count": 120
+          "count": 120,
+          "revision": 2
         },
         {
           "file": "physio_lec6_clinical.json",
           "title": "Lec 6: Clinical Cases – Reproductive Physiology",
-          "count": 30
+          "count": 30,
+          "revision": 2
         },
         {
           "file": "physio_clinical.json",

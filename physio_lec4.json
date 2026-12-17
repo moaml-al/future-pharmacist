@@ -1,5 +1,6 @@
 {
   "title": "Lec 4: Immune System",
+  "revision": 2,
   "questions": [
     {
       "q": "Which pairing correctly links an immune structure to its primary role?",
@@ -101,7 +102,7 @@
       "explanation": "تقع الأغشية المخاطية والإنزيمات الدفاعية والفلورا الطبيعية عند منافذ الدخول، فتحدّ من عبور الميكروبات. (المحاضرة 4، الشريحة 7)"
     },
     {
-      "q": "Which event represents the second line in the three-line defense diagram?",
+      "q": "Which event represents the second line of immune defense?",
       "options": [
         "Memory T cells expand after re-exposure",
         "A plasma cell secretes specific antibodies",
@@ -112,7 +113,7 @@
       "explanation": "تعمل الدفاعات الفطرية الداخلية، ومنها البلعميات، بعد تجاوز الحواجز السطحية وقبل اكتمال الدفاع النوعي. (المحاضرة 4، الشريحة 7)"
     },
     {
-      "q": "Which components occupy the third level of the three-line defense pyramid?",
+      "q": "Which components make up the third line of immune defense?",
       "options": [
         "Macrophages, neutrophils and NK cells",
         "Enzymes, skin and mucus",
@@ -123,7 +124,7 @@
       "explanation": "يضع نموذج الخطوط الثلاثة الاستجابة النوعية المكتسبة في القمّة، وتشمل الخلايا التائية والبائية والأجسام المضادة. (المحاضرة 4، الشريحة 7)"
     },
     {
-      "q": "In the infection timeline, which phase begins as the microbial load crosses the antigen threshold?",
+      "q": "Which phase begins when the microbial load crosses the antigen threshold in the lecture model?",
       "options": [
         "Complete pathogen clearance",
         "Induction of the adaptive response",
@@ -131,10 +132,10 @@
         "Maintenance of immune memory"
       ],
       "answer": 1,
-      "explanation": "يبين المنحنى أن تجاوز عتبة المستضد يبدأ مرحلة تحفيز الاستجابة التكيّفية بينما لا يزال عدد الميكروبات يرتفع. (المحاضرة 4، الشريحة 8)"
+      "explanation": "عندما تتجاوز كمية المستضد العتبة اللازمة يبدأ تحفيز الاستجابة التكيفية، وقد يستمر عدد الميكروبات بالارتفاع في هذه المرحلة. (المحاضرة 4، الشريحة 8)"
     },
     {
-      "q": "In the timeline, what happens to the microbial load during the effective adaptive response after its peak?",
+      "q": "After microbial load peaks, what happens to it during an effective adaptive response?",
       "options": [
         "It rises until memory cells disappear",
         "It remains below detection throughout infection",
@@ -142,10 +143,10 @@
         "It stays at its peak"
       ],
       "answer": 2,
-      "explanation": "يهبط المنحنى بعد الذروة مع تقدّم الاستجابة النوعية إلى أن يُزال الميكروب. (المحاضرة 4، الشريحة 8)"
+      "explanation": "يتناقص الحمل الميكروبي بعد الذروة مع تقدّم الاستجابة المناعية النوعية حتى إزالة الميكروب. (المحاضرة 4، الشريحة 8)"
     },
     {
-      "q": "What persists after the pathogen has been cleared in the immune response diagram?",
+      "q": "What persists after the adaptive immune response clears a pathogen?",
       "options": [
         "Continuous antigen entry",
         "The initial induction phase",
@@ -288,7 +289,7 @@
       "explanation": "تدور بعض الخلايا المناعية في الدم واللمف، وتتجمع أخرى في أعضاء لمفاوية أو تتوزع فرادى في الأنسجة. (المحاضرة 4، الشريحة 11)"
     },
     {
-      "q": "Which innate effector shares a lymphoid progenitor with B and T cells in the lineage diagram?",
+      "q": "Which innate effector shares a lymphoid progenitor with B and T cells?",
       "options": [
         "Natural killer cell",
         "Neutrophil",
@@ -299,7 +300,7 @@
       "explanation": "تنتمي الخلايا القاتلة الطبيعية إلى السلالة اللمفاوية رغم أنها تنفّذ وظائف مناعية فطرية. (المحاضرة 4، الشريحة 11)"
     },
     {
-      "q": "Which pair shares a myeloid progenitor in the diagram?",
+      "q": "Which pair of immune cells shares a myeloid progenitor?",
       "options": [
         "Neutrophil and monocyte",
         "Plasma cell and NK cell",
@@ -321,7 +322,7 @@
       "explanation": "تستطيع الوحيدة عند انتقالها إلى النسيج التمايز إلى بلعمية كبيرة أو إلى خلية متغصنة مشتقة من الوحيدات. (المحاضرة 4، الشريحة 11)"
     },
     {
-      "q": "Which branch of the lineage chart gives rise to both helper and cytotoxic lymphocytes?",
+      "q": "Which progenitor gives rise to both helper and cytotoxic T lymphocytes?",
       "options": [
         "B-cell progenitor",
         "Monocyte",
@@ -706,7 +707,7 @@
       "explanation": "يوجد IgD مع IgM على سطح الخلايا البائية الناضجة التي لم تُنشّط بعد، ويعمل كلاهما مستقبلًا للمستضد. (المحاضرة 4، الشريحة 17)"
     },
     {
-      "q": "After an activated B cell proliferates, which two cell fates are shown in the diagram?",
+      "q": "After an activated B cell proliferates, which two cell types can its descendants become?",
       "options": [
         "Macrophages and monocytes",
         "Helper T cells and cytotoxic T cells",
@@ -904,7 +905,7 @@
       "explanation": "تحمل بعض بروتينات المتممة رموزًا حرفية مثل العامل D، وتحمل مكوّنات أخرى أرقامًا مثل C3 وC4. (المحاضرة 4، الشريحة 20)"
     },
     {
-      "q": "Using the C2 naming convention shown in this lecture, which fragment is the larger one?",
+      "q": "Using the C2 naming convention in this lecture, which fragment is the larger one?",
       "options": [
         "C2b",
         "C4a",
@@ -1091,7 +1092,7 @@
       "explanation": "تبدأ الشبكة بالشعيرات اللمفاوية الدقيقة التي تجمع السائل ثم تصبّ في أوعية أكبر. (المحاضرة 4، الشريحة 27)"
     },
     {
-      "q": "Which two structures are shown near the entrance to the respiratory and digestive tracts?",
+      "q": "Which two lymphoid structures lie near the entrance to the respiratory and digestive tracts?",
       "options": [
         "Appendix and Peyer’s patches",
         "Thymus and spleen",
@@ -1102,7 +1103,7 @@
       "explanation": "تقع اللوزتان والناميات خلف الفم والأنف، فتراقبان المستضدات الواردة عبر هذين المدخلين. (المحاضرة 4، الشريحة 28)"
     },
     {
-      "q": "Which structures in the anatomy diagram are associated with intestinal immune defense?",
+      "q": "Which structures are associated with intestinal immune defense?",
       "options": [
         "Spleen and axillary nodes",
         "Adenoids and tonsils",
@@ -1157,7 +1158,7 @@
       "explanation": "تعود اللمفة إلى الدم عبر القناة اللمفاوية اليمنى والقناة الصدرية قرب اتصال الأوردة تحت الترقوة بالأوردة الوداجية الداخلية. (المحاضرة 4، الشريحة 29)"
     },
     {
-      "q": "How does lymph flow differ from blood flow in the circulation diagram?",
+      "q": "How does lymph flow differ from blood flow?",
       "options": [
         "Lymph drains toward veins while blood circulates in a closed loop",
         "Lymph normally flows from the veins out to the tissues",
@@ -1278,7 +1279,7 @@
       "explanation": "تقع العقد العنقية في الرقبة والإبطية تحت الذراع والأربية عند اتصال الفخذ بالجذع. (المحاضرة 4، الشريحة 33)"
     },
     {
-      "q": "Which nodes lie in the tissue supporting the intestines in the anatomy diagram?",
+      "q": "Which lymph nodes lie in the tissue supporting the intestines?",
       "options": [
         "Cervical nodes",
         "Axillary nodes",
@@ -1308,7 +1309,7 @@
         "Mesenteric nodes"
       ],
       "answer": 2,
-      "explanation": "يبيّن الرسم مسار الأوعية اللمفاوية للثدي نحو الإبط حيث توجد العقد الإبطية التي تستقبل معظم هذا التصريف. (المحاضرة 4، الشريحة 33)"
+      "explanation": "تستقبل العقد الإبطية معظم التصريف اللمفاوي للثدي عبر الأوعية المتجهة نحو الإبط. (المحاضرة 4، الشريحة 33)"
     },
     {
       "q": "Near which vein does the thoracic duct normally enter the venous circulation?",

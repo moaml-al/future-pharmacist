@@ -1,5 +1,6 @@
 {
   "title": "Lec 6: Clinical Cases – Reproductive Physiology",
+  "revision": 2,
   "questions": [
     {
       "q": "A man has no sperm in the ejaculate despite preserved sperm production in both testes and normal circulating testosterone. Both vasa deferentia are blocked. What best explains these findings?",
@@ -10,8 +11,7 @@
         "Transport fails despite intact production"
       ],
       "answer": 3,
-      "explanation": "يسد الانسداد طريق نقل النطاف مع إمكان استمرار إنتاجها وإفراز التستوستيرون داخل الخصية. لذلك لا يعني غياب النطاف من السائل توقف تكوّنها بالضرورة. (تطبيق سريري على المحاضرة 6، الشرائح 5، 6)",
-      "figure": "r-ducts"
+      "explanation": "يسد الانسداد طريق نقل النطاف مع إمكان استمرار إنتاجها وإفراز التستوستيرون داخل الخصية. لذلك لا يعني غياب النطاف من السائل توقف تكوّنها بالضرورة. (تطبيق سريري على المحاضرة 6، الشرائح 5، 6)"
     },
     {
       "q": "An adult has normal testicular sperm formation but a documented defect in post-testicular acquisition of motility. Which site is most directly implicated?",
@@ -22,8 +22,7 @@
         "Prostate"
       ],
       "answer": 0,
-      "explanation": "حددت الحالة الخلل في مرحلة تلي تكوّن النطاف. يكتسب الحيوان المنوي القدرة على الحركة أثناء مروره بالبربخ. (تطبيق سريري على المحاضرة 6، الشرائح 5، 28)",
-      "figure": "r-testis"
+      "explanation": "حددت الحالة الخلل في مرحلة تلي تكوّن النطاف. يكتسب الحيوان المنوي القدرة على الحركة أثناء مروره بالبربخ. (تطبيق سريري على المحاضرة 6، الشرائح 5، 28)"
     },
     {
       "q": "A patient's accessory gland disorder reduces the mucoid contribution to semen while the milky component remains. Which structure is most likely affected?",
@@ -34,8 +33,7 @@
         "Epididymis"
       ],
       "answer": 1,
-      "explanation": "ترجح خسارة المكوّن المخاطي خللاً بالحويصلات المنوية. بقاء الإفراز الحليبي يتوافق مع استمرار وظيفة البروستات. (تطبيق سريري على المحاضرة 6، الشرائح 5، 28)",
-      "figure": "r-glands"
+      "explanation": "ترجح خسارة المكوّن المخاطي خللاً بالحويصلات المنوية. بقاء الإفراز الحليبي يتوافق مع استمرار وظيفة البروستات. (تطبيق سريري على المحاضرة 6، الشرائح 5، 28)"
     },
     {
       "q": "After a transient injury, mature germ cells are depleted but undifferentiated cells persist along the basement membrane. Which cells provide the potential for renewed sperm production?",
@@ -46,8 +44,7 @@
         "Spermatogonial stem cells"
       ],
       "answer": 3,
-      "explanation": "تملك الخلايا الجذعية المنوية القاعدية قدرة التجدد الذاتي وإنتاج خلايا تتمايز لاحقاً، ما يتيح استئناف التكوّن إذا بقي النسيج الداعم سليماً. (تطبيق سريري على المحاضرة 6، الشرائح 7، 9)",
-      "figure": "r-tubule"
+      "explanation": "تملك الخلايا الجذعية المنوية القاعدية قدرة التجدد الذاتي وإنتاج خلايا تتمايز لاحقاً، ما يتيح استئناف التكوّن إذا بقي النسيج الداعم سليماً. (تطبيق سريري على المحاضرة 6، الشرائح 7، 9)"
     },
     {
       "q": "A biopsy shows accumulation of cells with 23 duplicated chromosomes each and almost no round spermatids. Which transition is most directly impaired?",
@@ -58,8 +55,7 @@
         "Entry into meiosis I"
       ],
       "answer": 2,
-      "explanation": "وجود 23 صبغياً مزدوجاً يدل على بلوغ مرحلة الخلية المنوية الثانوية بعد الانقسام الأول. غياب الطلائع يرجح تعثر الانقسام الثاني. (تطبيق سريري على المحاضرة 6، الشرائح 7، 8)",
-      "figure": "r-dna"
+      "explanation": "وجود 23 صبغياً مزدوجاً يدل على بلوغ مرحلة الخلية المنوية الثانوية بعد الانقسام الأول. غياب الطلائع يرجح تعثر الانقسام الثاني. (تطبيق سريري على المحاضرة 6، الشرائح 7، 8)"
     },
     {
       "q": "In an infertility evaluation, abundant round haploid cells are present but elongated sperm heads and tails fail to form. Which process is defective?",
@@ -70,8 +66,7 @@
         "Spermiogenesis"
       ],
       "answer": 3,
-      "explanation": "تدل الطلائع الأحادية على إكمال الانقسامين. فشل استطالة الرأس وتشكّل الذيل يحدد الخلل في التحول المنوي. (تطبيق سريري على المحاضرة 6، الشرائح 8، 9)",
-      "figure": "r-shape"
+      "explanation": "تدل الطلائع الأحادية على إكمال الانقسامين. فشل استطالة الرأس وتشكّل الذيل يحدد الخلل في التحول المنوي. (تطبيق سريري على المحاضرة 6، الشرائح 8، 9)"
     },
     {
       "q": "A biopsy shows fully elongated sperm still attached to Sertoli cells, with very few free sperm in the tubule lumen. Which step has failed?",
@@ -82,8 +77,7 @@
         "Spermiation"
       ],
       "answer": 3,
-      "explanation": "اكتمل الشكل النهائي لكن النطاف لم تنفصل إلى اللمعة، فيتحدد الخلل في التحرر من خلايا سيرتولي. (تطبيق سريري على المحاضرة 6، الشريحة 9)",
-      "figure": "r-release"
+      "explanation": "اكتمل الشكل النهائي لكن النطاف لم تنفصل إلى اللمعة، فيتحدد الخلل في التحرر من خلايا سيرتولي. (تطبيق سريري على المحاضرة 6، الشريحة 9)"
     },
     {
       "q": "Sperm reach the oocyte with preserved motility but lack the enzyme-rich cap over the anterior nucleus. Which function is most directly compromised?",
@@ -94,8 +88,7 @@
         "Transit through the vas deferens"
       ],
       "answer": 0,
-      "explanation": "يوجد مخزون الإنزيمات المساعدة على الاختراق في الأكروسوم، وقد تتأثر هذه الوظيفة مع بقاء حركة الذيل. (تطبيق سريري على المحاضرة 6، الشريحة 10)",
-      "figure": "r-head"
+      "explanation": "يوجد مخزون الإنزيمات المساعدة على الاختراق في الأكروسوم، وقد تتأثر هذه الوظيفة مع بقاء حركة الذيل. (تطبيق سريري على المحاضرة 6، الشريحة 10)"
     },
     {
       "q": "A semen analysis shows poor motility. Microscopy specifically reveals a disorganized mitochondrial helix with a preserved acrosome. Where is the abnormality?",
@@ -106,8 +99,7 @@
         "Middle piece"
       ],
       "answer": 3,
-      "explanation": "يشير اضطراب ترتيب الميتوكندريا الحلزوني إلى القطعة الوسطى، وقد يضعف إمداد الحركة بالطاقة رغم سلامة الأكروسوم. (تطبيق سريري على المحاضرة 6، الشريحة 10)",
-      "figure": "r-mid"
+      "explanation": "يشير اضطراب ترتيب الميتوكندريا الحلزوني إلى القطعة الوسطى، وقد يضعف إمداد الحركة بالطاقة رغم سلامة الأكروسوم. (تطبيق سريري على المحاضرة 6، الشريحة 10)"
     },
     {
       "q": "An adult has repeatedly low testosterone and markedly elevated LH. Assuming intact negative feedback, which isolated defect best explains this pattern?",
@@ -118,8 +110,7 @@
         "Impaired steroid production by Leydig cells"
       ],
       "answer": 3,
-      "explanation": "يقل كبح المحور عند انخفاض التستوستيرون فيرتفع LH تعويضياً. استمرار انخفاض التستوستيرون رغم ارتفاع المنبه يرجح قصور استجابة الخصية. (تطبيق سريري على المحاضرة 6، الشرائح 11، 13)",
-      "figure": "r-feedback"
+      "explanation": "يقل كبح المحور عند انخفاض التستوستيرون فيرتفع LH تعويضياً. استمرار انخفاض التستوستيرون رغم ارتفاع المنبه يرجح قصور استجابة الخصية. (تطبيق سريري على المحاضرة 6، الشرائح 11، 13)"
     },
     {
       "q": "A patient has low testosterone with inappropriately low LH and FSH. Which category best fits these measurements without claiming an exact lesion site?",
@@ -130,8 +121,7 @@
         "Isolated primary Leydig cell failure with intact feedback"
       ],
       "answer": 1,
-      "explanation": "الموجهان منخفضان رغم انخفاض التستوستيرون، ما يرجح نقص التنبيه المركزي. لا تكفي هذه النتائج وحدها للتمييز بين خلل الوطاء وخلل النخامى. (تطبيق سريري على المحاضرة 6، الشرائح 11، 14)",
-      "figure": "r-axis"
+      "explanation": "الموجهان منخفضان رغم انخفاض التستوستيرون، ما يرجح نقص التنبيه المركزي. لا تكفي هذه النتائج وحدها للتمييز بين خلل الوطاء وخلل النخامى. (تطبيق سريري على المحاضرة 6، الشرائح 11، 14)"
     },
     {
       "q": "A man has reduced sperm production, low inhibin B and high FSH but near-normal testosterone. Which cellular compartment is most likely dysfunctional?",
@@ -142,8 +132,7 @@
         "Seminal vesicle epithelium"
       ],
       "answer": 1,
-      "explanation": "يضعف خلل الحيّز المنوي دعم النطاف وإنتاج الإنهيبين، فيرتفع FSH نتيجة نقص الكبح. حفظ التستوستيرون يدل على بقاء وظيفة لايديغ نسبياً. (تطبيق سريري على المحاضرة 6، الشرائح 12، 13)",
-      "figure": "r-support"
+      "explanation": "يضعف خلل الحيّز المنوي دعم النطاف وإنتاج الإنهيبين، فيرتفع FSH نتيجة نقص الكبح. حفظ التستوستيرون يدل على بقاء وظيفة لايديغ نسبياً. (تطبيق سريري على المحاضرة 6، الشرائح 12، 13)"
     },
     {
       "q": "An adult receiving exogenous testosterone has rising serum androgen levels and falling sperm production. Which mechanism reconciles these observations?",
@@ -154,8 +143,7 @@
         "Testosterone directly blocks the vas deferens"
       ],
       "answer": 2,
-      "explanation": "قد يثبط الأندروجين الخارجي المحور فينخفض LH وFSH ويقل صنع التستوستيرون داخل الخصية ودعم سيرتولي رغم ارتفاعه في الدم. (تطبيق سريري على المحاضرة 6، الشرائح 11، 13)",
-      "figure": "r-feedback"
+      "explanation": "قد يثبط الأندروجين الخارجي المحور فينخفض LH وFSH ويقل صنع التستوستيرون داخل الخصية ودعم سيرتولي رغم ارتفاعه في الدم. (تطبيق سريري على المحاضرة 6، الشرائح 11، 13)"
     },
     {
       "q": "Genetic testing shows impaired conversion of testosterone to DHT with a functional androgen receptor. Which prenatal developmental process is relatively more vulnerable?",
@@ -166,8 +154,7 @@
         "Formation of pituitary gonadotrophs"
       ],
       "answer": 1,
-      "explanation": "يعتمد تمايز الأعضاء الخارجية بدرجة كبيرة على DHT. يظل التستوستيرون قادراً على دعم القنوات الداخلية عند سلامة المستقبل. (تطبيق سريري على المحاضرة 6، الشريحة 12)",
-      "figure": "r-receptor"
+      "explanation": "يعتمد تمايز الأعضاء الخارجية بدرجة كبيرة على DHT. يظل التستوستيرون قادراً على دعم القنوات الداخلية عند سلامة المستقبل. (تطبيق سريري على المحاضرة 6، الشريحة 12)"
     },
     {
       "q": "A receptor variant abolishes nuclear signaling by both major testicular androgens despite adequate hormone concentrations. Which defect best explains resistance to both?",
@@ -178,8 +165,7 @@
         "Loss of the inhibin feedback signal"
       ],
       "answer": 2,
-      "explanation": "يتطلب تأثير التستوستيرون وDHT مستقبل الأندروجين المشترك. نقص تحويل أحدهما إلى الآخر لا يفسر فقد الاستجابة لكليهما عند توفرهما. (تطبيق سريري على المحاضرة 6، الشريحة 12)",
-      "figure": "r-receptor"
+      "explanation": "يتطلب تأثير التستوستيرون وDHT مستقبل الأندروجين المشترك. نقص تحويل أحدهما إلى الآخر لا يفسر فقد الاستجابة لكليهما عند توفرهما. (تطبيق سريري على المحاضرة 6، الشريحة 12)"
     },
     {
       "q": "An adult has regular ovulation and normal endometrial cycling but both uterine tubes are occluded. Which step is directly impaired?",
@@ -190,8 +176,7 @@
         "Gamete encounter in the tube"
       ],
       "answer": 3,
-      "explanation": "يعوق انسداد البوقين لقاء المشيجين وانتقال ناتج الإخصاب إلى الرحم، ويمكن مع ذلك أن تستمر التبدلات الهرمونية والدورية. (تطبيق سريري على المحاضرة 6، الشرائح 16، 29)",
-      "figure": "r-capture"
+      "explanation": "يعوق انسداد البوقين لقاء المشيجين وانتقال ناتج الإخصاب إلى الرحم، ويمكن مع ذلك أن تستمر التبدلات الهرمونية والدورية. (تطبيق سريري على المحاضرة 6، الشرائح 16، 29)"
     },
     {
       "q": "After intrauterine injury, an adult shows poor endometrial regrowth despite an adequate estrogen rise. Which damaged layer would best explain the failure of regeneration?",
@@ -202,8 +187,7 @@
         "Perimetrium"
       ],
       "answer": 1,
-      "explanation": "يعتمد بناء الطبقة الوظيفية على خلايا قاعدية باقية. إصابتها قد تضعف الاستجابة التجددية حتى عند توفر الإستروجين. (تطبيق سريري على المحاضرة 6، الشرائح 15، 23)",
-      "figure": "r-repair"
+      "explanation": "يعتمد بناء الطبقة الوظيفية على خلايا قاعدية باقية. إصابتها قد تضعف الاستجابة التجددية حتى عند توفر الإستروجين. (تطبيق سريري على المحاضرة 6، الشرائح 15، 23)"
     },
     {
       "q": "A follicle receives adequate LH and androgen substrate, but granulosa cells cannot respond to FSH. Which output would most directly decline?",
@@ -214,8 +198,7 @@
         "Pituitary LH production by granulosa cells"
       ],
       "answer": 1,
-      "explanation": "تنبيه FSH للخلايا الحبيبية مهم لتحويل الأندروجينات إلى إستروجينات، فلا يكفي وجود المادة الأولية إذا غابت الاستجابة. (تطبيق سريري على المحاضرة 6، الشرائح 18، 19)",
-      "figure": "r-granulosa"
+      "explanation": "تنبيه FSH للخلايا الحبيبية مهم لتحويل الأندروجينات إلى إستروجينات، فلا يكفي وجود المادة الأولية إذا غابت الاستجابة. (تطبيق سريري على المحاضرة 6، الشرائح 18، 19)"
     },
     {
       "q": "Two patients have comparable moderate estradiol levels. One has isolated loss of ovarian inhibin activity. Which pituitary hormone is most likely to be higher in that patient?",
@@ -226,8 +209,7 @@
         "LH"
       ],
       "answer": 2,
-      "explanation": "عند تثبيت أثر الإستروجين يكشف فقد الإنهيبين عن نقص الكبح الانتقائي لـ FSH، فيرجح ارتفاعه. (تطبيق سريري على المحاضرة 6، الشرائح 20، 21)",
-      "figure": "r-feedback"
+      "explanation": "عند تثبيت أثر الإستروجين يكشف فقد الإنهيبين عن نقص الكبح الانتقائي لـ FSH، فيرجح ارتفاعه. (تطبيق سريري على المحاضرة 6، الشرائح 20، 21)"
     },
     {
       "q": "On day 7 of a model cycle, ultrasound shows one enlarging follicle while several others regress. FSH is falling. Which ovarian products help explain this pattern?",
@@ -238,8 +220,7 @@
         "LH and GnRH"
       ],
       "answer": 0,
-      "explanation": "يخفض إفراز الجريب المتقدم للإستروجين والإنهيبين مستوى FSH فتفقد الجريبات الأقل تطوراً الدعم وتضمر. (تطبيق سريري على المحاضرة 6، الشريحة 23)",
-      "figure": "r-dominant"
+      "explanation": "يخفض إفراز الجريب المتقدم للإستروجين والإنهيبين مستوى FSH فتفقد الجريبات الأقل تطوراً الدعم وتضمر. (تطبيق سريري على المحاضرة 6، الشريحة 23)"
     },
     {
       "q": "A patient experiences cramps as menstrual shedding begins. Which vascular effect of locally released prostaglandins contributes to superficial tissue ischemia?",
@@ -250,8 +231,7 @@
         "Dilation of spiral arterioles"
       ],
       "answer": 0,
-      "explanation": "تنقبض الشُرينات الحلزونية بتأثير البروستاغلاندينات مع تراجع الهرمونات، فيقل إمداد الطبقة الوظيفية بالأكسجين ويسهم ذلك في انسلاخها. (تطبيق سريري على المحاضرة 6، الشريحة 22)",
-      "figure": "r-artery"
+      "explanation": "تنقبض الشُرينات الحلزونية بتأثير البروستاغلاندينات مع تراجع الهرمونات، فيقل إمداد الطبقة الوظيفية بالأكسجين ويسهم ذلك في انسلاخها. (تطبيق سريري على المحاضرة 6، الشريحة 22)"
     },
     {
       "q": "An endometrial sample shows mitotic activity, short straight glands and a rebuilding functional layer. Which concurrent ovarian finding is most consistent?",
@@ -262,8 +242,7 @@
         "An isolated corpus albicans producing progesterone"
       ],
       "answer": 2,
-      "explanation": "الانقسامات والغدد المستقيمة سمات الطور التكاثري الذي يدعمه إستروجين الجريبات النامية قبل الإباضة. (تطبيق سريري على المحاضرة 6، الشرائح 23، 27)",
-      "figure": "r-repair"
+      "explanation": "الانقسامات والغدد المستقيمة سمات الطور التكاثري الذي يدعمه إستروجين الجريبات النامية قبل الإباضة. (تطبيق سريري على المحاضرة 6، الشرائح 23، 27)"
     },
     {
       "q": "An adult reports brief mild unilateral midcycle discomfort. Other causes have been excluded and imaging supports recent follicular rupture. Which mechanism explains mittelschmerz in the lecture?",
@@ -274,8 +253,7 @@
         "Obstruction by a corpus albicans in the cervix"
       ],
       "answer": 2,
-      "explanation": "قد يهيّج الدم القليل المتسرّب عند تمزق الجريب جوف الحوض ويسبب ألم منتصف الدورة. لا يكفي توقيت الألم وحده لتعيين سببه. (تطبيق سريري على المحاضرة 6، الشريحة 24)",
-      "figure": "r-ovulate"
+      "explanation": "قد يهيّج الدم القليل المتسرّب عند تمزق الجريب جوف الحوض ويسبب ألم منتصف الدورة. لا يكفي توقيت الألم وحده لتعيين سببه. (تطبيق سريري على المحاضرة 6، الشريحة 24)"
     },
     {
       "q": "A patient has a positive urinary LH predictor before expected ovulation and asks if this confirms pregnancy. Which interpretation is correct?",
@@ -286,8 +264,7 @@
         "It proves that implantation has occurred"
       ],
       "answer": 0,
-      "explanation": "يشير ارتفاع LH إلى احتمال اقتراب الإباضة، بينما يعتمد كشف الحمل على hCG بعد بدء الانغراس. لا يثبت فحص LH وحده الإخصاب. (تطبيق سريري على المحاضرة 6، الشرائح 24، 26)",
-      "figure": "r-assay"
+      "explanation": "يشير ارتفاع LH إلى احتمال اقتراب الإباضة، بينما يعتمد كشف الحمل على hCG بعد بدء الانغراس. لا يثبت فحص LH وحده الإخصاب. (تطبيق سريري على المحاضرة 6، الشرائح 24، 26)"
     },
     {
       "q": "Serial ultrasound shows a mature follicle that does not rupture. Estradiol rose, but the midcycle gonadotropin peak was absent. Which missing event best explains both failed rupture and impaired luteinization?",
@@ -298,8 +275,7 @@
         "Relaxin withdrawal"
       ],
       "answer": 0,
-      "explanation": "تدفع طفرة LH الجريب إلى التمزق وتحفز التغيّر اللوتيني لخلاياه، لذلك يمكن لغيابها أن يؤثر في الحدثين. (تطبيق سريري على المحاضرة 6، الشرائح 24، 25)",
-      "figure": "r-follicles"
+      "explanation": "تدفع طفرة LH الجريب إلى التمزق وتحفز التغيّر اللوتيني لخلاياه، لذلك يمكن لغيابها أن يؤثر في الحدثين. (تطبيق سريري على المحاضرة 6، الشرائح 24، 25)"
     },
     {
       "q": "A luteal-phase biopsy shows tortuous, glycogen-secreting glands in a vascular lining. Which hormonal environment most likely preceded this finding?",
@@ -310,8 +286,7 @@
         "Complete loss of ovarian steroids at midcycle"
       ],
       "answer": 0,
-      "explanation": "يهيئ الإستروجين البطانة ثم يحولها البروجسترون إلى النمط الإفرازي ذي الغدد المتعرجة المفرزة للغليكوجين. (تطبيق سريري على المحاضرة 6، الشرائح 25، 26)",
-      "figure": "r-secretory"
+      "explanation": "يهيئ الإستروجين البطانة ثم يحولها البروجسترون إلى النمط الإفرازي ذي الغدد المتعرجة المفرزة للغليكوجين. (تطبيق سريري على المحاضرة 6، الشرائح 25، 26)"
     },
     {
       "q": "In an early pregnancy, an ovarian corpus luteum remains active beyond its usual two-week lifespan despite low pituitary LH. Which signal accounts for this?",
@@ -322,8 +297,7 @@
         "Ovarian inhibin"
       ],
       "answer": 1,
-      "explanation": "يحل hCG الجنيني محل تنبيه LH في دعم الجسم الأصفر، فتستمر الهرمونات اللازمة للمحافظة على بطانة الرحم في بداية الحمل. (تطبيق سريري على المحاضرة 6، الشرائح 25، 26)",
-      "figure": "r-rescue"
+      "explanation": "يحل hCG الجنيني محل تنبيه LH في دعم الجسم الأصفر، فتستمر الهرمونات اللازمة للمحافظة على بطانة الرحم في بداية الحمل. (تطبيق سريري على المحاضرة 6، الشرائح 25، 26)"
     },
     {
       "q": "A urine pregnancy test is negative only three days after presumed fertilization. Why is pregnancy still possible?",
@@ -334,8 +308,7 @@
         "Every fertilized oocyte releases maximal hCG on day 1"
       ],
       "answer": 1,
-      "explanation": "قد يسبق الفحص المبكر بدء إنتاج hCG وبلوغه عتبة الكشف في البول، فلا تنفي نتيجة سلبية في هذا التوقيت حدوث الحمل. (تطبيق سريري على المحاضرة 6، الشريحة 26)",
-      "figure": "r-assay"
+      "explanation": "قد يسبق الفحص المبكر بدء إنتاج hCG وبلوغه عتبة الكشف في البول، فلا تنفي نتيجة سلبية في هذا التوقيت حدوث الحمل. (تطبيق سريري على المحاضرة 6، الشريحة 26)"
     },
     {
       "q": "In a late-pregnancy physiology discussion, a hormone is linked to reduced uterine smooth muscle activity and greater flexibility of the pubic symphysis. Which hormone is being discussed?",
@@ -346,8 +319,7 @@
         "LH"
       ],
       "answer": 2,
-      "explanation": "يجمع الريلاكسين في وصف المحاضرة بين إرخاء العضلة الرحمية وزيادة مرونة الارتفاق العاني قرب الولادة. (تطبيق سريري على المحاضرة 6، الشرائح 20، 30)",
-      "figure": "r-muscle"
+      "explanation": "يجمع الريلاكسين في وصف المحاضرة بين إرخاء العضلة الرحمية وزيادة مرونة الارتفاق العاني قرب الولادة. (تطبيق سريري على المحاضرة 6، الشرائح 20، 30)"
     },
     {
       "q": "An adult ovulates on day 18 rather than day 14, as documented by ultrasound. Using the lecture's relative timing, when would peak secretory preparation be expected?",
@@ -358,8 +330,7 @@
         "Around day 21 regardless of ovulation"
       ],
       "answer": 0,
-      "explanation": "ترتبط الذروة بمرور سبعة أيام تقريباً بعد الإباضة. عند حدوثها في اليوم 18 تصير الذروة المتوقعة قرب اليوم 25 بدلاً من يوم ثابت لكل الدورات. (تطبيق سريري على المحاضرة 6، الشرائح 24، 26)",
-      "figure": "r-calendar"
+      "explanation": "ترتبط الذروة بمرور سبعة أيام تقريباً بعد الإباضة. عند حدوثها في اليوم 18 تصير الذروة المتوقعة قرب اليوم 25 بدلاً من يوم ثابت لكل الدورات. (تطبيق سريري على المحاضرة 6، الشرائح 24، 26)"
     }
   ]
 }

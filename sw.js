@@ -1,10 +1,10 @@
 // App shell only. scripts/study.js saves the catalog and all quizzes in device storage.
 const scope = self.registration.scope;
 const prefix = 'future-pharmacist:' + scope;
-const cacheName = prefix + 'ui-8';
+const cacheName = prefix + 'ui-9';
 const shell = [
-  'index.html', 'style.css', 'scripts/study.js?v=8', 'manifest.json', 'icon.jpg', 'icon.png', 'icon1.png',
-  'scripts/figures.js?v=8', 'assets/figures.css', 'assets/molecules.svg', 'assets/immunity.svg', 'assets/reproduction.svg',
+  'index.html', 'style.css', 'scripts/study.js?v=9', 'manifest.json', 'icon.jpg', 'icon.png', 'icon1.png',
+  'scripts/figures.js?v=9', 'assets/figures.css', 'assets/molecules.svg',
   'assets/physical.svg', 'assets/microbiology-questions.svg',
   'assets/reactions.css', 'scripts/mascots.js', 'scripts/reactions.js', 'assets/applause.mp3',
   'assets/alexandria.woff2', 'assets/jakarta.woff2', 'assets/bow.svg', 'assets/study.svg',
