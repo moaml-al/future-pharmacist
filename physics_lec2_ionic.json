@@ -1,5 +1,6 @@
 {
   "title": "Lec 2: Ionic Equilibria",
+  "revision": 2,
   "questions": [
     {
       "q": "According to the Arrhenius definition, an acid is a substance that:",
@@ -244,26 +245,26 @@
       "explanation": "الأحماض والقواعد القوية تتأين بنسبة 100% في الماء، لذا فإن [H3O+] ≈ Ca."
     },
     {
-      "q": "Which equation is used to calculate [H3O+] for an aqueous solution containing ONLY a weak acid?",
+      "q": "When a single weak acid ionizes only slightly and water autoionization is negligible, how can [H3O+] be estimated?",
       "options": [
-        "[H3O+] = √(Ka · Ca)",
+        "[H3O+] ≈ √(Ka · Ca)",
         "[H3O+] = Ka · Ca",
         "[H3O+] = Ka · Ca / Cb",
         "[H3O+] = √(Kb · Cb)"
       ],
       "answer": 0,
-      "explanation": "لمحلول يحتوي على حامض ضعيف فقط نستخدم المعادلة [H3O+] = √(Ka · Ca)."
+      "explanation": "إذا نسبة تأيّن الحامض صغيرة، نقرّب تركيز الحامض عند الاتزان بتركيزه الابتدائي Ca، ونهمل تأيّن المي. بهالحالة [H3O+] ≈ √(Ka · Ca)، مو مساواة دقيقة."
     },
     {
-      "q": "Which equation is used to calculate [OH-] for an aqueous solution containing ONLY a weak base?",
+      "q": "When a single weak base ionizes only slightly and water autoionization is negligible, how can [OH−] be estimated?",
       "options": [
-        "[OH-] = √(Kb · Cb)",
+        "[OH−] ≈ √(Kb · Cb)",
         "[OH-] = √(Ka · Ca)",
         "[OH-] = Kb / Cb",
         "[OH-] = Kw · Cb"
       ],
       "answer": 0,
-      "explanation": "لمحلول يحتوي على قاعدة ضعيفة فقط نستخدم المعادلة [OH-] = √(Kb · Cb)."
+      "explanation": "إذا نسبة تأيّن القاعدة صغيرة، نقرّب تركيزها عند الاتزان بتركيزها الابتدائي Cb، ونهمل تأيّن المي. لذلك [OH−] ≈ √(Kb · Cb)."
     },
     {
       "q": "What is the pH of a 1 g/100 mL solution of ephedrine sulfate (MW = 428.5, Kb of ephedrine base = 2.3 × 10⁻⁵)?",
@@ -321,18 +322,18 @@
       "explanation": "[H3O+] = (4.35×10⁻¹⁰ × 0.01) / 0.1 = 4.35×10⁻¹¹ M، إذن pH = -log(4.35×10⁻¹¹) = 10.36."
     },
     {
-      "q": "Which equation is used to calculate [H3O+] for a solution containing TWO weak acids?",
+      "q": "If both weak acids ionize only slightly in a mixture and water autoionization is negligible, how can [H3O+] be estimated?",
       "options": [
-        "[H3O+] = √(K1·Ca1 + K2·Ca2)",
+        "[H3O+] ≈ √(K1·Ca1 + K2·Ca2)",
         "[H3O+] = (K1·Ca1) / (K2·Ca2)",
         "[H3O+] = √(K1·K2)",
         "[H3O+] = Ca1 + Ca2"
       ],
       "answer": 0,
-      "explanation": "لمحلول يحتوي على حامضين ضعيفين نستخدم المعادلة [H3O+] = √(K1·Ca1 + K2·Ca2)."
+      "explanation": "إذا تأيّن الحامضين قليل، نقرّب تركيز كل حامض غير متأيّن بتركيزه الابتدائي ونهمل تأيّن المي. من ميزان الشحنة يطلع عدنا [H3O+] ≈ √(K1·Ca1 + K2·Ca2)."
     },
     {
-      "q": "What is the pH of a solution containing 0.01 M acetic acid (K1 = 1.75 × 10⁻⁵) and 0.001 M formic acid (K2 = 1.77 × 10⁻⁴)?",
+      "q": "Using the square-root approximation for a mixture of weak acids, what pH do you estimate for 0.01 M acetic acid (K1 = 1.75 × 10⁻⁵) and 0.001 M formic acid (K2 = 1.77 × 10⁻⁴)?",
       "options": [
         "3.23",
         "4.76",
@@ -340,7 +341,7 @@
         "5.93"
       ],
       "answer": 0,
-      "explanation": "[H3O+] = √((1.75×10⁻⁵)(0.01) + (1.77×10⁻⁴)(0.001)) = 5.93×10⁻⁴ M، إذن pH = 3.23."
+      "explanation": "بالتقريب [H3O+] ≈ √((1.75×10⁻⁵)(0.01) + (1.77×10⁻⁴)(0.001)) ≈ 5.93×10⁻⁴ M، فيطلع pH ≈ 3.23. المطلوب تقدير؛ إذا نحل اتزان الحامضين بالتراكيز من دون هالتقريب، يطلع pH ≈ 3.26."
     },
     {
       "q": "On the pH scale of common substances, what is the approximate pH of human blood, milk, and stomach acid respectively?",
@@ -376,15 +377,15 @@
       "explanation": "الـ DMSO والأسيتون مذيبات قطبية لا بروتونية (Polar aprotic)، بينما الهكسان والبنزين غير قطبية لا بروتونية."
     },
     {
-      "q": "Which of the following is a strong acid that dissociates completely in water (negligible conjugate base basicity)?",
+      "q": "Which statement correctly describes the two ionization steps of sulfuric acid in water?",
       "options": [
-        "HCl, H2SO4, and HNO3",
-        "CH3COOH and H2CO3",
-        "NH4+ and H2S",
-        "H2O and HS-"
+        "The first is effectively complete; the second is an equilibrium.",
+        "Both ionization steps are effectively complete.",
+        "Only the second ionization is effectively complete.",
+        "Sulfuric acid does not ionize in water."
       ],
       "answer": 0,
-      "explanation": "أحماض HCl و H2SO4 و HNO3 أحماض قوية تتأين بالكامل في الماء."
+      "explanation": "حامض الكبريتيك H₂SO₄ يفقد البروتون الأول بتأيّن تام تقريباً. بالخطوة الثانية، أيون HSO₄⁻ يفقد البروتون الثاني جزئياً ويصير اتزان مع SO₄²⁻."
     },
     {
       "q": "Which species is listed as a STRONG base (strong proton acceptor in water)?",

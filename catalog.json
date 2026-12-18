@@ -65,7 +65,8 @@
         {
           "file": "physics_lec2_ionic.json",
           "title": "Lec 2: Ionic Equilibria",
-          "count": 40
+          "count": 40,
+          "revision": 2
         },
         {
           "file": "physics_lec3_buffers1.json",
