@@ -212,7 +212,7 @@ function fetchQuiz(entry) {
 async function checkShell() {
   if (!('serviceWorker' in navigator)) return false;
   const sw = navigator.serviceWorker;
-  const workerUrl = new URL('./sw.js?v=9', document.baseURI).href;
+  const workerUrl = new URL('./sw.js?v=10', document.baseURI).href;
   const registration = await sw.register(workerUrl, { updateViaCache:'none' })
     .catch(() => sw.getRegistration());
   const worker = registration?.installing || registration?.waiting || registration?.active;

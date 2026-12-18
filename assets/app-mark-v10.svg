@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Future Pharmacist: pink bow and stethoscope">
+ <defs>
+  <linearGradient id="plum" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#502344"/><stop offset="1" stop-color="#261329"/></linearGradient>
+  <radialGradient id="halo" cx="48%" cy="39%" r="57%"><stop stop-color="#a35983" stop-opacity=".42"/><stop offset="1" stop-color="#8a4b79" stop-opacity="0"/></radialGradient>
+  <linearGradient id="silk" x1="18%" y1="5%" x2="76%" y2="95%"><stop stop-color="#ffc3d6"/><stop offset=".46" stop-color="#f691b3"/><stop offset="1" stop-color="#d65991"/></linearGradient>
+  <linearGradient id="knot" x1="0%" y1="0%" x2="100%" y2="90%"><stop stop-color="#ffd1e0"/><stop offset="1" stop-color="#e16a9d"/></linearGradient>
+  <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+ </defs>
+ <g clip-path="url(#tile)">
+ <rect width="512" height="512" fill="url(#plum)"/>
+ <rect width="512" height="512" fill="url(#halo)"/>
+ <g transform="translate(62 70) scale(.75)" stroke-linecap="round" stroke-linejoin="round">
+  <!-- The left chest piece and right ear tubes retain the original mark's silhouette. -->
+  <path d="M245 188c-43 20-65 53-82 104l-25 65" fill="none" stroke="#31182f" stroke-width="23"/>
+  <path d="M245 188c-43 20-65 53-82 104l-25 65" fill="none" stroke="#f098b9" stroke-width="12"/>
+  <path d="M274 191c23 19 35 42 42 72m0 0c-22 7-28 34-24 61l10 48c4 20 17 33 31 32m-17-141c27-6 44 12 57 38l20 42c8 17 4 34-9 44" fill="none" stroke="#31182f" stroke-width="23"/>
+  <path d="M274 191c23 19 35 42 42 72m0 0c-22 7-28 34-24 61l10 48c4 20 17 33 31 32m-17-141c27-6 44 12 57 38l20 42c8 17 4 34-9 44" fill="none" stroke="#8ee0ce" stroke-width="12"/>
+  <path d="m330 404 13-2m41-15 10-7" stroke="#c9f2e7" stroke-width="16"/>
+  <ellipse cx="132" cy="370" rx="27" ry="19" transform="rotate(-42 132 370)" fill="#7bc9b8" stroke="#31182f" stroke-width="8"/>
+  <ellipse cx="128" cy="366" rx="14" ry="9" transform="rotate(-42 128 366)" fill="#b8efe1" stroke="#4b817c" stroke-width="4"/>
+  <path d="M244 159C195 127 132 97 88 110c-18 5-19 24-13 44 11 30 4 63 24 84 15 14 39 2 63-9 30-14 58-30 82-43z" fill="url(#silk)" stroke="#54243f" stroke-width="8"/>
+  <path d="M267 156c49-36 116-70 161-66 23 2 24 26 17 49-12 37-3 76-22 96-14 15-41 4-68-8-34-14-70-30-89-42z" fill="url(#silk)" stroke="#54243f" stroke-width="8"/>
+  <path d="M88 127c28-13 84 8 125 29m78-1c43-26 99-49 136-48" fill="none" stroke="#ffd1df" stroke-width="7" opacity=".9"/>
+  <path d="M223 175c-27 9-59 6-84-1m151-1c28 8 59 3 82-8m-154 27c-18 9-40 18-57 19m136-22c18 9 36 17 52 19" fill="none" stroke="#9e3d6e" stroke-width="6" opacity=".78"/>
+  <path d="M242 148c7-4 24-5 31 2 9 9 11 36 2 47-6 8-28 9-38 0-9-9-6-42 5-49z" fill="url(#knot)" stroke="#54243f" stroke-width="7"/>
+  <path d="M247 155c-5 9-5 27 0 38m10-37c-3 13-2 27 2 37m9-35c3 10 3 21 0 31" fill="none" stroke="#a94c78" stroke-width="3" opacity=".7"/>
+ </g>
+ </g>
+</svg>
